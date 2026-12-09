@@ -21,7 +21,7 @@ tags:
   - Future
   - Regulation
 published: true
-last_update: 2026-11-30 Mon 08:02
+last_update: 2026-12-09 Wed 15:12
 modified:
 ---
 

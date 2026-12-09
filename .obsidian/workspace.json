@@ -97,16 +97,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_posts/2026/2026-09-24_kill_all_humans_and_then_what.md",
+                "file": "_pages/projects/MapEditor.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-09-24_kill_all_humans_and_then_what"
+              "title": "MapEditor"
+            }
+          },
+          {
+            "id": "8e859bb7c2b7040e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "_pages/projects/zotero.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "zotero"
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 7
       },
       {
         "id": "acbb94ec77013fbb",
@@ -118,12 +132,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_pages/projects.md",
+                "file": "_pages/projects/MapEditor.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "projects"
+              "title": "MapEditor"
             }
           }
         ]
@@ -277,45 +291,44 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7bd35dbd7e1cc945",
+  "active": "8e859bb7c2b7040e",
   "lastOpenFiles": [
-    "files/publications/jannesguide_prototype_web.pdf",
-    "files/publications/jannesguide_prototype_a4_web.pdf",
-    "files/publications/jannesguide_prototype_web_2026-10-08.pdf",
-    "files/publications/jannesguide_prototype.pdf",
-    "files/publications/jannesguide_prototype_web - Copy.pdf",
-    "files/publications/jannesguide_prototype_a4_compact_web.pdf",
-    "_posts/2026/2026-09-24_kill_all_humans_and_then_what.md",
-    "_pages/projects.md",
-    "files/publications/jannesguide_prototype_2026-10-01.pdf",
-    "_pages/models.md",
-    "id202609241512.md",
-    "backups",
-    "models/kill_all_humans/index.html",
-    "models/kill_all_humans",
-    "models",
-    "_pages/index.md",
-    "_pages/notes.md",
-    "_posts/2025/2025-10-30-why-sustainable-civilizations-must-be-democratic.md",
     "_pages/projects/MapEditor.md",
-    "_pages/Excel.md",
-    "_pages/markdown.md",
+    "_pages/projects/zotero.md",
+    "_pages/projects.md",
+    "_pages/projects/zotero/Helsingin Sanomat.js",
+    "_pages/projects/zotero",
+    "_pages/projects/New folder",
+    "_posts/2026/2026-09-24_kill_all_humans_and_then_what.md",
+    "_posts/2026/2026-02-25-vahva-eurooppa-voidaan-rakentaa-vain-hyvinvointivaltion-kestavalle-pohjalle.md",
+    "_posts/2025/2025-12-23-is-finlands-prime-minister-going-to-abandon-ukraine-to-win-the-elections.md",
+    "_posts/2025/2025-12-05-when-the-umbrella-starts-to-leak-securing-natos-eastern-flank-after-the-new-u-s-.md",
+    "_posts/2025/2025-11-28-learning-to-live-with-weakly-godlike-tools.md",
+    "_posts/2025/2025-10-29-notes-examples-of-llms-as-synthetic-human-responders-and-agents.md",
+    "_posts/2022/2022-10-10-arvio-ydinaseiden-kaytosta-ukrainassa-10-10-2022.md",
+    "_posts/2022/2022-09-21-venaja-ei-kykene-merkittavaan-teollisuuden-liikekannallepanoon.md",
+    "_posts/2022/2022-09-09-energiahistoriallinen-viikko.md",
+    "_posts/2022/2022-09-01-suora-tuki-kuluttajille-on-paras-tapa-helpottaa-energiakriisia.md",
+    "_posts/2022/2022-08-31-miksi-saksa-luopui-ydinvoimasta.md",
+    "_posts/2022/2022-08-30-sahkon-hintakriisi-johtuu-vihrean-siirtyman-hitaudesta.md",
+    "_posts/2022/2022-08-25-uskallammeko-voittaa-teollisuuden-uusjaossa.md",
+    "_posts/2022/2022-05-27-aseostot-israelista-on-arvioitava-uudelleen-huoltovarmuuden-nakokulmasta.md",
+    "_posts/2022/2022-05-20-20-5-2022-friday-on-extinction-risk-commons-risk-natural-disasters.md",
+    "_posts/2022/2022-05-19-19-5-2022-bitcoin-tether-beanstalk.md",
+    "_posts/2022/2022-05-05-suomettuminen-2-0-tuli-taloon.md",
+    "_posts/2022/2022-04-28-energiaitsenaisyyden-saavuttaminen-mita-se-vaatisi.md",
+    "_posts/2022/2022-04-04-vallan-eriarvoisuus-vaikeuttaa-kestavyyskriisien-torjuntaa.md",
+    "_posts/2022/2022-03-11-viisi-huomiota-suomen-nato-jasenyydesta.md",
+    "_posts/2022/2022-02-08-miksi-yksiloiden-rikastuminen-on-aina-jollain-tavalla-joltain-pois.md",
+    "_posts/2022/2022-01-13-energiaomavaraisuuslainasta-ratkaisu-maaseudun-autoiluun.md",
+    "_posts/2021",
+    "_posts/2018",
+    "_posts/2016",
+    "_posts/2015",
+    "_posts/2014",
+    "_posts/2012",
+    "_posts/2011",
     "images/1986_soviet_civil_defence__booklet_weapons_of_USA_space_shuttle.webp",
-    "_notes/theory-design-as-problem-solving.md",
-    "_posts/2019/2019-05-13-technology-in-a-post-growth-world-lessons-from-the-1970s-at-movement.md",
-    "_posts/2019/2019-11-15-book-review-mcafee-more-from-less.md",
-    "_notes/digi2n-GABM-Claude_Opus_example_analysis.md",
-    "_notes/theory-descriptive-theories-of-change.md",
-    "_posts/2010/2010-11-19-the-ten-commandments-for-publishing-in-a-list-journals-by-janne-tienari.md",
-    "_notes/digi2n-GABM-SD-EEIO-architectural-design-Python-MESA.md",
-    "_notes/digi2n-GABM-SD-EEIO-use-cases-and-examples.md",
-    "_notes/digi2n-GABM-SD-EEIO-framework-for-CE-market-analysis.md",
-    "_pages/projects/DYNAMO.md",
-    "_notes/digi2n-GABM-MVP-demo-structure-2025-12-15.md",
-    "_posts/2010/2010-11-22-explaining-the-evolution-of-technologies-firms-and-industries-some-notes-on-my-phd-thesis-methodology.md",
-    "_talks/2013-03-01-tutorial-1.md",
-    "assets/templates/Log_template.md",
-    "assets/templates/Log-old_template.md",
     "images/GABM-SD-EEIO_framework_2025-12-08_Slide5_conceptualizing_GABM.PNG",
     "images/GABM-SD-EEIO_framework_2025-12-08_Slide11_The_Coupling_Workflow.PNG",
     "images/2025-12-01-Franklin-the-turtle-is-prosecuted-for-War-Crimes-and-Murder-on-the-High-Seas-Will-Stancil.jpg",
