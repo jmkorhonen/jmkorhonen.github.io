@@ -273,19 +273,19 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false,
-      "daily-notes:Open today's daily note": false
+      "daily-notes:Open today's daily note": false,
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "7bd35dbd7e1cc945",
   "lastOpenFiles": [
+    "files/publications/jannesguide_prototype_web.pdf",
     "files/publications/jannesguide_prototype_a4_web.pdf",
     "files/publications/jannesguide_prototype_web_2026-10-08.pdf",
     "files/publications/jannesguide_prototype.pdf",
     "files/publications/jannesguide_prototype_web - Copy.pdf",
     "files/publications/jannesguide_prototype_a4_compact_web.pdf",
     "_posts/2026/2026-09-24_kill_all_humans_and_then_what.md",
-    "files/publications/jannesguide_prototype_web.pdf",
     "_pages/projects.md",
     "files/publications/jannesguide_prototype_2026-10-01.pdf",
     "_pages/models.md",
