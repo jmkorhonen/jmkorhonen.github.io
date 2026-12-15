@@ -22,14 +22,14 @@ tags:
   - Tools
   - JavaScript
   - Projects
-last_update: 2026-12-09 Wed 15:30
+last_update: 2026-12-15 Tue 16:21
 modified:
 ---
 This page contains plugins and extensions for [Zotero reference manager](https://www.zotero.org/). All are developed for Zotero 10 and are CC-BY-SA 4.0 unless otherwise noted.
 
 ## Helsingin Sanomat translator (v0.1.0)
 
-**[Version 0.1.0](https://github.com/jmkorhonen/jmkorhonen/blob/main/zotero/Helsingin%20Sanomat.js)| Zotero 10 | Free and open-source**
+**[Version 0.1.0](/files/zotero/Helsingin%20Sanomat.js){: download="Helsingin Sanomat.js"} | Zotero 10 | Free and open-source**
 
 This custom Zotero web translator improves how articles from the Finnish newspaper [_Helsingin Sanomat_ (hs.fi)](https://hs.fi/) are saved using the Zotero Connector browser extension.
 
@@ -39,7 +39,7 @@ The translator works with ordinary HS news articles, including subscriber-only a
 
 ### Installation
 
-1. Download the [**Helsingin Sanomat.js**]([Version 0.1.0](https://github.com/jmkorhonen/jmkorhonen/blob/main/zotero/Helsingin%20Sanomat.js)) translator file.
+1. Download the [**Helsingin Sanomat.js**](/files/zotero/Helsingin%20Sanomat.js){: download="Helsingin Sanomat.js"} translator file.
 2. In Zotero 10, open **Settings → Advanced → Files and Folders → Show Data Directory**.
 3. Quit Zotero.
 4. Copy `Helsingin Sanomat.js` into the `translators` folder inside the Zotero data directory.

@@ -7,7 +7,7 @@ toc: true
 collection: projects
 permalink: /projects/
 published: true
-last_update: 2026-12-09 Wed 15:26
+last_update: 2026-12-14 Mon 11:25
 modified:
 ---
 ## Work and research
@@ -20,7 +20,7 @@ modified:
 
 ### [KILL ALL HUMANS...and then what? Artificial intelligences remain dependent on human civilisation for their own survival](/id202609241512/)
 
-## [Zotero plugins and extensions](https://jmkorhonen.github.io/projects/zotero/)
+## [Zotero plugins and extensions](/zotero/)
 
 ### Helsingin Sanomat translator
 
