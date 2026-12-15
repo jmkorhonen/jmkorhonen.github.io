@@ -23,7 +23,7 @@ published: true
 ---
 Shares of electricity generating technologies in four sample countries. "Fossils" include coal, oil, gas and peat. "Clean" includes renewables (inc. hydro) and nuclear. Data from World Bank/IEA statistics.
 
-[!](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2012/04/electricity_from_various_sources.png)
+[!](/images/archive/2012/04/electricity_from_various_sources.png)
 
 Might want to see this as well:
 

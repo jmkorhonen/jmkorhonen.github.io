@@ -24,7 +24,7 @@ original_url: https://jmkorhonen.fi/2017/04/12/huhtikuun-12-on-luonnonsuojelun-m
 original_status: publish
 published: true
 ---
-![200px-yuri27s_night_stencil-svg](https://jannemkorhonen.wordpress.com/wp-content/uploads/2017/04/200px-yuri27s_night_stencil-svg.png)Jos nykyihmistä ylipäätään muistaa kukaan vielä miljoonan vuoden kuluttua, huhtikuun 12. tulee luultavasti olemaan niitä harvoja päivämääriä, jotka silloin elävät älykkyydet tulevat muistamaan. Silloin Homo Sapiens otti ensimmäisen haparoivan askeleen ulos älykkyyden kehdosta, kohti pitkän tähtäimen selviytymistä ja todellista pitkän tähtäimen luonnonsuojelua.
+![200px-yuri27s_night_stencil-svg](/images/archive/2017/04/200px-yuri27s_night_stencil-svg.png)Jos nykyihmistä ylipäätään muistaa kukaan vielä miljoonan vuoden kuluttua, huhtikuun 12. tulee luultavasti olemaan niitä harvoja päivämääriä, jotka silloin elävät älykkyydet tulevat muistamaan. Silloin Homo Sapiens otti ensimmäisen haparoivan askeleen ulos älykkyyden kehdosta, kohti pitkän tähtäimen selviytymistä ja todellista pitkän tähtäimen luonnonsuojelua.
 
 En ole koskaan kyennyt täysin sydämin hyväksymään kaikkia perinteisen luonnonsuojeluliikkeen piirissä vallassa olleita ajatuskulkuja. Yksi kaikkein ongelmallisimmista on ollut edelleenkin usein toistuva näkemys nykyisestä ihmiskunnasta luonnon leppymättömänä vihollisena, jonka taltuttaminen vaatii teollisen, korkeaenergisen sivilisaation loppua ja henkiinjäävän ihmiskunnan taantumista maanviljelykseen ja pientuotantoon perustuvaan talousjärjestelmään.
 

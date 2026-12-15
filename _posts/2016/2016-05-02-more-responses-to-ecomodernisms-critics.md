@@ -22,7 +22,7 @@ published: true
 ---
 Happy belated May Day to everyone, leftist and non-leftist alike! Up here above the 60th parallel, yesterday was - to me - the first real spring day of the year. I celebrated by taking my wife's bike to a ride, as my own bike is still in what's very likely its first total overhaul for 50 years or so, and ended up admiring a local Iron Age cemetery. Back then, the hill was probably an island, as the Earth's crust here was still depressed after the press of the last ice age. In the intervening millennia, however, after ice relented, the ground has been rising steadily, and continues to do so. In fact, Finland may escape the worst effects of climate change-induced sea level rise, because at current projections, land rises at about the same speed as the sea level is rising.
 
-![20160501_212634](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2016/05/20160501_212634.jpg)
+![20160501_212634](/images/archive/2016/05/20160501_212634.jpg)
 
 Which brings me back to the topic of environmentalism, yet again. I've been very busy with my PhD thesis (of which more later), and haven't had much time to follow discussions about environmental ideologies. Over the weekend, I nevertheless happened to read some very interesting writings about ecomodernism, and these sparked a desire to continue the discourse.  
 

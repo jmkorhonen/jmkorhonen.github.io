@@ -25,9 +25,9 @@ original_url: https://jmkorhonen.fi/2017/04/10/miksi-kannatan-lahes-kaikkia-paas
 original_status: publish
 published: true
 ---
-![Lämpötilan muutos ja sen vaikutukset7](https://jannemkorhonen.wordpress.com/wp-content/uploads/2017/04/lc3a4mpc3b6tilan-muutos-ja-sen-vaikutukset7.png)
+![Lämpötilan muutos ja sen vaikutukset7](/images/archive/2017/04/lc3a4mpc3b6tilan-muutos-ja-sen-vaikutukset7.png)
 
-*(Isompi kuva löytyy [klikkaamalla tästä.](https://jannemkorhonen.wordpress.com/wp-content/uploads/2017/04/lc3a4mpc3b6tilan-muutos-ja-sen-vaikutukset7.png) Kuvaa saa ja on jopa suotavaa käyttää uudelleen ja levittää.)*
+*(Isompi kuva löytyy [klikkaamalla tästä.](/images/archive/2017/04/lc3a4mpc3b6tilan-muutos-ja-sen-vaikutukset7.png) Kuvaa saa ja on jopa suotavaa käyttää uudelleen ja levittää.)*
 
 Ilmastonmuutos on aikamme keskeinen, joskaan ei ainoa ympäristöongelma. Valitettavasti - kuten kuvaamme kirjoissamme *[Uhkapeli ilmastolla](http://uhkapeli-ilmastolla.net)* ja* [Musta hevonen](https://uhkapeli-ilmastolla.net/2016/10/20/musta-hevonen-kirja-arvio-ymparistoasiantuntija-lehdessa/) - *ilmastonmuutoksen torjunnassa on edelleen onnistuttu parhaiten vahingossa. Useampi maa kykeni vähentämään päästöjään nyt tarvittavalla nopeudella rakentamalla 1980-luvulla ydinvoimaa, siitäkin huolimatta että päästöjen vähentäminen ei edes ollut tavoitteena, ja energiankulutus lisääntyi.
 

@@ -39,12 +39,12 @@ This is a problem where I would value your input, my dear reader. Please share y
 
 In order to understand the possible problem, look first at the Fig. 1 below. The graph shows a rather typical weekday load in the combined German/Austrian electricity grid (26.3.2014, to be precise: [source](http://www.transparency.eex.com/en/Statutory%20Publication%20Requirements%20of%20the%20Transmission%20System%20Operators/Power%20generation/Actual%20production%20of%20generating%20units%20of%20%E2%89%A5%20100%20MW)). From nighttime low, the load increases during the day, and falls back late in the evening. You may also note the contributions of wind (blue) and solar (yellow) power.
 
-[![Image](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/04/2014-04-08-03-22-07-pm.png?w=402)](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/04/2014-04-08-03-22-07-pm.png)
+[![Image](/images/archive/2014/04/2014-04-08-03-22-07-pm.png)](/images/archive/2014/04/2014-04-08-03-22-07-pm.png)
 *Figure 1: Total electricity production in the combined German/Austrian electricity network, 26.3.2014.*
 
 In Fig. 2, the demand is unchanged (black), but renewable production has been increased, by a factor of eight for wind power and by a factor of four for solar power. Such a scheme could, theoretically, deliver some 75% (or more - see below) of electricity from low-carbon sources. This would be a great accomplishment, even though France and Sweden did better already in the 1980s. (Note that in reality, increased penetration would slightly flatten the shape of production peaks, due to increased geographical diversity. But that's not large enough impact to be relevant for the purposes of this experiment.)
 
-[![Image](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/04/2014-04-08-03-22-24-pm.png?w=408)](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/04/2014-04-08-03-22-24-pm.png)
+[![Image](/images/archive/2014/04/2014-04-08-03-22-24-pm.png)](/images/archive/2014/04/2014-04-08-03-22-24-pm.png)
 *Figure 2: Production when solar PV generation is increased 4 and wind production 8 times from current levels. Black curve denotes demand.*
 
 As you may note, there are times when power production greatly exceeds the demand. In terms of production "lost," this in itself is not a great problem: some 13% of total solar production and about 10% of wind production go above the demand, and are either wasted or need to be stored for future use. Many renewable energy advocates - particularly those advocating for renewables only energy scenarios - would stop here and point out that overproduction is not a terribly big problem: a loss of 10-15% of daily production may be acceptable, if the prices of renewable energy sources continue to fall.
@@ -59,7 +59,7 @@ Every renewable generator wants to make money from selling electricity. In other
 
 Unfortunately, if there is excess production, it's not just the excess production that's worthless. Unless I'm mistaken, *practically all production* during hours when a) there is excess production and b) the marginal costs of that production are close to zero is nearly worthless. Figure 3 shows what will happen.
 
-[![Image](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/04/2014-04-08-03-22-43-pm.png?w=386)](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/04/2014-04-08-03-22-43-pm.png)
+[![Image](/images/archive/2014/04/2014-04-08-03-22-43-pm.png)](/images/archive/2014/04/2014-04-08-03-22-43-pm.png)
 *Figure 3: Electricity that can be sold at higher than near-zero marginal cost of solar/wind generation. Black curve denotes demand.*
 
 During daylight hours and (in this case) in the evening, electricity is basically given away for free. In fact, under some circumstances, the price can be *negative:* you may get paid for using electricity. This is because electric grid will fail just as easily under excessive load, as it will fail if the load does not meet the demand. Therefore, the grid operator may sometimes have to offload excess electricity to anyone who can waste it.
@@ -80,7 +80,7 @@ That was the theory, but how will it play out in practice? Here are some potenti
 
 3. *Under free market, the renewable energy revolution will for all intents and purposes stop dead on its tracks* once peak production regularly begins to catch up with total demand. No amount of foreseeable cost reductions will make solar PVs a competitive energy source when 75% (or more) of their production must be given away for free. Figure 4 below shows one potential scenario, where solar production increases 3.3 times, and wind power 5 times from current levels. In this case, conventional energy sources must cover for 60% of the electricity demand. This is totally incompatible with any scientifically credible *electricity *decarbonization plans - not to mention the decarbonization of the *energy system* as a whole. Furthermore, the profitability of conventional plants will be poor or nonexistent, necessitating heavy subsidies, while high share of low marginal cost production will nevertheless drive down electricity prices during peak production hours, necessitating still more subsidies for renewable generators. This is the worst case scenario: punishing subsidies all round, no worthwhile climate progress. Sadly, it is also the most likely one, in my opinion.
 
-[![Image](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/04/2014-04-08-03-22-57-pm.png?w=433)](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/04/2014-04-08-03-22-57-pm.png)
+[![Image](/images/archive/2014/04/2014-04-08-03-22-57-pm.png)](/images/archive/2014/04/2014-04-08-03-22-57-pm.png)
 *Figure 4: "Sustainable" increase in renewable generation. In financial terms, that is.*
 
 4. *Demand management, i.e. smoothing of the load curve, will not help much.* In particular, solar PV installations will hit a wall no matter how much demand management there is.

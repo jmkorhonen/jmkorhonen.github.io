@@ -32,11 +32,11 @@ The paper classifies extinction risks based on a version of [“Swiss cheese mod
 
 Like in the Swiss Cheese model – pictured below – the risk can be avoided if it can be stopped by any one layer of defense. If a dangerous process can be recognized and prevented (layer 1), OR if it can be responded to (layer 2), OR if societies are resilient enough (layer 3), the end result won’t be human extinction (or some other undesirable outcome).
 
-[![](https://i0.wp.com/jmkorhonen.net/wp-content/uploads/2022/05/pasted_image001.png?resize=1158%2C671&ssl=1)](https://i0.wp.com/jmkorhonen.net/wp-content/uploads/2022/05/pasted_image001.png?ssl=1)
+[![](/images/archive/2022/05/pasted_image001.png)](/images/archive/2022/05/pasted_image001.png)
 
 So far, this is pretty bog standard accident causation stuff. To me at least, the most useful part of this paper is the classification of risks, especially Figure 2 of the paper, which classifies the risks based on origin:
 
-[![](https://i0.wp.com/jmkorhonen.net/wp-content/uploads/2022/05/pasted_image002.png?resize=457%2C500&ssl=1)](https://i0.wp.com/jmkorhonen.net/wp-content/uploads/2022/05/pasted_image002.png?ssl=1)
+[![](/images/archive/2022/05/pasted_image002.png)](/images/archive/2022/05/pasted_image002.png)
 
 This dovetails with my thinking and actually helped to improve it. I used to classify catastrophic risks into “consumption risks” and “unilateralist’s risks”, but the words used here work better.
 

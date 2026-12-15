@@ -31,5 +31,5 @@ Inspired by[ Mark Lynas's new book "Nuclear 2.0"](http://jmkorhonen.wpcomstaging
 
 *EDIT 7.4.2014: Now with 100% more information - separated biomass, wind and solar in the graph. *
 
-[![Share of low-carbon energy from total energy supply. Based on BP statistics (2013).](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2013/07/global_energy_supply_1965-2012-from_bp2013_renewables_separated.png)](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2013/07/global_energy_supply_1965-2012-from_bp2013_renewables_separated.png)
+[![Share of low-carbon energy from total energy supply. Based on BP statistics (2013).](/images/archive/2013/07/global_energy_supply_1965-2012-from_bp2013_renewables_separated.png)](/images/archive/2013/07/global_energy_supply_1965-2012-from_bp2013_renewables_separated.png)
 *Share of low-carbon energy from total energy supply. Based on BP statistics (2013).*

@@ -36,7 +36,7 @@ Mutta vaikka virallisessa kirjanpidossa näitä vahinkoja ei huomioidakaan, luon
 
 Tällä hetkellä [hyvin maltillinen arvio](https://www.carbonbrief.org/qa-social-cost-carbon) hiilidioksidipäästöjen aiheuttamista kustannuksista on noin 40 euroa tonnilta. Tätä arviota käyttävät esimerkiksi Yhdysvaltojen nykyinen, ilmastonmuutosta epäilevä hallitus ja suuret öljy-yhtiöt sisäisessä kirjanpidossaan. Hiilidioksiditonnin hinta on myös nousussa, ja esimerkiksi Kanadassa ja Saksassa on jo sitouduttu yli 50 euron tonnihintaan. Paljon korkeampiakin arvioita on esitetty: joidenkin arvioiden mukaan hiilidioksidin hinnan pitäisi olla noin 200-220 euroa tonnilta.
 
-![äänekosken sellutehtaan vahingot](https://jannemkorhonen.wordpress.com/wp-content/uploads/2017/10/c3a4c3a4nekosken-sellutehtaan-vahingot.png)
+![äänekosken sellutehtaan vahingot](/images/archive/2017/10/c3a4c3a4nekosken-sellutehtaan-vahingot.png)
 *Äänekosken biotuotetehtaan hyödyt ja haitat puntarissa. Kuvasta kiitos Sampo Soimakalliolle.*
 
 Jos hiilidioksiditonnin hinnaksi arvioidaan varovaisesti 40 euroa, Äänekosken tehdas aiheuttaa toiminta-aikanaan kansantaloudelle vahinkoja noin 11,4 miljardin euron edestä.

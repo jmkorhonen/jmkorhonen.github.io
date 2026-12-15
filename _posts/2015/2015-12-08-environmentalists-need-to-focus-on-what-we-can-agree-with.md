@@ -22,7 +22,7 @@ original_url: https://jmkorhonen.wpcomstaging.com/2015/12/08/environmentalists-n
 original_status: publish
 published: true
 ---
-![12243281_10153168937041957_2261654246787965770_n](https://climategamble.files.wordpress.com/2015/11/12243281_10153168937041957_2261654246787965770_n.jpg)
+![12243281_10153168937041957_2261654246787965770_n](/images/archive/2015/12/environmentalists-need-to-focus-on-what-gdocs-154cdc.jpg)
 *Finnish Ecomodernists at a Climate March, 29.11.15. Photo by Meri Tuuli Lauranto.*
 
 Greetings from Paris! Despite considerable logistical difficulties, we’ve managed to hand out nearly 2000 copies of Climate Gamble to interested people around COP21 climate conference; many thanks to everyone who’ve supported our campaign so far.

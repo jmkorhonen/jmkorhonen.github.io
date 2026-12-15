@@ -29,13 +29,13 @@ These words could have been used to describe the threat faced by the world’s d
 
 The task ahead can be summarized very briefly. Global greenhouse gas emissions, most notably carbon dioxide, have to fall significantly. The only viable strategy for doing this is simple: electrify everything and clean up electricity generation. Those activities that cannot be electrified have to be restricted according to the availability of low-emission fuels, such as electrolytically produced hydrogen and synthetic methane, or discontinued altogether. At the same time, we have to turn deforestation into reforestation, globally, and reduce material consumption in order to halt and reverse the ongoing, currently accelerating and extremely worrisome loss of biodiversity. We also have to transform our current agricultural practices, transitioning away from a system that is utterly dependent on fossil fuel “energy subsidies”. All this has to happen while we simultaneously ensure that the transition does not exacerbate economic and social inequalities, nationally or globally.
 
-![JOS YRITTÄISIMME PELASTAA MAAILMAN(1)](https://i0.wp.com/jmkorhonen.net/wp-content/uploads/2020/01/jos-yrittc384isimme-pelastaa-maailman1.png?resize=960%2C540&ssl=1)
+![JOS YRITTÄISIMME PELASTAA MAAILMAN(1)](/images/archive/2020/01/jos-yrittc384isimme-pelastaa-maailman1.png)
 
 After decades of inaction, some are now surprised that we no longer have further decades for inaction. There is still time, but major changes have to be initiated within this decade. For example, our energy production system has to rapidly transition from its current, fossil fuel dominated state to almost completely zero emission system. This is just one of the necessary measures, and by no means sufficient by itself, but it serves to illustrate the vastness of the challenge.
 
 Below is a rough diagram exploring what a sustainable energy system of the future might look like. In the diagram, I’ve assumed that the global energy generation increases from its current power level, about 18 terawatts (TW), to 30 terawatts, in order to end energy poverty once and for all. (This figure is not a result of any specific calculation, and only serves to illustrate the magnitudes.) As a rough guesstimate, one could assume that one half of this might be delivered by wind power, about one third by solar, and the remainder would come from a mix of hydropower, nuclear energy, and other sources.
 
-![JOS YRITTÄISIMME PELASTAA MAAILMAN(2).png](https://i0.wp.com/jmkorhonen.net/wp-content/uploads/2020/01/jos-yrittc384isimme-pelastaa-maailman2.png?resize=960%2C540&ssl=1)
+![JOS YRITTÄISIMME PELASTAA MAAILMAN(2).png](/images/archive/2020/01/jos-yrittc384isimme-pelastaa-maailman2.png)
 
 In this case, assuming conservatively that wind turbines last on average 25 years before replacement and depending on average power, the world would have to build up the capacity to construct and install something between 400 000 and 700 000 wind turbines annually, in perpetuity. Such a construction capacity would permit us to build and upkeep between 9 to 15 million wind turbines globally, and deliver about 15 terawatts of average power.
 
@@ -43,7 +43,7 @@ In 2018, approximately 20 000 wind turbines, averaging at about 2.5 megawatts of
 
 Nevertheless, we know that such an undertaking is doable. For instance, between 1939 and 1944, United States alone increased its aircraft production 32-fold, from less than 3000 aircraft in 1939 to a peak of 93 600 aircraft in 1944. Additionally, the numbers alone do not tell the whole story: where the planes of 1939 were mostly light, 1- or 2-engined civilian models, the vast majority of those produced in 1944 were massively complex, up to 4-engined war machines bristling with the latest technology. At the same time, the forges of democracy delivered up to 50 cargo ships per day, two fully equipped aircraft carriers per week, and a tank every 26 minutes. All this was achieved despite disruptions and material shortages caused by the war, while over 12 million youth of prime working age, nearly 9 percent of the whole population, were away, fighting on air, land and sea in every corner of the globe.
 
-![b-24_willow-run](https://i0.wp.com/jmkorhonen.net/wp-content/uploads/2020/01/b-24_willow-run.jpg?resize=1080%2C811&ssl=1)
+![b-24_willow-run](/images/archive/2020/01/b-24_willow-run.jpg)
 
 _B-24 Liberator bombers on assembly line at the Willow Run plant. At its peak, the mile-long assembly line of this Ford-operated factory, completed in 1941, delivered a flight ready bomber every 59 minutes. Willow Run was just one of five B-24 Liberator assembly sites, and B-24 was just one of many heavy bombers produced during the war._
 
@@ -75,6 +75,6 @@ Twitter:
 
 @jmkorhonen
 
-![jos-yrittc384isimme-pelastaa-maailman](https://i0.wp.com/jmkorhonen.net/wp-content/uploads/2020/01/jos-yrittc384isimme-pelastaa-maailman.png?resize=960%2C540&ssl=1)
+![jos-yrittc384isimme-pelastaa-maailman](/images/archive/2020/01/jos-yrittc384isimme-pelastaa-maailman.png)
 
-![834px-we_can_do_it_nara_535413_-_restoration_2](https://i0.wp.com/jmkorhonen.net/wp-content/uploads/2020/01/834px-we_can_do_it_nara_535413_-_restoration_2.jpg?resize=834%2C1080&ssl=1)
+![834px-we_can_do_it_nara_535413_-_restoration_2](/images/archive/2020/01/834px-we_can_do_it_nara_535413_-_restoration_2.jpg)

@@ -26,7 +26,7 @@ original_url: https://jmkorhonen.wpcomstaging.com/2012/06/25/is-it-ok-to-record-
 original_status: publish
 published: true
 ---
-[!](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2012/06/img_20120625_134934.jpg)
+[!](/images/archive/2012/06/img_20120625_134934.jpg)
 *Is this fair use?*
 
 Yours truly, a humble and stupid PhD student, recently committed an embarassing faux pas in a conference. While listening intently to a very interesting and relevant presentation in a packed plenary session, I was photographing the slides (thick with text and graphics, as usual) instead of trying to divide my attention between listening and making notes. However, one of the conference organizers noticed my efforts and politely asked whether I had asked the presenter the permission to record the presentation.

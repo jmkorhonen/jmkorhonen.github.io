@@ -39,11 +39,11 @@ The existing Russian defense industry is unable to produce modern or even simpli
 
 Post-2014 export controls seem to have caused considerable problems for the Russian arms industry. [A study published in 2021](https://www.researchgate.net/publication/348463682_Actual_problems_and_limiting_factors_in_the_development_of_the_Russian_military-industrial_complex) suggests that Russian defense industry production increased until 2016, but has been declining since. The study argues that this is mainly due to wear and tear of fixed assets, such as machine tools, and lack of renewal investment. Furthermore, production infrastructure in general is aging. Buildings and supply lines, such as electric, water, and gas lines, are in poor condition and their failures hinder production. Considerable renovations would be needed to repair them to good order. To further complicate the problem, the Russian defense industry also suffers from recruitment problems and a decline in the human capacity as old, skilled workers retire and accumulated experience is lost. 
 
-![](https://lh5.googleusercontent.com/s3Ke_bRj6IHd_FCsAlOJfH97sGjGCpHYXqdwG7QLr4K0QRusk7Irph4OzklKkuRUC8B2NJadBy-QVTayX5UNPykBP8Upvqv6A0gGI-YifPHtTj9Ztlfbuv6BoQe275BG9tCs8rhkediguJfBh_pugo3h99QdwIOVpsRvUu6xZogF1dVzOqrIExTsRw)
+![](/images/archive/2022/09/russian-industrial-mobilization-cannot-a-gdocs-548e38.png)
 
 Gregova et al (2021),  [“Actual problems and limiting factors in the development of the Russian military-industrial complex.”](https://www.researchgate.net/publication/348463682_Actual_problems_and_limiting_factors_in_the_development_of_the_Russian_military-industrial_complex)
 
-![](https://lh5.googleusercontent.com/t2nnbGctw87Nd14FT46nLl_LNQK4frUbKRBz2iWLRCM7sJhEKSSktZ1ErRnUJYNZ0e5IDUcPpT8UHV1Fyx0n7wIQ20wuSgPY5yqaWa7v67daB8lAAFXMq50LW23iRwuLVIZfggTQq79GpArjR8iKe-bGjEjI4NpnyylB6PeMEssylcX82YWVY6jRiA)
+![](/images/archive/2022/09/russian-industrial-mobilization-cannot-a-gdocs-3799ee.png)
 
 Gregova et al (2021),  [“Actual problems and limiting factors in the development of the Russian military-industrial complex.”](https://www.researchgate.net/publication/348463682_Actual_problems_and_limiting_factors_in_the_development_of_the_Russian_military-industrial_complex)
 

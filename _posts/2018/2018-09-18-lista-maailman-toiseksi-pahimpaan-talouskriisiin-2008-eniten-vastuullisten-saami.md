@@ -24,4 +24,4 @@ original_url: https://jmkorhonen.fi/2018/09/18/lista-maailman-toiseksi-pahimpaan
 original_status: publish
 published: true
 ---
-![white](https://jannemkorhonen.wordpress.com/wp-content/uploads/2018/09/white.jpg)
+![white](/images/archive/2018/09/white.jpg)

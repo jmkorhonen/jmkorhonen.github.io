@@ -23,10 +23,10 @@ original_url: https://jmkorhonen.wpcomstaging.com/2015/11/30/finnish-ecomodernis
 original_status: publish
 published: true
 ---
-![12301565_10206223057196715_9159852688612747975_n](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2015/11/12301565_10206223057196715_9159852688612747975_n.jpg)
+![12301565_10206223057196715_9159852688612747975_n](/images/archive/2015/11/12301565_10206223057196715_9159852688612747975_n.jpg)
 *Helsinki Climate March, 29th Nov 2015. Photo (c) Meela Leino. One Ecomodernist banner is visible on the right; another one was attacked, unfortunately.*
 
-![12243281_10153168937041957_2261654246787965770_n](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2015/11/12243281_10153168937041957_2261654246787965770_n.jpg)
+![12243281_10153168937041957_2261654246787965770_n](/images/archive/2015/11/12243281_10153168937041957_2261654246787965770_n.jpg)
 *Ecomodernists on the move. "Lisää ydinvoimaa" = "More nuclear power." Photo (c) Meri-Tuuli Lauranto*
 
 Last Sunday, members of the Finnish Ecomodernist Society participated in the worldwide Climate March in Helsinki. This was probably the first time ecomodernists took part in a demonstration, and as such, a historical moment.

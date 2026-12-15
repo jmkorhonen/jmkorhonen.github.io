@@ -27,7 +27,7 @@ original_url: https://jmkorhonen.wpcomstaging.com/2013/11/29/graphic-of-the-week
 original_status: publish
 published: true
 ---
-[![Image](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2013/11/screenshot-2013-11-29-13-56-32.png?w=487)](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2013/11/screenshot-2013-11-29-13-56-32.png)
+[![Image](/images/archive/2013/11/screenshot-2013-11-29-13-56-32.png)](/images/archive/2013/11/screenshot-2013-11-29-13-56-32.png)
 *Figure 2 from Vidal, Góffe & Arndt (2013:896) shows the demand of some raw materials based on WWF's prediction for wind and solar energy production reaching 25 000 TWh by 2050. Open and closed symbols correspond to different volumes of raw material required to construct different types of photovoltaic panels.*
 
 It is well known that there is no such thing as a free lunch. However, it is somewhat less known that there is no such thing as free energy, either.
@@ -50,7 +50,7 @@ In a very real sense, these materials can be thought of as the "fuels" or "consu
 
 But wait! Aren't I forgetting something, namely the fuel that nuclear fission uses, and the huge underground caverns required for the disposal of the waste? Indeed, so here's the second graphic of the day: the rough estimate of mining requirements for various energy sources, per megawatt hour produced.
 
-[![Calculated after Vidal & Arndt (2013b) and various sources for mining requirements. Uranium mining is assumed to take place at the poorest primarily uranium-producing mines (ore grade 0,1%); other materials are computed using average ore grades and average recycling levels (30% for steel, 10% for concrete, 22% for aluminum, 35% for copper).](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2013/11/screenshot-2013-11-29-14-41-15.png)](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2013/11/screenshot-2013-11-29-14-41-15.png)
+[![Calculated after Vidal & Arndt (2013b) and various sources for mining requirements. Uranium mining is assumed to take place at the poorest primarily uranium-producing mines (ore grade 0,1%); other materials are computed using average ore grades and average recycling levels (30% for steel, 10% for concrete, 22% for aluminum, 35% for copper).](/images/archive/2013/11/screenshot-2013-11-29-14-41-15.png)](/images/archive/2013/11/screenshot-2013-11-29-14-41-15.png)
 *Calculated after Vidal & Arndt (2013) and various sources for mining requirements. Uranium mining is assumed to take place at the poorest primarily uranium-producing mines (ore grade 0,1%); other materials are computed using average ore grades and average recycling levels (30% for steel, 10% for concrete, 22% for aluminum, 35% for copper). Geological repository mining requirements are estimated according to Posiva reports.*
 
 You may note that nuclear energy's estimate - and that's what these are, estimates - is dominated by uranium mining. I deliberately used the low-end value for uranium ore grade, and omitted both In-Situ Leaching and byproduct mining operations, which would decrease the mining requirement considerably. In fairness, I did the same for other materials, although some appreciable amounts of iron and copper are recovered from byproducts. I also omitted the high-end estimate for solar PV, because that would have messed up the graphic: the total runs to staggering 611 kg of mining operations per MWh produced.

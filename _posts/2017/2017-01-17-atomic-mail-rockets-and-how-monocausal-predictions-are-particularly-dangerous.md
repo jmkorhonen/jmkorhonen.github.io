@@ -34,11 +34,11 @@ While the Regulus experiment was no more than a publicity stunt advertising the 
 
 In hindsight, the logic behind such predictions is easy to understand. From early 1800s, [the speed of transport had increased relentlessly](http://dsl.richmond.edu/historicalatlas/138/a/?sidebar=text). As muddy roads and horse-drawn wagons gave way to railroads and sailing ships, always subject to vagaries of weather, were supplanted with steamships, rates of travel increased significantly. With the coming of the aeroplane, speeds increased even further and faster. In the 1950s, airspeed records were broken monthly, and almost all forecasters expected that the rapid increase in airplane speed would continue until most of the flying - both commercial and military - would happen much faster than the speed of sound. Rockets and missiles would only be the ultimate expression of this trend, capable of traversing the world at Mach 11 or more and hauling time-critical payloads (nuclear warheads, mail, [rescue specialists riding manned missiles](https://en.wikipedia.org/wiki/Thunderbirds_machines#Thunderbird_1)) to their destinations.
 
-![550px-flight_airspeed_records_over_time-svg](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2017/01/550px-flight_airspeed_records_over_time-svg.png)
+![550px-flight_airspeed_records_over_time-svg](/images/archive/2017/01/550px-flight_airspeed_records_over_time-svg.png)
 
 Furthermore, mail delivery had historically provided an important impetus for increasing rates of travel. Regular steamship service across the Atlantic owed much to desire to speed up mail delivery, and the earliest true commercial use of airplanes was likewise in mail flying. It was not unreasonable to believe that rockets, too, would find civilian use in the same role. As they were only linear extrapolations from history, 1950s forecasts of rocket mail were not (as far as I'm aware) controversial in the slightest.
 
-![uses-of-atomic-power-to-benefit-civilization](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2017/01/uses-of-atomic-power-to-benefit-civilization.jpg)
+![uses-of-atomic-power-to-benefit-civilization](/images/archive/2017/01/uses-of-atomic-power-to-benefit-civilization.jpg)
 *Atomic mail rockets, soon irradiating a postal office near you. Thanks to @NuclearAnthro for the picture, original source unknown.*
 
 Of course, in hindsight we also know that this didn't happen. There are no regular postal missile runs, and many see the very idea as just another ridiculous example of 1950s-era belief in inevitable march of science and technology.

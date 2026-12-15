@@ -29,7 +29,7 @@ Kun metrin päässä seisonut jääkaappipakastinyhdistelmän kokoinen korsto mu
 
 Ihmistankki oli huomannut sormessani kiiluvan erikoisen näköisen sormuksen, eikä selvästikään pitänyt todennäköisenä, että tuolloin kukkakepin ja goottirokkarin epäpyhän suhteen hedelmältä näyttänyt hujoppi olisi "ansainnut" sen. Nopea ja totuudenmukainen vastaus kuitenkin pelasti tilanteen, ja päädyin kuuntelemaan itseäni noin kolme kertaa suuremman miehen muistoja Libanonista ja Bosniasta.
 
-![OLYMPUS DIGITAL CAMERA](https://jannemkorhonen.wordpress.com/wp-content/uploads/2018/05/pirunnyrkki-2-copy.jpg)
+![OLYMPUS DIGITAL CAMERA](/images/archive/2018/05/pirunnyrkki-2-copy.jpg)
 *Salaseuran merkki.*
 
 Suomalaisten ja vähemmässä määrin pohjoismaisten rauhanturvaajien epäviralliseksi tunnukseksi noussut älypelisormus, pirunnyrkki, ei ole rauhanturvaajien keksintö. Tämä erikoinen sormusmalli on kotoisin Lähi-Idästä, josta sen löysivät Libanonissa toimineisiin UNIFIL-joukkoihin vuosien 1982-2001 välillä kuuluneet rauhanturvaajat. Selkeästi erottuvan ulkonäkönsä ja lukuisia perheenjäseniä ja tuttavia vuosien varrella turhauttaneen kokoamisensa vaikeuden ansiosta sormuksesta tuli rauhanturvaajien keskuudessa suosittu muisto. Kun itse palvelin rauhanturvaajana Kosovossa, suomalaisten omassa kenttäkaupassa myytiin kattavaa valikoimaa eri kokoisia pirunnyrkkejä. Tuolloin ainakin oman joukkueeni perinne oli, että sormuksen käyttöoikeus piti ansaita: kukaan ei varsinaisesti kieltänyt vain ostamasta sormusta, mutta sitä "ansaitsematta" kantava tulokas olisi joutunut naurunalaiseksi. (Muistan tapauksen, jossa eräs onneton sovitti ostamaansa sormusta julkisesti ennen aikojaan. Palaute oli välitöntä eikä sen sisältö jäänyt epäselväksi.)
@@ -54,5 +54,5 @@ Tämän sanon siltikin, vaikka itseäni ei juurikaan kiinnosta, miten ihmiset pu
 
 [Humalajoki, R. (2017). Alkuperäiskansat, kulttuurinen omiminen ja asuttajakolonismi. Antroblogi, 14.11.2017.](https://antroblogi.fi/2017/11/alkuperaiskansat-ja-asuttajakolonialismi/)
 
-![OLYMPUS DIGITAL CAMERA](https://jannemkorhonen.wordpress.com/wp-content/uploads/2018/05/pirunnyrkki-1-copy.jpg)
+![OLYMPUS DIGITAL CAMERA](/images/archive/2018/05/pirunnyrkki-1-copy.jpg)
 *Pirunnyrkki luonnollisessa muodossaan.*

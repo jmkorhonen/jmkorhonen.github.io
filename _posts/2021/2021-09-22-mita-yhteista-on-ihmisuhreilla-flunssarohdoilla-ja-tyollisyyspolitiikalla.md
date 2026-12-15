@@ -56,7 +56,7 @@ Mutta onko päätöksillä ja muutoksilla yhteys, vai sekoitetaanko korrelaatio 
 
 Uskon silti, että tiedon ja ymmärryksen lisääntyessä opimme ennen pitkää palvomaan myös jumalia, jotka eivät vaadi ihmisten uhraamista laisinkaan.
 
-[![Abraham uhraamassa poikaansa](https://jannemkorhonen.wordpress.com/wp-content/uploads/2021/09/abraham-uhraa.jpg?w=682)](https://twitter.com/chest_mop/status/1440619065500790788?s=20)
+[![Abraham uhraamassa poikaansa](/images/archive/2021/09/abraham-uhraa.jpg)](https://twitter.com/chest_mop/status/1440619065500790788?s=20)
 Lisäys: "Abraham uhraa tulevat sukupolvet ja muun lajiset eläimet kapitalismin jumalalle." Kuva Philippe de Champaigne (1602-1624), kuvateksti Tom Pesch.
 
 ## Lähteet

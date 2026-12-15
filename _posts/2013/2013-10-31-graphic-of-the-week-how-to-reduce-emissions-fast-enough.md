@@ -32,7 +32,7 @@ original_url: https://jmkorhonen.wpcomstaging.com/2013/10/31/graphic-of-the-week
 original_status: publish
 published: true
 ---
-[![Three countries and one energy policy that have achieved required CO2 emission reduction rates - and one who hasn't](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2013/10/which_countries_have_reduced_co2_the_fastest.png)](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2013/10/which_countries_have_reduced_co2_the_fastest.png)
+[![Three countries and one energy policy that have achieved required CO2 emission reduction rates - and one who hasn't](/images/archive/2013/10/which_countries_have_reduced_co2_the_fastest.png)](/images/archive/2013/10/which_countries_have_reduced_co2_the_fastest.png)
 *Three countries and one energy policy that have achieved required CO2 emission reduction rates - and one who hasn't*
 
 According to most estimates, we really are running out of time for the required CO2 emission reductions. Even if we were to achieve peak emissions by 2016, we'd still need global emission reduction rates of around 3% per year - all the way to 2050.

@@ -44,17 +44,17 @@ In summary, we believe things are not as black and white as the traditional envi
 
 We also believe in evidence-based policy making. As of now, evidence still suggests that even the best achievements of renewable energy, laudable as they are, have come nowhere close to achieving the carbon cuts now needed. In fact, as we make clear in *[Climate Gamble](http://climategamble.net),* the decarbonisation records are still held by countries who decarbonised by accident, with nuclear power.
 
-![150521_Climate_Gamble_image.010](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2015/12/150521_climate_gamble_image-010.png)
+![150521_Climate_Gamble_image.010](/images/archive/2015/12/150521_climate_gamble_image-010.png)
 *Best 10-year per capita decarbonisation rates achieved. From CDIAC data.*
 
 Furthermore, evidence also suggests that scenarios where world energy demand is to be met with renewables alone make heroic assumptions about reducing total energy demand, while simultaneously assuming even more heroic increases in build rates of new energy generation.
 
-![150521_Climate_Gamble_image.006](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2015/12/150521_climate_gamble_image-006.png)
+![150521_Climate_Gamble_image.006](/images/archive/2015/12/150521_climate_gamble_image-006.png)
 *Sustained energy efficiency increase and new energy build rates that are required for 100% RE and technology neutral climate mitigation. Based on Loftus et al. (2015), A critical review of global decarbonization scenarios: what do they tell us about feasibility? Wiley Interdisciplinary Reviews: Climate Change 6(1), 93-112.*
 
 Had Jim Green bothered to read our book or check the statistics himself, he would have learned that our assertion he ridicules is perfectly correct. Even the much-maligned Olkiluoto 3 nuclear project in Finland turns out to be very fast way of adding low-carbon energy production, when this is compared in any meaningful way to any real-world combination of alternatives. In terms of kilowatt hours of generation added per capita (a comparison that actually downplays what nuclear energy has historically done: a GDP- or PPP-normalised comparison would have been even more relevant), Olkiluoto 3 turns out to be some 50% faster (or better, depending on your viewpoint) than the entire wind power project of Denmark, for example - and well over two times faster than the oft-lauded accomplishments of Germany in both wind and solar combined. Granted, we believe and earnestly hope that these renewable records will be broken in the future, but it is still clear that even badly managed nuclear projects can add substantial chunks of low-carbon energy generation reasonably rapidly. Nuclear is no silver bullet, but it is a powerful tool we shouldn’t dismiss lightly. What’s more, we believe we should work towards solving the problems of nuclear power, not just point them out: for example, developing new reactor types to deal with long-lived waste should be a priority for everyone concerned about nuclear waste.
 
-![150521_Climate_Gamble_image.011](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2015/12/150521_climate_gamble_image-011.png)
+![150521_Climate_Gamble_image.011](/images/archive/2015/12/150521_climate_gamble_image-011.png)
 
 We are not as arrogant as to claim to know how exactly the world is powered in 2050, 35 years from now. Questions such as these are highly complex and there are no exact answers. We only believe that it is far too early to entirely foreclose some options for the entire planet. We also believe that the desire for some to do so has more to do with all too human tendencies for ex post rationalisation, confirmation bias and groupthink than with genuinely balanced appraisal of alternatives.
 

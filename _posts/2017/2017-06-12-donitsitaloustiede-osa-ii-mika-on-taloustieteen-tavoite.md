@@ -49,12 +49,12 @@ Tarvitsemme siis vaihtoehtoja valtavirta-ajattelulle ja sen ajattelua rajoittavi
 
 Raworthin parannusehdotus on sekä yksinkertainen että radikaali: taloustieteen kuva maailmasta pitää korvata paremmalla kuvalla. Tällä hetkellä vallitseva talousajattelu voidaan tiivistää yhteen yksinkertaiseen kuvaajaan.
 
-![south_korea27s_exponential_economic_growth](https://jannemkorhonen.wordpress.com/wp-content/uploads/2017/06/south_korea27s_exponential_economic_growth.png)
+![south_korea27s_exponential_economic_growth](/images/archive/2017/06/south_korea27s_exponential_economic_growth.png)
 *Bruttokansantuotteen (eksponentiaalinen) kehitys. Kuva: Wikimedia Commons*
 
 Mutta entäpä jos korvaisimme tuon kuvan maailmaa paremmin kuvaavalla kuvalla?
 
-![raworth_donitsitalous_kuva](https://jannemkorhonen.wordpress.com/wp-content/uploads/2017/06/raworth_donitsitalous_kuva.png)
+![raworth_donitsitalous_kuva](/images/archive/2017/06/raworth_donitsitalous_kuva.png)
 *Raworthin donitsi: keskiössä ihmisten tarpeet, rajoittavana tekijänä planeettajärjestelmän reunaehdot.*
 
 Tämä on se kuuluisa Raworthin donitsi ja "donitsitaloustieteen" keskeisin kuvaaja. (Editoitava PowerPoint-versio [löytyy täältä](https://jannemkorhonen.wordpress.com/wp-content/uploads/2017/06/raworth_donitsitalous_kuva.pptx).) Donitsin keskiössä on ihmiselon sosiaalinen perusta: tasa-arvoinen oikeus ihmisarvoiseen elämään riittäviin materiaalisiin ja henkisiin hyödykkeisiin kuten ruokaan, asumiseen, toimeentuloon ja osallistumiseen. Ulkokehällä ihmiskunnan mahdollisuuksia rajoittavat niinsanotut planetaariset raja-arvot, eli se, miten paljon voimme käyttää planeettamme energia- ja materiaalivirtoja ilman, että siitä aiheutuu haittaa meille, jälkeläisillemme, tai ympäristölle. Talousjärjestelmämme tulisi olla näiden kahden rajan välissä toimiva renki, jonka tavoite on tyydyttää ihmisten perimmäiset tarpeet ilman, että ylitämme planeettamme sietokyvyn.

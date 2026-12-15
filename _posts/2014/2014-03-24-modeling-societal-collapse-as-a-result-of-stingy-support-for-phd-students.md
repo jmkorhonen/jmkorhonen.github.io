@@ -31,7 +31,7 @@ However, these explanations do not focus on what seems to us to be the most pert
 
 In particular, environmental literature is well aware of the potential of technology in reducing environmental impacts. From Ehrlich and Holdren (1971), we know that the human impact on the environment can be described by a following equation:
 
-[![Image](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/03/codecogseqn-4.png?w=133)](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/03/codecogseqn-4.png)
+[![Image](/images/archive/2014/03/codecogseqn-4.png)](/images/archive/2014/03/codecogseqn-4.png)
 
 where I stands for Impact, P for Population, A for its Affluence, and T for Technology. Improvements in technological efficiency can reduce resource intensiveness, and therefore reduce the variable T (see also Chertow, 2000). Technological change can even allow us to substitute between different resources, as was the case when whale oil business was outcompeted by mineral oils.
 
@@ -41,36 +41,36 @@ To test this intuition, we develop a simplified computer model. Following the le
 
 The growth of this variable is dictated by the equation
 
-[![Image](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/03/codecogseqn-5.png?w=150)](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/03/codecogseqn-5.png)
+[![Image](/images/archive/2014/03/codecogseqn-5.png)](/images/archive/2014/03/codecogseqn-5.png)
 
 where *Q_PhD* is a constant denoting the share of PhD students in a population and *c* is a constant. Increase in *T* will diminish the environmental impact of the population, or degradation of nature *dN_d* as follows:
 
-[![Image](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/03/codecogseqn-6.png?w=106)](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/03/codecogseqn-6.png)
+[![Image](/images/archive/2014/03/codecogseqn-6.png)](/images/archive/2014/03/codecogseqn-6.png)
 
 where a is a constant. Finally, we initialize the system with a fixed initial stock of Nature (*N_init*), and adjust the renewal of natural resources *dN_r *so that it depends on the current stock of Nature and will not cause the stock of Nature to exceed its original maximum:
 
-[![Image](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/03/codecogseqn-7.png?w=204)](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/03/codecogseqn-7.png)
+[![Image](/images/archive/2014/03/codecogseqn-7.png)](/images/archive/2014/03/codecogseqn-7.png)
 
 where *b* is a constant. A system dynamics diagram of the model can be found in Figure 1 below. The model has been implemented on NetLogo (Wilensky, 1999), based on a predator-prey model by Wilensky (2005).
 
-[![Image](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/03/screenshot-2014-03-24-16-47-48.png?w=518)](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/03/screenshot-2014-03-24-16-47-48.png)
+[![Image](/images/archive/2014/03/screenshot-2014-03-24-16-47-48.png)](/images/archive/2014/03/screenshot-2014-03-24-16-47-48.png)
 *Figure 1. System dynamics diagram of the model.*
 
 Results
 
 The results of three representative scenarios are shown below. In the Scenario 1, the society chooses not to support PhD students at all (Q_PhD = 0). As can be seen from the Fig. 2, this forces the society into a cycle of growths and collapses, with a downward trend in the population peaks. We posit that such a scenario - lack of support for PhD students - is as likely a cause for the collapse of historical civilizations as any single reason so far suggested.
 
-[![Image](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/03/screenshot-2014-03-24-16-26-09.png?w=546)](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/03/screenshot-2014-03-24-16-26-09.png)
+[![Image](/images/archive/2014/03/screenshot-2014-03-24-16-26-09.png)](/images/archive/2014/03/screenshot-2014-03-24-16-26-09.png)
 *Figure 2: Cyclical collapse of a society that does not support PhD students.*
 
 In the Scenario 2, the society chooses to support PhD students rather stingily (Q_PhD = 0.05). Figure 3 shows the results: in this case, the population will suffer from several collapses before stock of technology allows it to transcend the limits of natural stocks.
 
-[![Image](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/03/screenshot-2014-03-24-16-27-03.png?w=549)](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/03/screenshot-2014-03-24-16-27-03.png)
+[![Image](/images/archive/2014/03/screenshot-2014-03-24-16-27-03.png)](/images/archive/2014/03/screenshot-2014-03-24-16-27-03.png)
 *Figure 3: A cycle of booms and busts, followed by breakout, experienced by a society that offers only limited support to PhD students.*
 
 Finally, in the Scenario 3, the society supports PhD students generously (Fig. 4). Collapse is avoided entirely, allowing the population to grow nearly exponentially.
 
-[![Image](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/03/screenshot-2014-03-24-16-28-35.png?w=546)](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/03/screenshot-2014-03-24-16-28-35.png)
+[![Image](/images/archive/2014/03/screenshot-2014-03-24-16-28-35.png)](/images/archive/2014/03/screenshot-2014-03-24-16-28-35.png)
 *Figure 4: Near-exponential growth in a society that generously supports PhD students.*
 
 Conclusions

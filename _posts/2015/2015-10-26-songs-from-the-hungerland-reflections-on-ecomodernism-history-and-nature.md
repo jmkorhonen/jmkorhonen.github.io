@@ -32,7 +32,7 @@ published: true
 
  in response to 21.10.15 The Guardian opinion piece: [The Brave New World of Ecomodernism](http://www.theguardian.com/environment/climate-consensus-97-per-cent/2015/oct/20/the-brave-new-world-of-ecomodernism) 
 
-[![Legs at Nuuksio](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2015/10/legs-at-nuuksio.png?w=660)](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2015/10/legs-at-nuuksio.png)
+[![Legs at Nuuksio](/images/archive/2015/10/legs-at-nuuksio.jpg)](/images/archive/2015/10/legs-at-nuuksio.jpg)
 *My feet, enjoying a rest at one of the natural parks Finland was able to set aside in the 1900s as a result of more scientific forestry and increasing energy surplus that freed the majority population from having to work the land, no matter what they would have wished to do.*
 
 During spring and summer 2014, I spent many nights under the Finnish sky. Early the next morning where the picture above was taken, I was awakened not by an alarm, but by a deep, incessant honk-honk-honk of a whooper swan coming closer. I woke up just in time to see the majestic white bird, still honking like an organ pipe stuck on repeat, pass low over the glass-calm waters of the lake less than hundred meters from where I had set my camp. Unperturbed by my presence, he — or possibly she, since with swans it’s difficult to tell — seemed to hoot his pleasure for the coming of the spring and the thrill of flying so low over the smooth, mirror-like surface.
@@ -71,7 +71,7 @@ For not long ago, merely surviving Finland’s sub-Arctic climate took its toll 
 
 Topelius was not alone with his warnings. Deforestation had been notable as early as in the late 1600s, even though, or more precisely because, almost everyone in Finland practiced what we would today call “low intensity” agriculture. Most of the paintings depicting Southern or Western Finnish towns and villages in the 1800s show vistas almost denuded of trees. Having to obtain firewood from ten, twenty, or even thirty kilometres from home was simply a part of life for many, just as it is today in places where firewood is still used for everyday fuel.
 
-[![Raatajat rahanalaiset](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2015/10/raatajat_rahanalaiset.jpg?w=660)](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2015/10/raatajat_rahanalaiset.jpg)
+[![Raatajat rahanalaiset](/images/archive/2015/10/raatajat_rahanalaiset.jpg)](/images/archive/2015/10/raatajat_rahanalaiset.jpg)
 *"Raatajat rahanalaiset:" Low-intensity slash-and-burn agriculture in practice, in a painting by Eero Järnefelt from 1893. Image from Wikipedia.*
 
 The contrast to Finland of today is remarkable. One of my enduring memories is a descent to Kuopio airport one bright summer day more than a decade ago: from horizon to horizon, all one could see was an endless expanse of emerald green highlighting the deep sapphire of the lakes, until mere seconds before the plane touched down in a canyon of spruces, reaching for the skies from immediately beyond the runway perimeter.
@@ -88,7 +88,7 @@ Naturally, the hungry ate what they could. Elk, whooper swan and other large ani
 
 Even today, this part of the country is informally called the Hungerland.
 
-[![alue, jossa syötiin normaalivuosinakin pettua. Perustuu Suomen Talousseuran tiedusteluihin 1800-l alkupuolelta. Korhonen 1987, Kuisma 1997142_1](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2015/10/alue-jossa-syc3b6tiin-normaalivuosinakin-pettua-perustuu-suomen-talousseuran-tiedusteluihin-1800-l-alkupuolelta-korhonen-1987-kuisma-1997142_1.jpg?w=178)](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2015/10/alue-jossa-syc3b6tiin-normaalivuosinakin-pettua-perustuu-suomen-talousseuran-tiedusteluihin-1800-l-alkupuolelta-korhonen-1987-kuisma-1997142_1.jpg)
+[![alue, jossa syötiin normaalivuosinakin pettua. Perustuu Suomen Talousseuran tiedusteluihin 1800-l alkupuolelta. Korhonen 1987, Kuisma 1997142_1](/images/archive/2015/10/alue-jossa-syc3b6tiin-normaalivuosinakin-pettua-perustuu-suomen-talousseuran-tiedusteluihin-1800-l-alkupuolelta-korhonen-1987-kuisma-1997142_1.jpg)](/images/archive/2015/10/alue-jossa-syc3b6tiin-normaalivuosinakin-pettua-perustuu-suomen-talousseuran-tiedusteluihin-1800-l-alkupuolelta-korhonen-1987-kuisma-1997142_1.jpg)
 *Hatched: areas of Finland where pettu was a staple food, based on surveys from the early 1800s. From p. 142, Kuisma (1997). Tuli leivän antaa. Suomen ekohistoria. Gummerus, Helsinki.*
 
 In such circumstances, no one was much interested in conserving forests or other natural features simply for conservation’s sake alone. Even long afterwards the mere thought was absurd: I well recall the attitudes people my grandparent’s age had towards “tree huggers” who dared to propose that perhaps not all land should be harnessed to agriculture, industrial forestry or mining to the extent physically possible. To these people in a small agro-forestry community in Eastern Finland, where weather is even more severe and whose rolling hills are even more barren than around relatively benign and fertile Nuuksio, to people who had lived the years when everything was rationed and whose own grandparents had lived the Years of Great Hunger, not putting one’s hand to the plow or not pitting the axe against a tree were abominations.
@@ -141,7 +141,7 @@ This is the importance of energy density. This is where E = mc2 cannot be beat.
 
 Besides: In 1993, whenever I felt the cold creeping in, I simply flipped a switch on the heater. Only forty years earlier, had I felt cold, I’d have to stoke the fireplace. If there were no firewood ready, I’d have to run outside to wood shed, collect some split logs, and return. I’ve spent enough time in our 1906 vintage unelectrified cottage to know in my bones what this means in practice. Sawing and splitting logs is certainly nice exercise if done as a hobby on occasion; it’s brutal, back-breaking and dangerous work if it’s the only way to avoid freezing in the depths of Finnish winter, where temperatures of –30°C are not uncommon.
 
-[![What](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2015/10/2009-12-24-12-46-39.jpg?w=660)](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2015/10/2009-12-24-12-46-39.jpg)
+[![What](/images/archive/2015/10/2009-12-24-12-46-39.jpg)](/images/archive/2015/10/2009-12-24-12-46-39.jpg)
 *What "running water" means when it’s winter at latitude 63 degrees 12 minutes N. Picture taken at 12:46 two days after winter solstice; iPhone’s camera could not cope very well with the midday dusk. Outside temperature –27°C before wind chill.*
 
 ---
@@ -187,7 +187,7 @@ Yet even if they succeed, the plans of the traditional environmentalists would s
 
 Even in the developed world, strict energy savings measures would have to be undertaken. It is probable that we could lead good lives with less energy use than we use today, but make no mistake: it would also mean that there would be many things we couldn’t enjoy any longer. In fact, the required rates of energy efficiency improvement in non-nuclear energy scenarios are so large[^7] that it’s hard to see how the very society wouldn’t be affected by this relentless focus on efficiency, efficiency, efficiency. Alongside bean-counters, we would get watt-counters.
 
-[![Required new energy generation build rates and sustained efficiency improvements in renewable-only and technology-neutral climate mitigation scenarios. From Loftus et al. (2015).](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2015/10/150521_climate_gamble_image-006.png?w=660)](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2015/10/150521_climate_gamble_image-006.png)
+[![Required new energy generation build rates and sustained efficiency improvements in renewable-only and technology-neutral climate mitigation scenarios. From Loftus et al. (2015).](/images/archive/2015/10/150521_climate_gamble_image-006.png)](/images/archive/2015/10/150521_climate_gamble_image-006.png)
 *Required new energy generation build rates and sustained efficiency improvements in renewable-only and technology-neutral climate mitigation scenarios. Comparison to record short-term rates. From our book Climate Gamble, based on research by Loftus et al. (2015).*
 
 ---
@@ -212,7 +212,7 @@ Of course, the question is not only about the quantity of energy produced, but p
 
 In theory, perhaps all this re-encroachment of industrialisation to lands already almost liberated from human use could be done in a responsible manner that leaves enough wilderness for both nature and humans to enjoy. In theory, and if everything goes perfectly, relentless focus on efficiency and renewable energy might be enough in itself. In practice, it is also all but certain that supplanting wonderfully energy dense fossil fuels will require the appropriation and re-appropriation of more land for human use, irrespective of what technologies we choose for the task. But as long as traditional environmentalists do not gain simple majorities in elections, in democracies at least it is unlikely that everything will go as smoothly as the optimists hope. Even now it is already apparent that renewable energy plans are beginning to clash with even current, fairly lax environmental protection standards. For just one example, many majestic fells and moraine ridges in Finland will almost certainly be harnessed for the rapidly growing windustrial complex.
 
-[![Spread of the windustrial complex.](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2015/10/150521_climate_gamble_image-008.png?w=660)](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2015/10/150521_climate_gamble_image-008.png)
+[![Spread of the windustrial complex.](/images/archive/2015/10/150521_climate_gamble_image-008.png)](/images/archive/2015/10/150521_climate_gamble_image-008.png)
 *Straitjacket of the windustrial complex. Displayed are only turbine sites and necessary power lines and access roads. From our book Climate Gamble.*
 
 Some of this is sadly necessary: we are already late in our attempts to prevent dangerous climate change and we probably cannot afford to say no to any development that reduces our dependency on fossil fuels. But some of this encroachment is so unnecessary it hurts to even think about. Every plan where renewable energy is proposed to replace that most dense of all energy sources we have — nuclear fission — is a plan for completely unnecessary industrialisation of nature. To be sure, *right now* there are still already-developed areas where new wind turbines, for example, will have minimum impact. But the scale of the energy challenge is so vast — currently more than 80% of world’s primary energy comes from fossil fuels, and *coal* is the fastest growing energy source — that it’s hard to believe these already despoiled areas will get us very far. Sooner or later, the pressure to open up new areas will begin to mount.
@@ -227,7 +227,7 @@ Yet it would be absurd to claim I would want to force everyone to cities, and ut
 
 In fact, I would even argue that energy surplus is essential for closer and healthier connection with the outside world. After all, one needs to enjoy an energy surplus to be able to enjoy what nature has to offer. To take just one example, it is energy surplus in form of energy-dense foods and lightweight materials that enables even non-experts to enjoy hikes in the forests even though they cannot afford a pack horse or teams of porters to carry their food and shelter. To be sure, one *can* survive with the more “old-fashioned” equipment as well: hiking and camping with vintage equipment is a hobby of mine. But thanks to modern equipment, far more people can, in practice, exercise the option to head out to the great outdoors — and return with great experiences instead of memories of cold-soaked misery.
 
-[![Reed bed](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2015/10/helsinki-29-30414_13885553910_o.jpg?w=660)](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2015/10/helsinki-29-30414_13885553910_o.jpg)
+[![Reed bed](/images/archive/2015/10/helsinki-29-30414_13885553910_o.jpg)](/images/archive/2015/10/helsinki-29-30414_13885553910_o.jpg)
 *My bed for one April night on a skerry near Helsinki. The bed was warm enough, unfortunately woolen greatcoat wasn’t.*
 
 As far as I’m aware, my grandfather never simply wandered around in the forest. He was the epitome of efficiency traditional environmentalists are implicitly preaching. If he had to go out, he had a specific purpose for going out. Almost always, he was either harvesting something or preparing something for harvest. He was the master who visited forests and lakes when he needed something from them, not a family member who visits simply for the pleasure of seeing his relatives. He might have been an enlightened master, as far as masters go, but a master nevertheless.
@@ -262,7 +262,7 @@ But we nevertheless need to dream of a world where energy surpluses are abundant
 
 After the swan had woken me up on the rocky shore of lake Iso-Holma, I boiled some lake water for my morning coffee. Thoroughly rested and refreshed, I struck camp and set towards the civilisation. Forty minutes later, I was sitting in a bus on its morning run, among kids going to school; two hours and two public transport exchanges after the swan, I was at my office in central Helsinki, writing my PhD thesis.
 
-[![After not so warm night](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2015/10/helsinki-29-30414_14049041306_o.jpg?w=660)](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2015/10/helsinki-29-30414_14049041306_o.jpg)  
+[![After not so warm night](/images/archive/2015/10/helsinki-29-30414_14049041306_o.jpg)](/images/archive/2015/10/helsinki-29-30414_14049041306_o.jpg)  
 
 ---
 

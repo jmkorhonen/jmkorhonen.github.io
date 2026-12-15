@@ -29,13 +29,13 @@ The previous post had a simple graph showing electricity generation in four samp
 
 The statistics can be used to tell different stories. To illustrate, here's a graph of "clean" electricity production in five countries (Finland was added due to local interest). The thick, solid line indicates all clean electricity production, i.e. hydro, nuclear, wind, solar, biomass, wave and so forth. The dotted, thin line indicates everything in the above except nuclear.
 
-[!](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2012/10/clean_electricity_re-hydro-nuclear_re-hydro.png)
+[!](/images/archive/2012/10/clean_electricity_re-hydro-nuclear_re-hydro.png)
 
 Interesting, isn't it?
 
 The next graph is even more so. This time, the solid lines indicate again all clean electricity sources, but the thin line includes only "renewables," i.e. non-hydro renewable electricity generation.
 
-[!](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2012/10/clean_electricity_re-hydro-nuclear_non-hydro_re.png)
+[!](/images/archive/2012/10/clean_electricity_re-hydro-nuclear_non-hydro_re.png)
 
 If one wants to tell a story where Germany and Denmark are clean energy champions, one can use the thick solid lines. If the narrative is the growth rate of non-hydro renewables, one can start the graph from about 1990 and ignore the solid lines altogether.
 

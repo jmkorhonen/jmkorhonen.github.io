@@ -31,9 +31,9 @@ original_url: https://jmkorhonen.wpcomstaging.com/2017/04/10/why-i-support-almos
 original_status: publish
 published: true
 ---
-![temperature rise and its effects](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2017/04/temperature-rise-and-its-effects.png)
+![temperature rise and its effects](/images/archive/2017/04/temperature-rise-and-its-effects.png)
 
-*([Click here](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2017/04/temperature-rise-and-its-effects.png) for a larger version of the image. Feel free to re-use as well.)*
+*([Click here](/images/archive/2017/04/temperature-rise-and-its-effects.png) for a larger version of the image. Feel free to re-use as well.)*
 
 Climate change is not the only environmental problem we're facing, but it's the most critical. Many people agree, but as we've tried to explain in our book, *[Climate Gamble, ](https://climategamble.net)*not many countries are taking the danger seriously. After all, the best successes in the fight against climate change have been achieved entirely accidentally - by countries that didn't even think about reducing CO2 emissions. These countries achieved the feat already in the 1980s by building nuclear power. Even more remarkably, unlike plans that require drastic decreases in energy use, multiple countries (France and Sweden foremost among them) were able to significantly cut CO2 emissions by building nuclear power, *despite not even trying to reduce CO2 emissions and while energy use increased.*
 

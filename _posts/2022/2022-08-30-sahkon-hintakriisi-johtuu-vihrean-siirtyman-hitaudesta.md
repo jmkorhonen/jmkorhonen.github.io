@@ -39,7 +39,7 @@ Hintakaton seurauksena energiayhtiöitä on jo ajautunut konkurssiin, kun ne eiv
 
 Syy tähän kaaokseen on viime kädessä se, että britit ovat riippuvaisia maakaasusta ja vieläpä pahasti jäljessä energiatehokkuudessa. Lämpö tuotetaan tehottomasti ja vuotaa harakoille. 
 
-![Kartta Euroopan asuinhuoneistojen lämpötilan laskusta viidessä tunnissa. Iso-Britannian asunnot vuotavat eniten lämpöä.](https://jannemkorhonen.wordpress.com/wp-content/uploads/2022/08/image.png?w=636)
+![Kartta Euroopan asuinhuoneistojen lämpötilan laskusta viidessä tunnissa. Iso-Britannian asunnot vuotavat eniten lämpöä.](/images/archive/2022/08/image.png)
 Asuinhuoneiston lämpötilan lasku 5 tunnissa, kun sisälämpötila on 20 ja ulkolämpötila 0 celcius-astetta.
 
 Entä mikä on syy siihen, että tehokkuudessa ollaan jäljessä ja kaasusta niin riippuvaisia?

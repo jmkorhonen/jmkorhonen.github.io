@@ -28,7 +28,7 @@ original_url: https://jmkorhonen.wpcomstaging.com/2013/09/04/graphic-of-the-week
 original_status: publish
 published: true
 ---
-[![Land use footprint of wind and nuclear power generation](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2013/09/wind_vs_nuclear_density_illustrated_final.png)](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2013/09/wind_vs_nuclear_density_illustrated_final.png)
+[![Land use footprint of wind and nuclear power generation](/images/archive/2013/09/wind_vs_nuclear_density_illustrated_final.png)](/images/archive/2013/09/wind_vs_nuclear_density_illustrated_final.png)
 
 Nuclear energy is often claimed to be environmentally harmful technology, especially when contrasted with renewables such as wind power.
 

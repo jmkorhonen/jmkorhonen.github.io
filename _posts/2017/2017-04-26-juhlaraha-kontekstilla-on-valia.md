@@ -33,14 +33,14 @@ Mutta kun Suomen itsenäisyyden sadan vuoden "haasteiden ja saavutusten" juhlist
 
 Tästä syystä teosta irrallisena taideteoksena puolustaneiden professorien lausunnot menevät metsään. Kyse ei ole vain rahasta sinänsä, vaan kontekstista, jossa se esitettiin. Havainnollistan tätä eroa esimerkillä.
 
-![concentration camp dachau crematorium.jpg](https://jannemkorhonen.wordpress.com/wp-content/uploads/2017/04/concentration-camp-dachau-crematorium.jpg)
+![concentration camp dachau crematorium.jpg](/images/archive/2017/04/concentration-camp-dachau-crematorium.jpg)
 *Valokuva uunista. (Lähde: Wikimedia Commons)*
 
 Tällä valokuvalla haluaisin muistuttaa ihmisiä yhdestä ihmiskunnan historian mustimmasta hetkestä. Kuvassa on aito ihmisruumis ja aito Dachaun keskitysleirin krematorio, jonka toimintaa kuvassa esitellään. Tässä kontekstissa kuvan käyttö ei liene mitenkään erityisen riidanalaista.
 
 Mutta jos konteksti on tämä:
 
-![munna-uunit.001](https://jannemkorhonen.wordpress.com/wp-content/uploads/2017/04/munna-uunit-001.jpeg)
+![munna-uunit.001](/images/archive/2017/04/munna-uunit-001.jpeg)
 *Sama valokuva uunista, eri konteksti. (Voit myös kuvitella kuvan ja tekstin uunintekijän verkkosivulle.)*
 
 Kontekstilla on siis väliä, eikä taideteostakaan voi arvioida täysin erillään kontekstista. Ei välttämättä ole taiteilijan syytä, että juhlarahaa myytiin nimenomaan *juhla*rahana (konnotaatio: punaisten ampumista on syytä juhlia), tai että Rahapaja käytti nettisivuillaan markkinointitekstinä kauniisti sanottuna kuva-aiheeseen täydellisen sopimatonta, TV-shopmaista mainoskieltä. Mutta nyt kävi näin, ja rahojen vetäminen liikenteestä on täysin oikea päätös.
@@ -49,4 +49,4 @@ Tarinan opetus lienee siinä, että suunnittelussa yksityiskohdilla on todellaki
 
 PÄIVITYS: Muokkasin kirjoituksen keskeisen viestin myös kiireiselle suunnittelijalle sopivaksi kuvalliseksi ohjeistukseksi. Kas tässä:
 
-![Hyödyllinen opastus.001](https://jannemkorhonen.wordpress.com/wp-content/uploads/2017/04/hyc3b6dyllinen-opastus-0011.png)
+![Hyödyllinen opastus.001](/images/archive/2017/04/hyc3b6dyllinen-opastus-0011.png)

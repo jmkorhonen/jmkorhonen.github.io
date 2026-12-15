@@ -27,7 +27,7 @@ original_status: publish
 published: true
 ---
 *Kirjoitus on julkaistu alunperin [Aalto Leader's Insight-blogissa](http://www.aaltoee.fi/blog/lohkoketjun-palikkaselitys-luottamuksen-siirtoa-viestintakanavien-yli) 4.10.2016.*  
-![aalto-leaders-insight-blockchain](https://jannemkorhonen.wordpress.com/wp-content/uploads/2017/03/aalto-leaders-insight-blockchain.jpg)
+![aalto-leaders-insight-blockchain](/images/archive/2017/03/aalto-leaders-insight-blockchain.jpg)
 
 Mikä ihme on lohkoketju? Viime aikoina sana tai sen englanninkielinen alkujuuri "blockchain" on vilahdellut taajaan suomalaisissakin tiedotusvälineissä. Otsikot kertovat, että lohkoketju muuttaa maailman, on megatrendi, ja yhtä iso asia kuin Internet. Mutta mistä oikeastaan onkaan kyse?
 
@@ -35,19 +35,19 @@ Pohjimmiltaan lohkoketju tarkoittaa näppärää keksintöä, jonka avulla voimm
 
 Tähän saakka luotettava informaatio Internetissä on aina vaatinut jotain luotettua osapuolta. Luet uutisesi sivulta, jonka luotat näyttävän sinulle vain kohtuullisen luotettavia uutisia. Uber ei myy niinkään kuljetuspalvelua, vaan luottamusta siihen, että auto tulee pyydettäessä, kuljettaja ei ryöstä sinua, ja luottokorttiasi ei laskuteta turhaan. Luotat verkkopankin näyttämän lukeman vastaavan tilisi todellista tilannetta, koska luotat pankkiin ja sen tietojärjestelmään.
 
-![aalto-leaders-insight-blockchain1](https://jannemkorhonen.wordpress.com/wp-content/uploads/2017/03/aalto-leaders-insight-blockchain1.jpg)
+![aalto-leaders-insight-blockchain1](/images/archive/2017/03/aalto-leaders-insight-blockchain1.jpg)
 
 *Kuva 1: Henkilöllä on arvokasta tietoa, jonka hän haluaisi tallettaa jonnekin jotta tieto pysyy tallessa ja jotta hän voi todistaa, että tieto todella kuuluu hänelle.*
 
 Näille kaikille esimerkeille yhteistä on se, että luottamus informaatioon edellyttää keskitettyä tietovarastoa. Luotat uutissivuun, koska luotat siihen, että uutisten käpälöinti ei ole helppoa. Luotat Uberiin, koska luotat siihen, että epärehellinen kuljettaja ei pysty muokkaamaan Uberin tietokannassa olevaa arvosanaansa kovinkaan helposti. Luotat verkkopankkiin, koska luotat siihen, että pankin tilitietojen muuttamisesta ainakin jää jälki.
 
-![aalto-leaders-insight-blockchain2](https://jannemkorhonen.wordpress.com/wp-content/uploads/2017/03/aalto-leaders-insight-blockchain2.jpg)
+![aalto-leaders-insight-blockchain2](/images/archive/2017/03/aalto-leaders-insight-blockchain2.jpg)
 
 *Kuva 2: Tähän saakka henkilön on täytynyt antaa tieto jonkin luotetun tahon keskitettyyn tietovarastoon.*
 
 Maailma toki toimii näinkin, mutta kaikesta tästä seuraa, että tietovarastoa hallinnoivilla on hallussaan paljon valtaa. Vaikka he eivät edes syyllistyisi epärehellisyyteen, suuri tietokanta on jo sinällään arvokas. Se myös tekee kilpailusta vaikeampaa: Uberin kanssa voi olla vaikea kilpailla, koska Uberilla on valtava tietokanta, johon ihmiset luottavat. Eivätkä keskitettyjen tietokantojen ongelmat edes pääty tähän.
 
-![aalto-leaders-insight-blockchain3](https://jannemkorhonen.wordpress.com/wp-content/uploads/2017/03/aalto-leaders-insight-blockchain3.jpg)
+![aalto-leaders-insight-blockchain3](/images/archive/2017/03/aalto-leaders-insight-blockchain3.jpg)
 
 *Kuva 3: Muutkin henkilöt joutuvat luottamaan samaan palveluntarjoajaan. Mutta käyttääkö hän asemaansa väärin?*
 
@@ -63,7 +63,7 @@ Olemme tällä hetkellä lohkoketjun suhteen samassa vaiheessa kuin olimme Inter
 
 Aivan vastaavasti emme vielä tiedä kovinkaan hyvin, mihin kaikkeen ja miten lohkoketjutekniikka saattaa vielä vaikuttaa. Todennäköisiä esimerkkejä ovat mm. rahaliikenne, kaikki arvopaperit ja sopimukset, arkistot, pilvipalvelut, ja kenties tapamme organisoida yrityksiä. Lohkoketjutekniikkaan perustuvia hajautettuja startuppeja kilpailee jo mm. Uberin ja AirBnB:n kanssa, ja hurjimmissa visioissa siintää "rahaliikenteen Google," joka toisi halvan ja helpon tavan siirtää ja säilyttää arvoa kaikkien maailman ihmisten ulottuville. Nyt jo näyttää kuitenkin varmalta, että lohkoketjutekniikka on tulossa kovaa vauhtia, ja jos yrityksesi hyödyntää millään tavoin mitään tietokantoja tai tarvitsee luotettavia arkistoja mihinkään, lohkoketju saattaa jo lähitulevaisuudessa olla sinulle arkipäivää. 
 
-![aalto-leaders-insight-blockchain6_0](https://jannemkorhonen.wordpress.com/wp-content/uploads/2017/03/aalto-leaders-insight-blockchain6_0.jpg)
+![aalto-leaders-insight-blockchain6_0](/images/archive/2017/03/aalto-leaders-insight-blockchain6_0.jpg)
 
 *Kuva 6: Kun henkilön lohko on osa lohkoketjua, hän pääsee lukemaan sitä milloin tahansa, mutta tietoa ei voi poistaa kaatamatta koko ketjua. *
 

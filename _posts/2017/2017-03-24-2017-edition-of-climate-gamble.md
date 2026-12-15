@@ -20,7 +20,7 @@ original_url: https://jmkorhonen.wpcomstaging.com/2017/03/24/2017-edition-of-cli
 original_status: publish
 published: true
 ---
-## Exciting news!![IMG_20170323_091747.jpg](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2017/03/img_20170323_091747.jpg)
+## Exciting news!![IMG_20170323_091747.jpg](/images/archive/2017/03/img_20170323_091747.jpg)
 
  We have just finished up work on our updated, improved and expanded 2017 edition of Climate Gamble! One might even call it the *definitive edition*! 
 

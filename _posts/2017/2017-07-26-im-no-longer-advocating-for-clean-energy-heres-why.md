@@ -32,10 +32,10 @@ The reason why we're going to fail is because we're lulled into optimistic compl
 
 The reality, of course, is quite different from these uncritical pronouncements.
 
-![150521_Climate_Gamble_image.001](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2015/12/150521_climate_gamble_image-001.png)
+![150521_Climate_Gamble_image.001](/images/archive/2015/12/150521_climate_gamble_image-001.png)
 *Share of low-carbon energy as a share of total energy supply. Graph from our book Climate Gamble.*
 
-![14947747_10154783178612728_7588800298934503291_n](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2016/11/14947747_10154783178612728_7588800298934503291_n.jpg)
+![14947747_10154783178612728_7588800298934503291_n](/images/archive/2016/11/14947747_10154783178612728_7588800298934503291_n.jpg)
 *Actually achieved build rates for different energy sources in history, and the required rate for 2°C target. Picture by Carl Hellesen.*
 
 Despite the very real advances of low-carbon energy sources in the recent decades, fossil fuels are still - relatively speaking - just as dominant as they were in 1980s. Since the global energy use has increased from those days, the problem of replacing practically all fossil fuel and most of the biomass use by 2050 (which would be required to stay at accepted climate targets) is hideously difficult.
@@ -54,7 +54,7 @@ The fact that James Hansen, probably the most prominent climate researcher ever,
 
 I've been involved in environmental issues for a very long time now. I was a founding partner of the first eco-design consultancy in Finland in 2007, and I'm one of the founding members of the most recent environmental organization in Finland - the [Finnish ecomodernist society](https://ekomodernismi.fi). I've made major life choices to reduce my personal environmental impact, and have lectured for nearly a decade on how to design products that are less bad for the environment. (I always tell my students that if they want real change, they need to be more active politically - that designing "greener" products is good but a bit like rearranging deck chairs on board the Titanic.) I'm going to continue doing so, and I'm going to continue to advocate for climate change mitigation and clean energy in my own circles if the topic crops up. I may also comment every now and then if I feel like it, but I'm not going to follow the debate closely any longer.
 
-![temperature rise and its effects](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2017/04/temperature-rise-and-its-effects.png)
+![temperature rise and its effects](/images/archive/2017/04/temperature-rise-and-its-effects.png)
 *My reasons to support almost all solutions that can reduce our carbon footprint, in one image.*
 
 But, since I'm so concerned about climate change that I favor keeping the options open until very high penetration of renewable energy is demonstrated in practice, I'm not welcome to the climate or environmental community, where opposition to nuclear power is a foundational precept of their beliefs and takes priority over practically all other considerations. I have no doubt that if, and probably when, the current wonder energy stalls in a manner very reminiscent of the stall of the nuclear power in the 1980s, I will be one of those people who are going to be blamed for the outcome. The explanation (that is already being practiced as renewable expansion is encountering the first signs of real trouble) will be that naysayers and the fossil fuel industry were in cahoots to stop the perfect energy source of the future. After all, this is the explanation the most ardent supporters of nuclear power have concocted: since they've convinced themselves that the technology was alreadyvery nearly perfect, the only possible reason for its demise has to be a conspiracy of critics and fossil fuel interests.

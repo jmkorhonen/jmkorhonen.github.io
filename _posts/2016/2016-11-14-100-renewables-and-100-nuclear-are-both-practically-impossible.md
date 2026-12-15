@@ -42,12 +42,12 @@ The key issue at the root of the problem is that variable renewables begin to ca
 
 Why? Because when the market share of a VRE begins to equal its capacity factor, the occasional full output of all these VRE generators - say, during a sunny or windy day - will begin to exceed the total demand on the electricity grid.
 
-![2014-04-08 03.22.24 pm](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/04/2014-04-08-03-22-24-pm.png)
+![2014-04-08 03.22.24 pm](/images/archive/2014/04/2014-04-08-03-22-24-pm.png)
 *Figure 1: Production from wind and solar in Germany + Austria on one ordinary day if solar generation is increased 4x and wind generation 8x from current. Black line denotes demand.*
 
 Because of the way electricity is valued, this will cause the price of all electricity produced during such times to fall close to the lowest marginal cost of production - which is close to zero with VREs. At worst, inflexibilities in grid operation may mean that producers have to pay to users to consume the excess electricity. At this "inflection point," as John Morgan has dubbed it [here](https://bravenewclimate.com/2015/06/05/less-than-the-sum-of-its-parts-rethinking-all-of-the-above-clean-energy/), adding more of the said VRE will not be economic any longer. If, for example, grid electricity will be almost free when the sun shines, where is the incentive to install additional solar panels?
 
-![2014-04-08 03.22.43 pm](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/04/2014-04-08-03-22-43-pm.png) Figure 2: What electricity can be sold at non-zero prices. Note in particular how little solar electricity has any value at all. For more thorough discussion, see my post [here.](http://jmkorhonen.wpcomstaging.com/2014/04/08/graphic-of-the-week-having-too-much-and-too-little-renewables-at-the-same-time/)
+![2014-04-08 03.22.43 pm](/images/archive/2014/04/2014-04-08-03-22-43-pm.png) Figure 2: What electricity can be sold at non-zero prices. Note in particular how little solar electricity has any value at all. For more thorough discussion, see my post [here.](http://jmkorhonen.wpcomstaging.com/2014/04/08/graphic-of-the-week-having-too-much-and-too-little-renewables-at-the-same-time/)
 
 (See also [here](http://thebreakthrough.org/index.php/voices/energetics/a-look-at-wind-and-solar-part-2) the excellent essay by Jesse Jenkins and Alex Trembath examining this very problem. I've also written about the issue [here](http://jmkorhonen.wpcomstaging.com/2014/04/08/graphic-of-the-week-having-too-much-and-too-little-renewables-at-the-same-time/).)
 

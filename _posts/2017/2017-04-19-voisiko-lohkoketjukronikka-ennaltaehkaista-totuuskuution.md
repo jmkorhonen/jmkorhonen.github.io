@@ -26,7 +26,7 @@ original_url: https://jmkorhonen.fi/2017/04/19/voisiko-lohkoketjukronikka-ennalt
 original_status: publish
 published: true
 ---
-![wp-content_uploads_2015_03_totuuskuutio_300_211](https://jannemkorhonen.wordpress.com/wp-content/uploads/2017/04/wp-content_uploads_2015_03_totuuskuutio_300_211.jpg)Erikoinen otsikko viittaa tällä kertaa Esa Mäkisen dystopiaromaaniin Totuuskuutio (Otava, 2015), ja lienee suotavaa aloittaa pienellä kirja-arvostelulla.
+![wp-content_uploads_2015_03_totuuskuutio_300_211](/images/archive/2017/04/wp-content_uploads_2015_03_totuuskuutio_300_211.jpg)Erikoinen otsikko viittaa tällä kertaa Esa Mäkisen dystopiaromaaniin Totuuskuutio (Otava, 2015), ja lienee suotavaa aloittaa pienellä kirja-arvostelulla.
 
 Totuuskuutio kuvaa yhtä mahdollista maailmaa joskus vuoden 2050 tienoilla. Romaanin päähenkilö Tero Lilja työskentelee Internet-hakukonejätti "Celciuksen" Suomen-konttorissa eräällä yrityksen vähemmän julkisuutta saaneella osastolla. Teron tehtävä on huolehtia siitä, että yrityksilläkin on oikeus tulla unohdetuksi Internetissä: jos netissä liikkuu maksavan asiakkaan kannalta epämieluisia uutisia, Tero ja hänen työtoverinsa korjaavat uutiset tai ainakin estävät niiden näkymisen suurelle yleisölle.
 

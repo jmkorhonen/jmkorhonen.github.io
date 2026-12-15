@@ -40,7 +40,7 @@ Väitteeni voi vaikuttaa naurettavalta kaikista niistä, jotka eivät ole pereht
 
 Miksi näin on päässyt käymään? Syy on loppujen lopuksi yksinkertainen. 1900-luvun puolivälistä lähtien niinsanotut länsimaat ovat mitanneet politiikan onnistumista ennen kaikkea sellaisilla mittareilla, jotka huomioivat talouden kasvun, vaan eivät sitä, mitä kasvu maksaa. Ja koska kasvun hintaa ei ole mitattu, sitä ei ole myöskään huomioitu.
 
-![suomen bkt, gpi ja isew lähteestä Hoffren 2012](https://jannemkorhonen.wordpress.com/wp-content/uploads/2018/06/suomen-bkt-gpi-ja-isew-lc3a4hteestc3a4-hoffren-2012.png)
+![suomen bkt, gpi ja isew lähteestä Hoffren 2012](/images/archive/2018/06/suomen-bkt-gpi-ja-isew-lc3a4hteestc3a4-hoffren-2012.png)
 *Suomen bruttokansantuote (BKT) ja ympäristö- ja sosiaaliset kustannukset huomioiva varallisuuden kehitys kahdella eri mittarilla (GPI ja ISEW) mitattuina. Ylempänä linkatusta lähteestä (Hoffrén 2012:7).*
 
 Voit ottaa minkä tahansa merkittävän sanomalehden vuosikerran miltä tahansa vuodelta mistä tahansa länsimaasta viimeisen 50 vuoden ajalta, ja todennäköistä on, että poliitikkoja työllistäviä ongelmia käsittelevissä artikkeleissa puhutaan voittopuolisesti talouskasvusta, työllisyydestä, investoinneista ja etenkin näiden puutteesta. Tämä on toki sinänsä ymmärrettävää, koska nykyisessä talousjärjestelmässä työttömyys on toisaalta krooninen ongelma, mutta toisaalta myös tarpeellinen pelote, jolla tavallinen kansa saadaan pidettyä kurissa ilman alastonta pakkovallan käyttöä. Niinpä työttömyys ja sen pitäminen sopivalla tasolla - ei liian vähän, mutta ei liikaakaan - investointeja houkuttelemalla ja talouskasvua maanittelemalla on jokaisen teollistuneen valtion keskeisiä tavoitteita.

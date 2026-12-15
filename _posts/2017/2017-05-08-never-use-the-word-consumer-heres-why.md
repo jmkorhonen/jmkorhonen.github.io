@@ -36,7 +36,7 @@ Considering all the problems in the world, this might seem like a minor issue. B
 
 It certainly doesn't seem like a coincidence that the use of the word "consumer" slowly but surely replaced the word "citizen" in English texts at about the same time as our current, very probably unsustainable and certainly unjust economic system rose to prominence.[3] If we want to change the world, we must convince people to act, and it seems counterproductive to reduce our powers of conviction simply by choosing to use words that can make people more passive.
 
-![google ngram consumer-citizen](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2017/05/google-ngram-consumer-citizen.png)
+![google ngram consumer-citizen](/images/archive/2017/05/google-ngram-consumer-citizen.png)
 *Google Ngram: prevalence of "consumer" vs. "citizen" over the years in English texts.*
 
 The examples and my motivation for writing this PSA are from a book *Doughnut Economics* (Raworth, 2017), which I believe makes for an excellent reading for everyone interested in creating a better, more just world for all living things.  

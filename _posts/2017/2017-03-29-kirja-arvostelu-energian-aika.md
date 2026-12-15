@@ -25,7 +25,7 @@ original_url: https://jmkorhonen.fi/2017/03/29/kirja-arvostelu-energian-aika/
 original_status: publish
 published: true
 ---
-![energian aika kansi](https://jannemkorhonen.wordpress.com/wp-content/uploads/2017/03/energian-aika-kansi.jpg?w=191)Kun ihmiset lakkaavat miettimästä jotain asiaa ja alkavat suhtautua siihen samanlaisena itsestäänselvyytenä kuin auringon nousuun, kyseisestä asiasta kirjoittaminen vaikeutuu. Toisaalta, jos aiheesta onnistuu kirjoittamaan, voi parhaimmillaan valaista maailmaa aivan uudella tavalla: näkymättömän tekeminen näkyväksi on juuri sitä, mitä hyviltä tietokirjailijoilta odottaa.
+![energian aika kansi](/images/archive/2017/03/energian-aika-kansi.jpg)Kun ihmiset lakkaavat miettimästä jotain asiaa ja alkavat suhtautua siihen samanlaisena itsestäänselvyytenä kuin auringon nousuun, kyseisestä asiasta kirjoittaminen vaikeutuu. Toisaalta, jos aiheesta onnistuu kirjoittamaan, voi parhaimmillaan valaista maailmaa aivan uudella tavalla: näkymättömän tekeminen näkyväksi on juuri sitä, mitä hyviltä tietokirjailijoilta odottaa.
 
 Aki Suokon ja Rauli Partasen kirja Energian aika onnistuu todellakin päätavoitteessaan. (Huomautus lukijalle: olen kirjoittanut Partasen kanssa kirjat [Uhkapeli ilmastolla](https://uhkapeli-ilmastolla.net) ja Musta hevonen.) Se vääntää rautalangasta, miten olennaisessa ja aliarvostetussa osassa edullinen, riittoisa, napin painalluksella saatavissa oleva energia on yhteiskunnassamme. Samalla se esittää havainnollisesti ja yksityiskohtaisesti, miksi edullisen energian hupeneminen voi olla merkittävä ongelma.
 

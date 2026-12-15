@@ -28,7 +28,7 @@ original_url: https://jmkorhonen.wpcomstaging.com/2014/12/15/graphic-of-the-week
 original_status: publish
 published: true
 ---
-[![World energy consumption estimates to 2100, from IPCC AR5, and median & maximum renewable energy production from IPCC SRREN report (2011).](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/12/world-energy-use-and-srren-037.png)](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/12/world-energy-use-and-srren-037.png)
+[![World energy consumption estimates to 2100, from IPCC AR5, and median & maximum renewable energy production from IPCC SRREN report (2011).](/images/archive/2014/12/world-energy-use-and-srren-037.png)](/images/archive/2014/12/world-energy-use-and-srren-037.png)
 *World energy consumption estimates to 2100, from IPCC AR5, and median & maximum renewable energy production from IPCC SRREN report (2011).*
 
 The key problem with renewables-only energy strategy is that it's a huge gamble much reminiscent of that famous party game, Russian roulette. IF everything goes exceedingly well, we might have a fighting chance of avoiding the worst of climate change; but if something goes wrong, well, it's goodbye to livable planet.

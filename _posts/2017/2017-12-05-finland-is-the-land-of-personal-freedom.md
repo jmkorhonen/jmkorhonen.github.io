@@ -65,7 +65,7 @@ One of the things I love the most is simply being out there among the nature, an
 
 These all are freedoms to do what you like.
 
-![outside Turku](https://i0.wp.com/jmkorhonen.net/wp-content/uploads/2017/12/outside-turku.jpg?resize=720%2C960&ssl=1)
+![outside Turku](/images/archive/2017/12/outside-turku.jpg)
 
 One of my favourite spots, less than a mile from my home.
 

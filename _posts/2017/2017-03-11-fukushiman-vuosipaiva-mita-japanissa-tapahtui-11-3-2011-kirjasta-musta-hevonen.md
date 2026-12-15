@@ -28,7 +28,7 @@ original_url: https://jmkorhonen.fi/2017/03/11/fukushiman-vuosipaiva-mita-japani
 original_status: publish
 published: true
 ---
-## ![Musta Hevonen](https://kaikenhuippu.files.wordpress.com/2016/10/fyysinen-kopio.jpg?w=186&h=331)
+## ![Musta Hevonen](/images/archive/2017/03/fukushiman-vuosipaiva-mita-japanissa-tap-gdocs-7b7c1c.jpg)
 
 Fukushiman ydinonnettomuuden vuosipäivänä muistot virtaavat mieliin ja medioihin, ja tapahtumia kauhistellaan, uhreja muistellaan ja seurauksilla spekuloidaan. Kuten ydinvoimauutisoinnille ja -keskustelulle on tyypillistä, faktat usein väistyvät hyvän tarinan tieltä.
 

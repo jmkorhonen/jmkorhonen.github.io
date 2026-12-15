@@ -28,7 +28,7 @@ original_url: https://jmkorhonen.wpcomstaging.com/2017/02/22/hey-greenpeace-coul
 original_status: publish
 published: true
 ---
-![800px-snowfall_in_oulu](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2017/02/800px-snowfall_in_oulu.jpg)
+![800px-snowfall_in_oulu](/images/archive/2017/02/800px-snowfall_in_oulu.jpg)
 *Pictured: Finland. Not pictured: radiation levels exceeding those Greenpeace deems "emergency radiological situation" and "an unacceptable radiation risk." (Picture credit: SeppVei/Wikimedia)*
 
 A recent Greenpeace news release leads to an inescapable conclusion: that us Finns need to be evacuated immediately, because radiation hazards of living in Finland exceed those encountered in Fukushima evacuation zones. I therefore humbly ask Greenpeace to find a place for 5.5 million Finns, or at the very least for those 549 000 of us who now have to live in a radiated wasteland where annual radiation doses are at least two times higher than what Greenpeace deems "emergency radiological situation" and "an unacceptable radiation risk" in Japan. If possible, could we also find a place that's warm and without slush?
@@ -37,7 +37,7 @@ According to Greenpeace's press release, ["2017/02/21 Greenpeace exposes high ra
 
 According to Finnish estimates, the 5.5 million people living in Finland are at a greater risk than inhabitants of Iitate, receiving on average 3.2 millisieverts per year.
 
-![mean-annual-radiation-dose-in-finland-2012-stuk](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2017/02/mean-annual-radiation-dose-in-finland-2012-stuk.png)
+![mean-annual-radiation-dose-in-finland-2012-stuk](/images/archive/2017/02/mean-annual-radiation-dose-in-finland-2012-stuk.png)
 *The mean annual radiation dose for Finnish people. Source: Finnish Radiation Safety Authority (STUK), Muikku et al. (2014) p. 6.*
 
 But this is not the whole truth, oh no! In many places in Finland, actual radiation doses are far higher than that. The ice ages scraped our soil down to bedrock, and bedrock contains considerable quantities of uranium. As it decays, one of the decay products is an odorless, invisible and radioactive gas known as radon. With little soil above to hold it, radon tends to rise into air and collect within our dwellings. As the pie chart above shows, radon and its decay products are a major factor in the radiation dose of an average Finn, but radon exposures can vary widely, from almost zero to as high as 340 (yes, three hundred and fourty) millisieverts per year (Muikku et al. 2014, p. 12).

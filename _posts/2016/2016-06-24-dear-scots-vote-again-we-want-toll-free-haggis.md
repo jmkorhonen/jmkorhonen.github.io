@@ -19,4 +19,4 @@ original_url: https://jmkorhonen.wpcomstaging.com/2016/06/24/dear-scots-vote-aga
 original_status: publish
 published: true
 ---
-![13494758_10209347889230422_2298031008623818150_n](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2016/06/13494758_10209347889230422_2298031008623818150_n.jpg)
+![13494758_10209347889230422_2298031008623818150_n](/images/archive/2016/06/13494758_10209347889230422_2298031008623818150_n.jpg)

@@ -57,7 +57,7 @@ Sähköntuotannon osalta olemme jo suhteellisen pitkällä. Vuonna 2019 kulutett
 - Palveluissa ja julkisella sektorilla 18,7 TWh
 - Siirto- ja muihin häviöihin 3,06 TWh.
 
-![Taulukko sähköntuotannosta polttamalla](https://jannemkorhonen.wordpress.com/wp-content/uploads/2022/04/image.png?w=618)
+![Taulukko sähköntuotannosta polttamalla](/images/archive/2022/04/image.png)
 
 Mikäli haluamme korvata myös tuonnin, tarvitsemme yllämainittujen lisäksi 20,04 TWh uutta tuotantoa. 
 
@@ -73,7 +73,7 @@ Myös lämpö tuotetaan suurelta osin fossiilivapaasti. Sitä käytettiin vuonna
 
 Yhteensä lämpöä tarvittiin (lämpöpumput poislukien) siis noin 111,7 TWh, josta noin 32,5 TWh fossiilisilla ja turpeella. Vuonna 2019 Suomessa oli noin 975 000 pientä (alle 26 kW) lämpöpumppua ja noin 8700 suurta lämpöpumppua; pienet lämpöpumput tuottivat noin 10,42 TWh ja suuret noin 1,62 TWh lämpöä. Lisäksi kaukolämpöä tuotettiin lämpöpumpuilla n. 3,4 TWh. ([Ohrling ym. 2020](http://smartenergytransition.fi/wp-content/uploads/2020/11/S%C3%A4hk%C3%B6istyv%C3%A4-l%C3%A4mmitys.pdf)) 
 
-![Taulukot kaukolämmön ja teollisuuslämmön tuotannosta polttamalla](https://jannemkorhonen.wordpress.com/wp-content/uploads/2022/04/image-1.png?w=617)
+![Taulukot kaukolämmön ja teollisuuslämmön tuotannosta polttamalla](/images/archive/2022/04/image-1.png)
 
 Karkeasti voidaan sanoa, että mikäli kaikki asuin- ja liikehuoneistojen fossiilisiin perustuva lämmitys haluttaisiin hoitaa lämpöpumpuilla, uusia lämpöpumppuja tarvittaisiin noin 1…1,2 miljoonaa kappaletta (1 145 000). Tämä on kunnianhimoinen, mutta ei missään nimessä mahdoton tavoite. Lämpöpumput ovat myös taloudellisesti järkevä ratkaisu (kts. esim. [Baldino ym. 2021, s. 12](https://theicct.org/publication/hydrogen-for-heating-decarbonization-options-for-households-in-the-european-union-in-2050/)) Teollisuuden lämmöntarpeista osa voidaan tyydyttää suurilla lämpöpumpuilla, mutta korkeampia lämpötiloja varten tarvitaan esimerkiksi sähkölämmitystä tai elektrolyysillä tuotetun vedyn, vedystä tehdyn synteettisen metaanin, tai biomassapohjaisten polttoaineiden polttamista.
 
@@ -103,7 +103,7 @@ Tarvittava rakennusprojekti on suuri, mutta täysin tehtävissä. Mikäli sähk�
 
 Todennäköisesti merkittävin pullonkaula tuulivoiman rakentamisessa on hankekehityksen hallitsevien toimijoiden vähäisyys. Siirtymä uusiutuvaan energiaan asettaa myös tuuli- ja aurinkovoimaloiden toimitusketjut koetukselle, mutta toistaiseksi tuotantoa on onnistuttu laajentamaan. Sen sijaan projektien rahoittaminen on todennäköisesti pienempi ongelma: maailmalla on enemmän pulaa hyvistä sijoituskohteista kuin rahasta. 
 
-![Kartta Suomessa tammikuussa 2021 suunnitteilla ja rakenteilla olleista tuulivoimahankkeista. Tuulivoimayhdistys.](https://lh4.googleusercontent.com/832l4Mc0h0y_lTcbb19iURoU5p51yoJYB9OEnzx3h8LnSdjic8Zige1OWnY6oqQb1x1Br7SrQZiToreLOo071MsSPRtlZIW2xzF-p7aqT8WhPDjoz1pRAsMwSgILMxT8YyYC6kqBGLwo2fCIyg)
+![Kartta Suomessa tammikuussa 2021 suunnitteilla ja rakenteilla olleista tuulivoimahankkeista. Tuulivoimayhdistys.](/images/archive/2022/04/energiaitsenaisyyden-saavuttaminen-mita-gdocs-ee54a8.png)
 *Suunnitteilla, rakenteilla ja tuotannossa olevat tuulivoimalat Suomen tuulivoimayhdistyksen mukaan tammikuussa 2021. Kartta antaa hyvän kuvan siitä, miten voimalat todennäköisesti sijoittuisivat. Kuva: [https://tuulivoimayhdistys.fi/tuulivoima-suomessa/kartta](https://tuulivoimayhdistys.fi/tuulivoima-suomessa/kartta) *
 
 Lämmön tuottamiseksi lämpöpumppujen määrä on vähintään kaksinkertaistettava nykyisestä. Lämpöpumppujen tuotannon suurimmat pullonkaulat globaalisti ovat tällä hetkellä piirilevyjen ja täyttöaineiden tuotannossa, ja lämpöpumppujen asentajien vähyydessä. Yhteistyössä muiden EU-jäsenmaiden kanssa Suomi voi ryhtyä toimenpiteisiin tuotannon kasvattamiseksi, ja kotimaisin toimin voidaan tukea esim. asentajien koulutusta.

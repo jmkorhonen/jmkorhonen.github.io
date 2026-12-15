@@ -28,7 +28,7 @@ original_url: https://jmkorhonen.wpcomstaging.com/2013/10/03/graphic-of-the-week
 original_status: publish
 published: true
 ---
-![Image](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2013/10/the_great_80_percent_renewables_fallacy.png?w=650)Is a future without fossil fuels *and* without nuclear truly feasible?
+![Image](/images/archive/2013/10/the_great_80_percent_renewables_fallacy.png)Is a future without fossil fuels *and* without nuclear truly feasible?
 
 In 2011, the Intergovernmental Panel on Climate Change (IPCC) released its [Special Report on Renewable Energy Sources and Climate Change Mitigation](http://srren.ipcc-wg3.de/report/), or SRREN. The report sought to determine the potential contribution of renewable energy sources to the mitigation of climate change. It reviewed the results from 164 individual scenarios derived from 16 different models, all developed since 2006.
 

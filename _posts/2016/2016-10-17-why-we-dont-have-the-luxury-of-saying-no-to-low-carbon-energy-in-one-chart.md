@@ -33,7 +33,7 @@ original_url: https://jmkorhonen.wpcomstaging.com/2016/10/17/why-we-dont-have-th
 original_status: publish
 published: true
 ---
-![Science Magazine](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2016/10/f1-large.jpg) Reproduced as a public service from Anderson & Peters (2016), *Science *354(6309), pp.182-183*.*
+![Science Magazine](/images/archive/2016/10/f1-large.jpg) Reproduced as a public service from Anderson & Peters (2016), *Science *354(6309), pp.182-183*.*
 
 I've long maintained that the climate crisis is so acute that humanity simply does not have the luxury of picking and choosing which low-carbon energy sources we'd use. That option was foreclosed perhaps two decades ago, but the idea that we'll lick the climate change with only our favorite technology dies hard.
 

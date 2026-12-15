@@ -29,7 +29,7 @@ original_url: https://jmkorhonen.wpcomstaging.com/2014/01/23/graphic-of-the-week
 original_status: publish
 published: true
 ---
-[![Image](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/01/production_equilibrium_as_a_function_of_cf_and_lifetime.png?w=650)](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2014/01/production_equilibrium_as_a_function_of_cf_and_lifetime.png)
+[![Image](/images/archive/2014/01/production_equilibrium_as_a_function_of_cf_and_lifetime.png)](/images/archive/2014/01/production_equilibrium_as_a_function_of_cf_and_lifetime.png)
 
 One aspect of energy system that's largely ignored is the ultimate sustainable capacity that can be achieved with a given rate of installation. Accustomed as we are to news about renewables breaking new installation records, we may overlook the fact that these installations will eventually reach the end of their lives and need to be replaced. And that, at some point, the entire production capacity will be devoted to nothing else but simply maintaining the current production level.
 

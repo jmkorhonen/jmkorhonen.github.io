@@ -37,7 +37,7 @@ In a positive note, the author is very clear that market fundamentalism – lett
 
 However, despite rather serious flaws in the key argument, I have no doubt that the book will become a bestseller. We humans are so desperate to believe that nothing needs to change.
 
-![More from Less](https://i0.wp.com/d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781982103576/more-from-less-9781982103576_lg.jpg?ssl=1 "More from Less")
+![More from Less](https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781982103576/more-from-less-9781982103576_lg.jpg "More from Less")
 
 McAfee, Andrew (2019). _More from Less: The surprising story of how we learned to prosper using fewer resources – and what happens next._ New York: Scribner.
 

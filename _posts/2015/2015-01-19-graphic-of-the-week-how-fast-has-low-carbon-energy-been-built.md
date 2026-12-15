@@ -40,7 +40,7 @@ original_url: https://jmkorhonen.wpcomstaging.com/2015/01/19/graphic-of-the-week
 original_status: publish
 published: true
 ---
-[![The graph shows how some countries have managed to add low-carbon electricity generation. The figures are based on the best 15-year effort between 1965 and 2013, and normalized for average population size.](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2015/01/how-fast-has-low-carbon-energy-been-built.png)](https://jmkorhonen.wpcomstaging.com/wp-content/uploads/2015/01/how-fast-has-low-carbon-energy-been-built.png)
+[![The graph shows how some countries have managed to add low-carbon electricity generation. The figures are based on the best 15-year effort between 1965 and 2013, and normalized for average population size.](/images/archive/2015/01/how-fast-has-low-carbon-energy-been-built.png)](/images/archive/2015/01/how-fast-has-low-carbon-energy-been-built.png)
 *The graph shows how some countries have managed to add low-carbon electricity generation. The figures are based on the best 15-year effort between 1965 and 2013, and normalized for average population size during that period.*
 
 The first of two books planned by [Rauli Partanen](http://kaikenhuippu.com/) and me is nearing completion. It will be a shortish treatise on things certain people aren't very fond of telling about nuclear power, climate change, and the fight to save the environment. Due to time constraints - we wish to get it out before this spring's parliamentary elections here in Finland - we have to self-publish it, sadly.
