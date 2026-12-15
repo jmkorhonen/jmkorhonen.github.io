@@ -56,11 +56,11 @@ This is an experimental, independently developed translator, not an official Zot
 The translator was developed in December 2026 using six sample articles and their Zotero metadata.
 
 
-## DOI to URL (v0.1.0)
+## DOI to URL (v0.1.1)
 
-**[Version 0.1.0](/files/zotero/zotero-doi-to-url-0.1.0-zotero10.xpi){: download="zotero-doi-to-url-0.1.0-zotero10.xpi"} | Zotero 10 plugin | Free and open-source**
+**[Version 0.1.1](/files/zotero/zotero-doi-to-url-0.1.1-zotero10.xpi){: download="zotero-doi-to-url-0.1.1-zotero10.xpi"} | Zotero 10 plugin | Free and open-source**
 
-SHA-256: `9651e9710788f36dd275e24a024b6ed293dbc1d29493ab9f040a323c5038c409`
+SHA-256: `bb68b702831fb3c66ad3a748ac177326bccd4985680991750c68517d4d5bc72f`
 
 This plugin replaces publisher URLs in Zotero records with canonical DOI resolver URLs (`https://doi.org/...`), so that saved references point to a stable address instead of a publisher page that may change. For example, an item with
 
@@ -89,20 +89,20 @@ DOI parsing uses Zotero's own `Zotero.Utilities.cleanDOI()` routine.
 
 ### Installation
 
-1. Download the [**.xpi file**](/files/zotero/zotero-doi-to-url-0.1.0-zotero10.xpi){: download="zotero-doi-to-url-0.1.0-zotero10.xpi"}. **In Firefox, right-click the link and choose "Save Link As…"**, because a normal click makes Firefox try to install the file as a Firefox add-on.
+1. Download the [**.xpi file**](/files/zotero/zotero-doi-to-url-0.1.1-zotero10.xpi){: download="zotero-doi-to-url-0.1.1-zotero10.xpi"}. **In Firefox, right-click the link and choose "Save Link As…"**, because a normal click makes Firefox try to install the file as a Firefox add-on.
 2. In Zotero 10, open **Tools → Plugins**.
 3. Click the gear icon and select **Install Plugin From File…**
 4. Select the downloaded `.xpi` file and restart Zotero if prompted.
 
 ### Limitations
 
-This is an experimental, independently developed plugin, not affiliated with the Zotero project. It was developed with ChatGPT. Version 0.1.0 is a first development build: its rules have been tested, but it has not yet been tested extensively in the Zotero 10 desktop application. Back up your library before batch-converting large collections.
+This is an experimental, independently developed plugin, not affiliated with the Zotero project. It was developed with ChatGPT. Version 0.1.1 is a first development build: its rules have been tested, but it has not yet been tested extensively in the Zotero 10 desktop application. Back up your library before batch-converting large collections.
 
-## Zotero File Exporter (v0.2.2)
+## Zotero File Exporter (v0.2.3)
 
-**[Version 0.2.2](/files/zotero/zotero-file-exporter-0.2.2-zotero10-rebuilt.xpi){: download="zotero-file-exporter-0.2.2-zotero10-rebuilt.xpi"} | Zotero 10 plugin | Free and open-source**
+**[Version 0.2.3](/files/zotero/zotero-file-exporter-0.2.3-zotero10.xpi){: download="zotero-file-exporter-0.2.3-zotero10.xpi"} | Zotero 10 plugin | Free and open-source**
 
-SHA-256: `3d9aef64693507989ec3a6961a6eff309d9c1541d28b8b483004f950d299ecfb`
+SHA-256: `a9419324e4e00749c47b4962c3b0a1685ac2316766d26de9157b41ab16082002`
 
 Zotero File Exporter copies the files attached to Zotero references into ordinary folders on your computer, keeping the collection structure and bibliographic metadata. It is useful when other applications need direct access to your documents, for example AI tools, local language models, document analysis software or other research workflows.
 
@@ -120,7 +120,7 @@ The plugin copies files without modifying the original attachments or bibliograp
 
 ### Installation
 
-1. Download the [**.xpi file**](/files/zotero/zotero-file-exporter-0.2.2-zotero10-rebuilt.xpi){: download="zotero-file-exporter-0.2.2-zotero10-rebuilt.xpi"}. **In Firefox, right-click the link and choose "Save Link As…"**, because a normal click makes Firefox try to install the file as a Firefox add-on.
+1. Download the [**.xpi file**](/files/zotero/zotero-file-exporter-0.2.3-zotero10.xpi){: download="zotero-file-exporter-0.2.3-zotero10.xpi"}. **In Firefox, right-click the link and choose "Save Link As…"**, because a normal click makes Firefox try to install the file as a Firefox add-on.
 2. In Zotero 10, open **Tools → Plugins**.
 3. Click the gear icon and select **Install Plugin From File…**
 4. Select the downloaded `.xpi` file and restart Zotero if prompted.
@@ -131,4 +131,4 @@ Right-click a collection and choose **Export collection files…**, or select in
 
 ### Limitations
 
-This is an experimental, independently developed plugin, not affiliated with the Zotero project. It was developed with ChatGPT. Version 0.2.2 targets Zotero 10; it was written against the Zotero 10 API but has not yet been tested extensively in the Zotero 10 desktop application. Keep backups before large exports, particularly in overwrite mode.
+This is an experimental, independently developed plugin, not affiliated with the Zotero project. It was developed with ChatGPT. Version 0.2.3 targets Zotero 10; it was written against the Zotero 10 API but has not yet been tested extensively in the Zotero 10 desktop application. Keep backups before large exports, particularly in overwrite mode.

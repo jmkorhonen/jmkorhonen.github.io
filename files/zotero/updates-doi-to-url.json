@@ -3,9 +3,9 @@
     "doi-to-url@jmkorhonen.github.io": {
       "updates": [
         {
-          "version": "0.1.0",
-          "update_link": "https://jmkorhonen.github.io/files/zotero/zotero-doi-to-url-0.1.0-zotero10.xpi",
-          "update_hash": "sha256:9651e9710788f36dd275e24a024b6ed293dbc1d29493ab9f040a323c5038c409",
+          "version": "0.1.1",
+          "update_link": "https://jmkorhonen.github.io/files/zotero/zotero-doi-to-url-0.1.1-zotero10.xpi",
+          "update_hash": "sha256:bb68b702831fb3c66ad3a748ac177326bccd4985680991750c68517d4d5bc72f",
           "applications": {
             "zotero": {
               "strict_min_version": "10.0",
