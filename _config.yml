@@ -7,7 +7,7 @@
 # server process.
 
 # Basic Site Settings
-locale                   : "en-UK"
+locale                   : "en-GB"
 site_theme               : "air" # Currently available options are "default", "air"
 title                    : "jmkorhonen @ GitHub"
 title_separator          : "-"
@@ -166,6 +166,18 @@ include:
   - files
 exclude:
   - .obsidian
+  - assets/templates
+  - WIP
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - talkmap_out.ipynb
+  - markdown_generator
+  - scripts
+  - CONTRIBUTING.md
+  - README.md
+  - docker-compose.yaml
+  - _config_docker.yml
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

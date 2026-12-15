@@ -8,7 +8,7 @@ toc: true
 toc_sticky: false
 toc_label: Contents
 toc_icon: list
-published: true
+published: false
 perma_id: id202511120000
 redirect_from:
   - /id202511120000/

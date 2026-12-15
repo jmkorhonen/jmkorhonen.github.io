@@ -3,7 +3,7 @@ layout: archive
 permalink: /test_notes/
 title: TEST Short notes & sundries
 author_profile: true
-published: true
+published: false
 date: 2025-11-13 Thu 10:55
 last_update: 2025-11-13 Thu 02:33
 modified: 2025-11-13 Thu 01:58

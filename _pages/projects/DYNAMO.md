@@ -35,5 +35,4 @@ Instruction files for LLM summaries @GitHub
 
 ## GABM+SD+EEIO model for CE market analysis
 
-- [GABM+SD+EEIO model specification](/id202512081318/)
-- [Test link](digi2n-GABM-SD-EEIO-framework-for-CE-market-analysis)
+- GABM+SD+EEIO model specification (not yet published)

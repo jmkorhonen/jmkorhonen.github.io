@@ -29,7 +29,7 @@ The current (2025) backbone is the **revised EU Circular Economy Monitoring Fram
 [Monitoring framework - Circular economy - Eurostat](https://ec.europa.eu/eurostat/web/circular-economy/monitoring-framework)
 
 ## Macro level
-For my [DYNAMO](/id202511110900/) project, which focuses on the Finnish markets, the most important macro level indicators are
+For my [DYNAMO](/id202504010900/) project, which focuses on the Finnish markets, the most important macro level indicators are
 
 - **Circular material use rate (CMUR, “circularity rate”)** – share of total material use that comes from recycled materials. EU-27 was about **11.8 % in 2023**, with a Green Deal target to roughly double to 23.2 % by 2030 ([European Commission](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20251119-1)). 
 	- Finland is at the very bottom of the EU league table: recent estimates put CMUR **somewhere in the low single digits** (2–4.5 % depending on year and method), versus >20 % in the Netherlands and Italy ([Circular Business Practices: More profit with less material usage](https://talk.turkuamk.fi/yrittajyys/circular-business-practices-more-profit-with-less-material-usage/)). 
