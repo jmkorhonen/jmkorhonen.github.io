@@ -7,7 +7,7 @@ toc: true
 collection: projects
 permalink: /projects/
 published: true
-last_update: 2026-12-15 Tue 16:16
+last_update: 2026-12-15 Tue 16:30
 modified:
 ---
 ## Work and research
@@ -25,6 +25,15 @@ modified:
 ### Helsingin Sanomat translator
 
 This custom Zotero web translator improves how articles from the Finnish newspaper [_Helsingin Sanomat_ (hs.fi)](https://hs.fi/) are saved using the Zotero Connector browser extension.
+
+### DOI to URL
+
+A Zotero 10 plugin that replaces publisher URLs with stable DOI resolver URLs (`https://doi.org/...`), for new imports and in batch.
+
+### Zotero File Exporter
+
+A Zotero 10 plugin that exports attachment files into ordinary folders, preserving collection structure and metadata, for use with AI tools and other applications.
+
 ## Other stuff
 ### MapEditor
 
