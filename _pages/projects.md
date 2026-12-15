@@ -20,8 +20,12 @@ modified:
 
 ### [KILL ALL HUMANS...and then what? Artificial intelligences remain dependent on human civilisation for their own survival](/id202609241512/)
 
-## Other stuff
+## [Zotero plugins and extensions](https://jmkorhonen.github.io/projects/zotero/)
 
+### Helsingin Sanomat translator
+
+This custom Zotero web translator improves how articles from the Finnish newspaper [_Helsingin Sanomat_ (hs.fi)](https://hs.fi/) are saved using the Zotero Connector browser extension.
+## Other stuff
 ### MapEditor
 
 [MapEditor, a very simple browser-based tool for inputting location-based data (2025).](https://jmkorhonen.github.io/projects/MapEditor/) Can be customised easily for project-specific purposes.
