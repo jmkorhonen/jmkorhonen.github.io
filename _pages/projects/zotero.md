@@ -60,7 +60,7 @@ The translator was developed in December 2026 using six sample articles and thei
 
 **[Version 0.1.0](/files/zotero/zotero-doi-to-url-0.1.0-zotero10.xpi){: download="zotero-doi-to-url-0.1.0-zotero10.xpi"} | Zotero 10 plugin | Free and open-source**
 
-SHA-256: `8ce1337736bbef3c1854e6ebc53da45cf4884a69edaa4a0f165459027558295a`
+SHA-256: `9651e9710788f36dd275e24a024b6ed293dbc1d29493ab9f040a323c5038c409`
 
 This plugin replaces publisher URLs in Zotero records with canonical DOI resolver URLs (`https://doi.org/...`), so that saved references point to a stable address instead of a publisher page that may change. For example, an item with
 
@@ -100,9 +100,9 @@ This is an experimental, independently developed plugin, not affiliated with the
 
 ## Zotero File Exporter (v0.2.2)
 
-**[Version 0.2.2](/files/zotero/zotero-file-exporter-0.2.2-zotero10-rebuilt.xpi){: download="zotero-file-exporter-0.2.2-zotero10-rebuilt.xpi"} | Zotero 10.0.x plugin | Free and open-source**
+**[Version 0.2.2](/files/zotero/zotero-file-exporter-0.2.2-zotero10-rebuilt.xpi){: download="zotero-file-exporter-0.2.2-zotero10-rebuilt.xpi"} | Zotero 10 plugin | Free and open-source**
 
-SHA-256: `1757bd13f9d5ddbe847892981e56fa7adde8dded27a0c50a7641ee324255bbe9`
+SHA-256: `3d9aef64693507989ec3a6961a6eff309d9c1541d28b8b483004f950d299ecfb`
 
 Zotero File Exporter copies the files attached to Zotero references into ordinary folders on your computer, keeping the collection structure and bibliographic metadata. It is useful when other applications need direct access to your documents, for example AI tools, local language models, document analysis software or other research workflows.
 
@@ -131,4 +131,4 @@ Right-click a collection and choose **Export collection files…**, or select in
 
 ### Limitations
 
-This is an experimental, independently developed plugin, not affiliated with the Zotero project. It was developed with ChatGPT. Version 0.2.2 targets Zotero 10.0.x; it was written against the Zotero 10 API but has not yet been tested extensively in the Zotero 10 desktop application. Keep backups before large exports, particularly in overwrite mode.
+This is an experimental, independently developed plugin, not affiliated with the Zotero project. It was developed with ChatGPT. Version 0.2.2 targets Zotero 10; it was written against the Zotero 10 API but has not yet been tested extensively in the Zotero 10 desktop application. Keep backups before large exports, particularly in overwrite mode.

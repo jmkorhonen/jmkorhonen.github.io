@@ -1,0 +1,19 @@
+{
+  "addons": {
+    "zotero-file-exporter@jmkorhonen.github.io": {
+      "updates": [
+        {
+          "version": "0.2.2",
+          "update_link": "https://jmkorhonen.github.io/files/zotero/zotero-file-exporter-0.2.2-zotero10-rebuilt.xpi",
+          "update_hash": "sha256:3d9aef64693507989ec3a6961a6eff309d9c1541d28b8b483004f950d299ecfb",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "10.0",
+              "strict_max_version": "10.*"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

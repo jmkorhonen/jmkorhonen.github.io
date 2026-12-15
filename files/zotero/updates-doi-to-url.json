@@ -1,0 +1,19 @@
+{
+  "addons": {
+    "doi-to-url@jmkorhonen.github.io": {
+      "updates": [
+        {
+          "version": "0.1.0",
+          "update_link": "https://jmkorhonen.github.io/files/zotero/zotero-doi-to-url-0.1.0-zotero10.xpi",
+          "update_hash": "sha256:9651e9710788f36dd275e24a024b6ed293dbc1d29493ab9f040a323c5038c409",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "10.0",
+              "strict_max_version": "10.*"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
