@@ -22,7 +22,7 @@ tags:
   - Tools
   - JavaScript
   - Projects
-last_update: 2026-12-09 Wed 15:30
+last_update: 2026-12-15 Tue 16:21
 modified:
 ---
 This page contains plugins and extensions for [Zotero reference manager](https://www.zotero.org/). All are developed for Zotero 10 and are CC-BY-SA 4.0 unless otherwise noted.
