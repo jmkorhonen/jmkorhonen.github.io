@@ -1,5 +1,6 @@
 {
   "cssTheme": "Solarized",
   "baseFontSizeAction": true,
-  "baseFontSize": 13
+  "baseFontSize": 13,
+  "showRibbon": true
 }

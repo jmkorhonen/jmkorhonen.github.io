@@ -7,7 +7,7 @@ toc: true
 collection: projects
 permalink: /projects/
 published: true
-last_update: 2026-10-23 Fri 14:07
+last_update: 2026-12-14 Mon 11:25
 modified:
 ---
 ## Work and research
