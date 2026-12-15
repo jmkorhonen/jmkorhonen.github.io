@@ -20,7 +20,7 @@ modified:
 
 ### [KILL ALL HUMANS...and then what? Artificial intelligences remain dependent on human civilisation for their own survival](/id202609241512/)
 
-## [Zotero plugins and extensions](https://jmkorhonen.github.io/projects/zotero/)
+## [Zotero plugins and extensions](/zotero/)
 
 ### Helsingin Sanomat translator
 
