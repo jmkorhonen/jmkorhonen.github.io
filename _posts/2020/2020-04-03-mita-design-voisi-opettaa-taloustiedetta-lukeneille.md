@@ -24,7 +24,7 @@ original_url: https://jmkorhonen.fi/2020/04/03/mita-design-voisi-opettaa-taloust
 original_status: publish
 published: true
 ---
-Kirjoituksiani lukeville ei taida tulla suurena yllätyksenä, että olen jossain määrin kriittinen monien taloustiedettä lukeneiden ajatuksia ja maailmankuvaa kohtaan. Olen myös aikaisemminkin [kirjoittanut prosessista](https://jmkorhonen.fi/2018/03/16/miten-niukkuudet-tekivat-minusta-talousteoriaskeptikon/), mikä teki aikaisemmin vahvasti taloustieteen maailmanselitykseen uskoneesta allekirjoittaneesta skeptikon. Äskettäinen Twitter-kommentti sai minut kuitenkin tajuamaan entistä paremmin, mistä kriittisyyteni ehkä oikeastaan kumpuaa.
+Kirjoituksiani lukeville ei taida tulla suurena yllätyksenä, että olen jossain määrin kriittinen monien taloustiedettä lukeneiden ajatuksia ja maailmankuvaa kohtaan. Olen myös aikaisemminkin [kirjoittanut prosessista](/posts/2018/2018-03-16-miten-niukkuudet-tekivat-minusta-talousteoriaskeptikon/), mikä teki aikaisemmin vahvasti taloustieteen maailmanselitykseen uskoneesta allekirjoittaneesta skeptikon. Äskettäinen Twitter-kommentti sai minut kuitenkin tajuamaan entistä paremmin, mistä kriittisyyteni ehkä oikeastaan kumpuaa.
 
 [https://twitter.com/the_jouni/status/1245957913149091846?s=20](https://twitter.com/the_jouni/status/1245957913149091846?s=20)
 

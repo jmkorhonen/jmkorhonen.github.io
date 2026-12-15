@@ -56,7 +56,7 @@ Meidän on tehtävä valinta, joko aktiivisesti tai jättämällä valinta tekem
 
 Ympäristökriisiin ***ei ole*** mitään patenttiratkaisua, jolla tämän valinnan voisi välttää.   
 
-Ei ole [ihmeteknologioita ](https://jmkorhonen.fi/2019/03/18/teknologia-ei-ratkaise-ymparistokriiseja/)eikä ratkaisun avaavia taikasanoja. Me tiedämme jo ihan tarkalleen, mikä olisi taloudellisesti optimaalinen ratkaisu ympäristökriiseihin: riittävän korkeat haittaverot. Olemme tienneet tämän jo kauan.  
+Ei ole [ihmeteknologioita ](/posts/2019/2019-03-18-teknologia-ei-ratkaise-ymparistokriiseja/)eikä ratkaisun avaavia taikasanoja. Me tiedämme jo ihan tarkalleen, mikä olisi taloudellisesti optimaalinen ratkaisu ympäristökriiseihin: riittävän korkeat haittaverot. Olemme tienneet tämän jo kauan.  
 
 Kysymys on siitä, miten ne riittävän korkeat verot saadaan aikaan.   
 

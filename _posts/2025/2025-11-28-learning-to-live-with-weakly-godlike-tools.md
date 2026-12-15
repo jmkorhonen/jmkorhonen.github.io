@@ -32,7 +32,7 @@ published: true
 ---
 Humanity now handles technologies whose power can already be described as ["weakly godlike"](https://www.infinityplus.co.uk/stories/colderwar.htm). Tools that can reshape climates, destabilise democracies, and magnify individual reach to historically absurd levels are used increasingly routinely. The central political challenge of this century is therefore not invention but restraint.
 
-We need institutions that can limit the use of these tools before they limit us. (I've written about this [before.](https://jmkorhonen.wpcomstaging.com/2025/10/30/why-sustainable-civilizations-must-be-democratic/))
+We need institutions that can limit the use of these tools before they limit us. (I've written about this [before.](/posts/2025/2025-10-30-why-sustainable-civilizations-must-be-democratic/))
 
 The trouble is that our institutional blueprints date from the age of sail. Political and economic systems built for a world of low technological leverage are now asked to contain consequences on planetary scales. Unsurprisingly, they fail. And when failure comes, it tends to be systematic.
 
@@ -56,11 +56,11 @@ Comparative evidence supports this. Countries with flatter income distributions 
 
 This aligns well with the so-called [Capability Approach](https://en.wikipedia.org/wiki/Capability_approach) developed by Amartya Sen and Martha Nussbaum, which defines freedom as the real ability to pursue valued ways of living. Nordic social democracies, imperfect as they are, embody this idea: they give people room to breathe. From that space arises the political capacity to demand environmental restraint and to challenge concentrations of power.
 
-I have [written about this before, eight years ago now,](https://jmkorhonen.net/2017/12/05/finland-is-the-land-of-personal-freedom-and-thats-why-i-love-it/) and the core observation still stands. Finland’s welfare state, for all its faults, has been one of the most effective engines of real freedom ever built. Which is why its dismantling is not merely an economic project but a curtailment of collective ability to set limits, to ourselves and to our tools. *If a society erodes the foundations that let people feel secure, it shouldn’t be surprised when its citizens prioritise immediate survival over long-term responsibility.*
+I have [written about this before, eight years ago now,](/posts/2017/2017-12-05-finland-is-the-land-of-personal-freedom/) and the core observation still stands. Finland’s welfare state, for all its faults, has been one of the most effective engines of real freedom ever built. Which is why its dismantling is not merely an economic project but a curtailment of collective ability to set limits, to ourselves and to our tools. *If a society erodes the foundations that let people feel secure, it shouldn’t be surprised when its citizens prioritise immediate survival over long-term responsibility.*
 
 In fact, this dynamic might well be one of the solutions to the famous Fermi paradox: the contradiction between the high probability of extraterrestrial civilizations existing, and the lack of observable evidence for them. As [this paper by Wong and Bartlett](https://doi.org/10.1098/rsif.2022.0029) argues, advanced civilizations may collapse and effectively vanish from the sight if they cannot set limits to their own potentially destructive behaviours. On the other hand, civilizations that *do* achieve "homeostasis" may not be interested in behaviors that would be easily detectable, like cosmic expansion.
 
-(I've discussed the reasons I don't quite believe in the popular Dark Forest theory -- that anyone who gets noticed gets destroyed -- [in e.g. this study, years ago](https://jmkorhonen.wpcomstaging.com/2013/02/05/mad-with-aliens-interstellar-deterrence-and-its-implications/).)
+(I've discussed the reasons I don't quite believe in the popular Dark Forest theory -- that anyone who gets noticed gets destroyed -- [in e.g. this study, years ago](/posts/2013/2013-02-05-mad-with-aliens-interstellar-deterrence-and-its-implications/).)
 
 ---
 

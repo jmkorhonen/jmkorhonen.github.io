@@ -22,11 +22,11 @@ modified: 2025-11-14
 ---
 [Jessica McKenzie wrote in Twitter](https://twitter.com/jessimckenzi/status/1526573090196574214) about the less known trend in Bitcoin mining. Bitcoin miners and fossil fuel firms, which increasingly tend to be the one and the same thing, are buying gas-fired generators and use them right next to gas wellheads. End result: to solve the crypto sudokus, fossil gas that would otherwise not be extracted and burned, is extracted and burned.
 
-(My assessment of cryptocurrencies in Finnish is here: [https://jmkorhonen.fi/2021/11/02/mista-kryptovaluutoissa-ja-lohkoketjussa-on-kyse/](https://jmkorhonen.fi/2021/11/02/mista-kryptovaluutoissa-ja-lohkoketjussa-on-kyse/) )
+(My assessment of cryptocurrencies in Finnish is here: [/posts/2021/2021-11-02-mista-kryptovaluutoissa-ja-lohkoketjussa-on-kyse/](/posts/2021/2021-11-02-mista-kryptovaluutoissa-ja-lohkoketjussa-on-kyse/) )
 
-(In English, from 2018: [https://jmkorhonen.net/2018/01/12/my-professional-opinion-as-a-blockchain-researcher-i-dont-see-the-point/](https://jmkorhonen.net/2018/01/12/my-professional-opinion-as-a-blockchain-researcher-i-dont-see-the-point/) )
+(In English, from 2018: [/posts/2018/2018-01-12-my-professional-opinion-as-a-blockchain-researcher-i-dont-see-the-point/](/posts/2018/2018-01-12-my-professional-opinion-as-a-blockchain-researcher-i-dont-see-the-point/) )
 
-(Why cryptocurrencies are inherently not very good fit for renewable energy: [https://jmkorhonen.net/2018/05/25/bitcoin-is-not-a-good-fit-for-renewable-energy-heres-why/](https://jmkorhonen.net/2018/05/25/bitcoin-is-not-a-good-fit-for-renewable-energy-heres-why/) )
+(Why cryptocurrencies are inherently not very good fit for renewable energy: [/posts/2018/2018-05-25-bitcoin-is-not-a-good-fit-for-renewable-energy-heres-why/](/posts/2018/2018-05-25-bitcoin-is-not-a-good-fit-for-renewable-energy-heres-why/) )
 
 Prof. Nicholas Weaver’s interview: why cryptocurrencies should die in fire. Good explanation if you are unfamiliar with the problems of cryptocurrencies. However, this is just the tip of the iceberg.
 

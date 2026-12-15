@@ -28,11 +28,11 @@ Jessica McKenzie writes about the less known trend in Bitcoin mining. Bitcoin mi
 
 [https://twitter.com/jessimckenzi/status/1526573090196574214](https://twitter.com/jessimckenzi/status/1526573090196574214)
 
-(My assessment of cryptocurrencies in Finnish is here: https://jmkorhonen.fi/2021/11/02/mista-kryptovaluutoissa-ja-lohkoketjussa-on-kyse/ )
+(My assessment of cryptocurrencies in Finnish is here: /posts/2021/2021-11-02-mista-kryptovaluutoissa-ja-lohkoketjussa-on-kyse/ )
 
-(In English, from 2018: https://jmkorhonen.wpcomstaging.com/2018/01/12/my-professional-opinion-as-a-blockchain-researcher-i-dont-see-the-point/ )
+(In English, from 2018: /posts/2018/2018-01-12-my-professional-opinion-as-a-blockchain-researcher-i-dont-see-the-point/ )
 
-(Why cryptocurrencies are inherently not very good fit for renewable energy: https://jmkorhonen.wpcomstaging.com/2018/05/25/bitcoin-is-not-a-good-fit-for-renewable-energy-heres-why/ )
+(Why cryptocurrencies are inherently not very good fit for renewable energy: /posts/2018/2018-05-25-bitcoin-is-not-a-good-fit-for-renewable-energy-heres-why/ )
 
 Prof. Nicholas Weaver's interview: why cryptocurrencies should die in fire. Good explanation if you are unfamiliar with the problems of cryptocurrencies. However, this is just the tip of the iceberg.
 

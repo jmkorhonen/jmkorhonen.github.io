@@ -29,7 +29,7 @@ original_url: https://jmkorhonen.wpcomstaging.com/2012/10/11/simulating-technolo
 original_status: publish
 published: true
 ---
-As [previously](http://jmkorhonen.wpcomstaging.com/2012/06/08/adder-a-proposal-for-an-improved-model-for-studying-technological-evolution/) [stated](http://jmkorhonen.wpcomstaging.com/2012/10/08/how-radical-is-a-radical-innovation-kasmire-korhonen-and-nikolic-2012/), we're seeking to simulate the development, adoption, and modification - in short, the evolution - of technologies. Here's a sneak peek of the sort of shiny output our computing clusters will soon be churning out. Hopefully :). Click on the image to open a larger PDF!
+As [previously](/posts/2012/2012-06-08-adder-a-proposal-for-an-improved-model-for-studying-technological-evolution/) [stated](/posts/2012/2012-10-08-how-radical-is-a-radical-innovation-kasmire-korhonen-and-nikolic-2012/), we're seeking to simulate the development, adoption, and modification - in short, the evolution - of technologies. Here's a sneak peek of the sort of shiny output our computing clusters will soon be churning out. Hopefully :). Click on the image to open a larger PDF!
 
 [!](http://jmkorhonen.wpcomstaging.com/wp-content/uploads/2012/10/data_dump_tick_20_1.pdf)
 
@@ -39,4 +39,4 @@ To do: lots of stuff, including multiple parents, horizontal knowledge transfer,
 
 References: 
 
-See the previous posts on [ADDER](http://jmkorhonen.wpcomstaging.com/2012/06/08/adder-a-proposal-for-an-improved-model-for-studying-technological-evolution/) model and [radical innovation](http://jmkorhonen.wpcomstaging.com/2012/10/08/how-radical-is-a-radical-innovation-kasmire-korhonen-and-nikolic-2012/).
+See the previous posts on [ADDER](/posts/2012/2012-06-08-adder-a-proposal-for-an-improved-model-for-studying-technological-evolution/) model and [radical innovation](/posts/2012/2012-10-08-how-radical-is-a-radical-innovation-kasmire-korhonen-and-nikolic-2012/).

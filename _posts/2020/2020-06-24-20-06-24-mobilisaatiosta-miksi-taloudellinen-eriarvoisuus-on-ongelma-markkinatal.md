@@ -60,7 +60,7 @@ YHyvä esimerkki miten järjestelmä "toimii" käytännössä, kun eriarvoisuus 
 
 @Permaculture
 
-Permakulttuuriyhdistykseltä vastaus [haasteeseen](https://jmkorhonen.fi/2020/03/25/avoin-kirje-luontojarjestoille-ja-luonnossa-liikkuville-mihin-ohjaisitte-elvytysrahaa/): miten käyttäisit koronaelvytysrahaa? (Kiitos!)  
+Permakulttuuriyhdistykseltä vastaus [haasteeseen](/posts/2020/2020-03-25-avoin-kirje-luontojarjestoille-ja-luonnossa-liikkuville-mihin-ohjaisitte-elvytys/): miten käyttäisit koronaelvytysrahaa? (Kiitos!)  
 [https://www.permakulttuuri.fi/ajankohtaista/open-answer-open-letter](https://www.permakulttuuri.fi/ajankohtaista/open-answer-open-letter)
 
 @Discrimination

@@ -23,7 +23,7 @@ original_url: https://jmkorhonen.fi/2017/07/12/donitsitaloustiede-osa-38-miten-k
 original_status: publish
 published: true
 ---
-*Tämä on kolmas osa Kate Raworthin kirjaa "Doughnut Economics" omin sanoin tiivistävästä kirjoitussarjastani. Sarjan aikaisemmat osat löytyvät [täältä](http://jmkorhonen.fi/2017/05/15/donitsitalousajattelu-osa-18-nykyinen-talousajattelu-on-osa-ongelmaa/) ja [täältä](http://jmkorhonen.fi/2017/06/12/donitsitaloustiede-osa-ii-mika-on-taloustieteen-tavoite/). *
+*Tämä on kolmas osa Kate Raworthin kirjaa "Doughnut Economics" omin sanoin tiivistävästä kirjoitussarjastani. Sarjan aikaisemmat osat löytyvät [täältä](/posts/2017/2017-05-15-donitsitalousajattelu-osa-18-nykyinen-talousajattelu-on-osa-ongelmaa/) ja [täältä](/posts/2017/2017-06-12-donitsitaloustiede-osa-ii-mika-on-taloustieteen-tavoite/). *
 
 Ihmiset ovat tarinoita kertovia eläimiä. Kerromme lähes kaikesta tarinoita, ja haluamme kuulla asioista tarinamuodossa: ongelma, hyvikset, pahikset, loppuratkaisu. On jonkin verran tutkimusnäyttöä, ja hyviä syitä uskoa, että tarinat ovat suorastaan keskeisessä roolissa ajatteluamme: voi olla, ettemme yksinkertaisesti pysty, tai ainakaan jaksa, hahmottaa elämäämme sovittamatta sitä jonkinlaisen tarinan muotoon.
 

@@ -30,7 +30,7 @@ Kaivoksista keskusteltaessa yleinen ajatusvirhe on, että meidän täällä Suom
 
 Ajatusvirhe perustuu logiikkaan, jossa kullekin kaivannaiselle olisi tietty rajallinen määrä käyttökohteita, ja kun näihin vaaditut malmit on kaivettu, kaivaminen loppuu siihen. Maailma ei vaan toimi näin. Oikeasti kaikki mitä kaivetaan, myös käytetään. Kaivannaisten käyttöä kun säätelee ennen kaikkea niiden hinta, ja hintaan vaikuttaa tarjonta.
 
-Kun jotain ainetta tuotetaan enemmän, sen hinta laskee. Silloin sitä kannattaa käyttää useammassa asiassa, ja seurauksena on pitkällä tähtäimellä kokonaiskäytön lisääntyminen. (Uusien tuotteiden suunnittelu ja valmistus vie vähän aikaa, joten lyhyellä tähtäimellä tämä ei näy.) Ilmiötä kutsutaan esimerkiksi Jevonsin paradoksiksi, ja [kirjoitin siitä aiemmin.](https://jmkorhonen.fi/2021/02/03/jevonsin-paradoksi-eli-miksi-tekniikka-ei-pelasta-ymparistoa/)
+Kun jotain ainetta tuotetaan enemmän, sen hinta laskee. Silloin sitä kannattaa käyttää useammassa asiassa, ja seurauksena on pitkällä tähtäimellä kokonaiskäytön lisääntyminen. (Uusien tuotteiden suunnittelu ja valmistus vie vähän aikaa, joten lyhyellä tähtäimellä tämä ei näy.) Ilmiötä kutsutaan esimerkiksi Jevonsin paradoksiksi, ja [kirjoitin siitä aiemmin.](/posts/2021/2021-02-03-jevonsin-paradoksi-eli-miksi-tekniikka-ei-pelasta-ymparistoa/)
 
 Jos taas ainetta tuotetaan vähemmän, sen hinta nousee. Silloin osa sen käyttäjistä, ne joille aineesta on vähemmän hyötyä kuin mitä se kustantaa, lopettavat sen käyttämisen, tai kehittää tilalle korvikkeita. Näiden tarve on kautta historian ollut merkittävä teknisen kehityksen veturi.
 
