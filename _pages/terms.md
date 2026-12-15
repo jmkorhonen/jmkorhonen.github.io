@@ -1,6 +1,7 @@
 ---
 permalink: /terms/
 title: "Terms and Privacy Policy"
+description: "Privacy and terms of use: no cookies, analytics or ads; what GitHub and third-party services can see; licences and disclaimers."
 author_profile: true
 toc: true
 last_update: 2026-12-15

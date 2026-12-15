@@ -1,5 +1,6 @@
 ---
 title: "DYNAMO Link Index"
+description: "Up-to-date links to DYNAMO project pages: LLMs as digital twins, the agent-based circular economy literature review, ODD 2020 instructions and summaries."
 permalink: /projects/DYNAMO/DYNAMO-index/
 excerpt: "Up to date links to DYNAMO project pages"
 author: Janne M. Korhonen

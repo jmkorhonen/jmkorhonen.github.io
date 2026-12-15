@@ -1,5 +1,6 @@
 ---
 title: "After the U.S. elections"
+description: "After the 2016 US presidential election: Shelley's Ozymandias, and a link to the Finnish Immigration Service."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2016

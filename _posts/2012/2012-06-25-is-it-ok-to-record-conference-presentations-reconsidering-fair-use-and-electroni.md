@@ -1,5 +1,6 @@
 ---
 title: "Is it OK to record conference presentations? Reconsidering \"fair use\" and electronic note-taking"
+description: "Is it OK to photograph or record conference presentations? On fair use, electronic note-taking and the purpose of scientific conferences."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2012

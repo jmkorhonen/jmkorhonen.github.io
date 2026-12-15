@@ -1,5 +1,6 @@
 ---
 title: Index
+description: "Topical index to posts and notes on this site: defence, energy, environment, history of technology, space and technology."
 date: 2025-11-17 Mon 10:56
 author: Janne M. Korhonen
 license: CC-BY-SA
@@ -12,7 +13,7 @@ perma_id: id202511171056
 redirect_from:
   - /id202511171056/
 published: true
-last_update: 2025-11-17 Mon 12:50
+last_update: 2026-12-15 Tue 17:16
 modified:
 ---
 Topical index.

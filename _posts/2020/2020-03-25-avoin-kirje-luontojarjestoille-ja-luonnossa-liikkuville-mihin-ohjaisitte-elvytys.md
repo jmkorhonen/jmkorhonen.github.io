@@ -1,5 +1,6 @@
 ---
 title: "Avoin kirje luontojärjestöille ja luonnossa liikkuville: mihin ohjaisitte elvytysrahaa?"
+description: "Avoin kirje: mihin koronakriisin elvytysrahaa kannattaisi ohjata luonnon hyväksi? Pyydämme ideoita ennallistamiseen, luontokohteisiin ja retkeilyreitteihin."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

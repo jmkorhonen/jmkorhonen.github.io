@@ -1,5 +1,6 @@
 ---
 title: "2017 edition of Climate Gamble!"
+description: "The 2017 edition of Climate Gamble: foreword by Sir David MacKay, key takeaways, updated data, extra citations, an index and a lower price."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

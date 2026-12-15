@@ -1,5 +1,6 @@
 ---
 title: My Ph.D. project (2010-2017)
+description: "My 2017 Ph.D. at Aalto University School of Economics: necessity, energy shortage and the development of copper smelting furnaces, 1900-1980."
 date: 2025-11-17 Mon 11:52
 author: Janne M. Korhonen
 license: Copyright

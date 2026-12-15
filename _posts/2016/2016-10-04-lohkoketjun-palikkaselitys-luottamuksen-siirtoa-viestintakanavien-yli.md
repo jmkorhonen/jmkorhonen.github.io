@@ -1,5 +1,6 @@
 ---
 title: "Lohkoketjun palikkaselitys: luottamuksen siirtoa viestintäkanavien yli"
+description: "Lohkoketjun palikkaselitys: keksintö, jolla luottamusta voi siirtää Internetin kaltaisten viestintäkanavien yli ilman keskitettyä tietovarastoa."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2016

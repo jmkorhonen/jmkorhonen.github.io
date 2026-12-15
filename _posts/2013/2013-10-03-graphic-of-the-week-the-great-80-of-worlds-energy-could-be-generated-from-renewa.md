@@ -1,5 +1,6 @@
 ---
 title: "Graphic of the week: The great \"80% of world's energy could be generated from renewables\" fallacy"
+description: "The IPCC renewables report (SRREN, 2011) suggests renewables alone are unlikely to suffice for climate mitigation, and how anti-nuclear groups portrayed it."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2013

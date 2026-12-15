@@ -1,5 +1,6 @@
 ---
 title: "\"Environmental NGOs knew the truth about climate change\""
+description: "Satire from 2043: environmental organisations knew their energy plans would fail to stop climate change, yet lobbied against clean energy such as nuclear."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

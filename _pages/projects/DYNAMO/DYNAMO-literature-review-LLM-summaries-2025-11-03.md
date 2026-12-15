@@ -1,5 +1,6 @@
 ---
 title: 'LLM summaries of research papers, WIP version 2025-11-03'
+description: "Work-in-progress LLM summaries of agent-based and circular economy modelling papers for the DYNAMO literature review, in a standardised ODD 2020 format."
 date: 2025-11-03
 author: Janne M. Korhonen
 license: CC-BY-SA

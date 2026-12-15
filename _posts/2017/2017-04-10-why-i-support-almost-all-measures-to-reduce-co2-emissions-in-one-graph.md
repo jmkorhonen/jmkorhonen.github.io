@@ -1,5 +1,6 @@
 ---
 title: "Why I support almost all measures to reduce CO2 emissions - in one graph"
+description: "Why I support almost all measures to cut CO2 emissions, in one graph: the fastest emission cuts so far came from countries that built nuclear power."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

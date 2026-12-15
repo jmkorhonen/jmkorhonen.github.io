@@ -1,5 +1,6 @@
 ---
 title: "Unohda uusiutuvat, puhu päästöistä"
+description: "Yhteiskirjoitus Atte Harjanteen kanssa: uusiutuvan energian käsite johtaa harhaan, ja energiapolitiikassa pitäisi puhua päästöistä ja ympäristövaikutuksista."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2019

@@ -1,5 +1,6 @@
 ---
 title: 'DYNAMO Literature Review: Summarizing instructions for LLMs, version 2025-09-17'
+description: "The format for LLM summaries of research articles in the DYNAMO literature review: output structure, ODD 2020 headings and standardised terminology."
 date: 2025-09-17
 author: Janne M. Korhonen
 license: CC-BY-SA

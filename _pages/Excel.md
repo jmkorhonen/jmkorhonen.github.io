@@ -1,5 +1,6 @@
 ---
 title: "Excel stuff"
+description: "Excel calculators in English and Finnish: an LCOE and learning curve calculator, a transport cost calculator for electric cars, and an LCOE calculator."
 permalink: /Excel/
 layout: single
 author_profile: false

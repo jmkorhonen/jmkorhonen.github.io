@@ -1,5 +1,6 @@
 ---
 title: Projects Index
+description: "Index of my projects: DYNAMO circular economy modelling, simulation models, Zotero plugins, the MapEditor tool and Excel calculators."
 date: 2026-09-24
 layout: single
 author_profile: false
@@ -7,7 +8,7 @@ toc: true
 collection: projects
 permalink: /projects/
 published: true
-last_update: 2026-12-15 Tue 16:30
+last_update: 2026-12-15 Tue 17:16
 modified:
 ---
 ## Work and research

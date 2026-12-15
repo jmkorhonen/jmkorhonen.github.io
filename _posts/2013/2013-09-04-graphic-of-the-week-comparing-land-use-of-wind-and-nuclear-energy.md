@@ -1,5 +1,6 @@
 ---
 title: "Graphic of the week: Comparing land use of wind and nuclear energy"
+description: "Graphic of the week: the land-use footprint of wind and nuclear power compared, with assumptions deliberately chosen to favour wind."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2013

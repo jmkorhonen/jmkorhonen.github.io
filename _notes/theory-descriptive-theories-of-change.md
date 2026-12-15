@@ -1,5 +1,6 @@
 ---
 title: (Descriptive) Theories of Change
+description: "Van de Ven and Poole's four types of theories of change (life cycle, teleology, dialectics, evolution), and why evolution encompasses the others."
 date: 2011-04-27 Wed 18:38
 permalink: /notes/theory-descriptive-theories-of-change/
 perma_id: id202512231322

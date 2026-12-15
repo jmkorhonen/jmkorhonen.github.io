@@ -1,5 +1,6 @@
 ---
 title: "Fukushiman vuosipäivä – Mitä Japanissa tapahtui 11.3.2011? (kirjasta Musta Hevonen)"
+description: "Kirjasta Musta Hevonen: mitä Fukushiman ydinvoimalassa tapahtui 11.3.2011, miksi onnettomuus sattui ja mitä siitä kirjoitettiin mediassa."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

@@ -1,5 +1,6 @@
 ---
 title: "\"Graph\" of the Week: Fukushima tritium leak in context"
+description: "The tritium leaked to the sea from Fukushima since 2011 equals the tritium in about 22 to 44 self-luminous EXIT signs."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2013

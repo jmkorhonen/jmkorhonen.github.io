@@ -1,5 +1,6 @@
 ---
 title: "Kohti luksusavaruuskommunismia, ja sananen utopioiden tarpeellisuudesta"
+description: "Miksi perustimme Kohti luksusavaruuskommunismia -ryhmän, ja miksi utopioita tarvitaan: jos tavoitteita ei ole, niitä ei saavuteta edes osittain."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

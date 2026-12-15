@@ -1,5 +1,6 @@
 ---
 title: "Ei palvelua fasisteille"
+description: "Miksi palvelun ja yhteistyön epääminen fasisteilta ja rasisteilta on hyvä väkivallattoman vastarinnan keino, jota soisi käytettävän Suomessakin."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

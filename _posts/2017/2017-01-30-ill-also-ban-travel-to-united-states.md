@@ -1,5 +1,6 @@
 ---
 title: "I'll also ban travel to the United States."
+description: "An open letter after the 2017 US travel ban: why I will not attend events in the United States and will prioritise publishing elsewhere."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

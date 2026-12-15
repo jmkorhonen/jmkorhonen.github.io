@@ -1,5 +1,6 @@
 ---
 title: "DYNAMO (Dynamic Modelling of Circular Economy)"
+description: "DYNAMO (Dynamic Modelling of Circular Economy), my modelling project at Syke since 2025: literature review, LLMs as digital twins and the GABM+SD+EEIO model."
 layout: single
 date: 2025-04-01 Tue 09:00
 author_profile: false

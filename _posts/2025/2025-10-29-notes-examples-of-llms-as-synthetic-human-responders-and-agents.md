@@ -1,5 +1,6 @@
 ---
 title: "Notes: Examples of LLMs as Synthetic Human Responders and Agents"
+description: "Notes on research using large language models as synthetic survey respondents, digital twins and agents in simulations. Deep Research output, checked by me."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2025

@@ -1,5 +1,6 @@
 ---
 title: Notes Index
+description: "Index to my public notes and notebooks: summaries of research articles and books, and other notes by year."
 date: 2025-11-14
 layout: single
 author_profile: false

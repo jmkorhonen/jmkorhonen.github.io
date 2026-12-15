@@ -1,5 +1,6 @@
 ---
 title: Log
+description: "My logbook: news, websites and other things I have found interesting, by date."
 layout: single
 author_profile: false
 toc: true
