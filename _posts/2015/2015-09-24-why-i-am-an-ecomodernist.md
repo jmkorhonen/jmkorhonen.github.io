@@ -24,7 +24,7 @@ published: true
 ---
 "Ecomodernism is an environmental movement that seeks to defend and enhance the environment’s well-being while simultaneously increasing possibilities for human prosperity. For ecomodernists, both the vitality and diversity of natural world and the existence and progress of humanity are fundamental values."
 
- Thus begins the [Charter](http://ekomodernismi.fi/in-english/) of the [Ecomodernist Society of Finland](http://ekomodernismi.fi/). I was one of its founding members and currently serve as its treasurer. In the few months since our inception in late June, our membership has increased slowly but surely, and our [Facebook pages](https://www.facebook.com/groups/Suomen.Ekomodernistit/) host lively discussion on environmental topics. 
+ Thus begins the [Charter](https://web.archive.org/web/20151207211735/http://ekomodernismi.fi:80/in-english/) of the [Ecomodernist Society of Finland](http://ekomodernismi.fi/). I was one of its founding members and currently serve as its treasurer. In the few months since our inception in late June, our membership has increased slowly but surely, and our [Facebook pages](https://www.facebook.com/groups/Suomen.Ekomodernistit/) host lively discussion on environmental topics. 
 
 But why did we feel the need to found a new environmental movement? Why did we feel we couldn't work within existing organizations and movements?
 

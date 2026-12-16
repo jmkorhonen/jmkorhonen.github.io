@@ -33,7 +33,7 @@ published: true
 
 One aspect of energy system that's largely ignored is the ultimate sustainable capacity that can be achieved with a given rate of installation. Accustomed as we are to news about renewables breaking new installation records, we may overlook the fact that these installations will eventually reach the end of their lives and need to be replaced. And that, at some point, the entire production capacity will be devoted to nothing else but simply maintaining the current production level.
 
-Calculating this equilibrium level can be a bit tricky, so I did the maths for you. Or, more to the point, I ordered my NetLogo to do so; you may download this wonderful (and free!) simulation environment [here](http://ccl.northwestern.edu/netlogo/), and the .nlogo file I used [here](https://dl.dropboxusercontent.com/u/3163930/Generation_equilibrium_model.nlogo). Feel free to use and extend to your purposes.
+Calculating this equilibrium level can be a bit tricky, so I did the maths for you. Or, more to the point, I ordered my NetLogo to do so; you may download this wonderful (and free!) simulation environment [here](http://ccl.northwestern.edu/netlogo/), and the .nlogo file I used [here](https://web.archive.org/web/20150214065846/https://dl.dropboxusercontent.com/u/3163930/Generation_equilibrium_model.nlogo). Feel free to use and extend to your purposes.
 
 The results are shown in the graph above. It shows the ultimate equilibrium production level reached for 1 GW of annually installed capacity, as a function of capacity factor and plant lifetime in years. In other words, it tells you what kind of an energy system you can have if you are able to install a gigawatt of generating capacity every year from here to eternity.
 

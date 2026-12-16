@@ -170,36 +170,36 @@ Loppuviitteet:
 
 [^5]: Mahaffey, James (2014-02-04). Atomic Accidents: A History of Nuclear Meltdowns and Disasters: From the Ozark Mountains to Fukushima (Kindle Locations 7451-7452). Pegasus Books. Kindle Edition.
 
-[^6]: Luvut UNSCEAR:in raportista. UNSCEAR 2013 Report Volume I: Report to the General Assembly, Scientific Annex A: Levels and effects of radiation exposure due to the nuclear accident after the 2011 great east-Japan earthquake and tsunami. s. 25. [http://www.unscear.org/docs/reports/2013/13-85418_Report_2013_Annex_A.pdf](http://www.unscear.org/docs/reports/2013/13-85418_Report_2013_Annex_A.pdf)
+[^6]: Luvut UNSCEAR:in raportista. UNSCEAR 2013 Report Volume I: Report to the General Assembly, Scientific Annex A: Levels and effects of radiation exposure due to the nuclear accident after the 2011 great east-Japan earthquake and tsunami. s. 25. [http://www.unscear.org/docs/reports/2013/13-85418_Report_2013_Annex_A.pdf](https://web.archive.org/web/20170411071043/http://www.unscear.org/docs/reports/2013/13-85418_Report_2013_Annex_A.pdf)
 
-[^7]: Tiedot UNSCEAR:in raportista. UNSCEAR 2013 Report Volume I: Report to the General Assembly, Scientific Annex A: Levels and effects of radiation exposure due to the nuclear accident after the 2011 great east-Japan earthquake and tsunami. s. 33. [http://www.unscear.org/docs/reports/2013/13-85418_Report_2013_Annex_A.pdf](http://www.unscear.org/docs/reports/2013/13-85418_Report_2013_Annex_A.pdf)
+[^7]: Tiedot UNSCEAR:in raportista. UNSCEAR 2013 Report Volume I: Report to the General Assembly, Scientific Annex A: Levels and effects of radiation exposure due to the nuclear accident after the 2011 great east-Japan earthquake and tsunami. s. 33. [http://www.unscear.org/docs/reports/2013/13-85418_Report_2013_Annex_A.pdf](https://web.archive.org/web/20170411071043/http://www.unscear.org/docs/reports/2013/13-85418_Report_2013_Annex_A.pdf)
 
 [^8]: Aiheesta on jopa kirjoja, kuten ravitsemusterapeutti ja Greenpeace-aktivisti Kimberly Robersonin kirjoittama Silence Deafening, Fukushima Fallout … A Mother’s Response.
 
-[^9]: Fukushima leaking radioactive water for ‘2 years, 300 tons flowing into Pacific daily’, RT (2013). [http://rt.com/news/japan-fukushima-nuclear-disaster-164/](http://rt.com/news/japan-fukushima-nuclear-disaster-164/). Luettu 3.1.2016
+[^9]: Fukushima leaking radioactive water for ‘2 years, 300 tons flowing into Pacific daily’, RT (2013). [http://rt.com/news/japan-fukushima-nuclear-disaster-164/](https://web.archive.org/web/20170301131349/https://www.rt.com/news/japan-fukushima-nuclear-disaster-164/). Luettu 3.1.2016
 
-[^10]: New Radioactive Water Leak Found at Fukushima Plant, Nation of Change (2014). [http://tinyurl.com/onwunt4](http://tinyurl.com/onwunt4). Luettu 3.1.2016
+[^10]: New Radioactive Water Leak Found at Fukushima Plant, Nation of Change (2014). http://tinyurl.com/onwunt4. Luettu 3.1.2016
 
 [^11]: [http://ecowatch.com/2014/06/14/fukushima-children-dying/](http://ecowatch.com/2014/06/14/fukushima-children-dying/). Luettu 3.1.2016
 
-[^12]: Why the Cancer Cases in Fukushima Aren’t Likely Linked to the Nuclear Disaster, National Geographic (2014). [http://tinyurl.com/nj55csx](http://tinyurl.com/nj55csx). Luettu 3.1.2016
+[^12]: Why the Cancer Cases in Fukushima Aren’t Likely Linked to the Nuclear Disaster, National Geographic (2014). http://tinyurl.com/nj55csx. Luettu 3.1.2016
 
 [^13]: Shibuya, K., Gilmour, S., Oshima, A. (2014). Time to reconsider thyroid cancer screening in Fukushima. The Lancet 383(9932), 1883-1884. [http://tinyurl.com/jy2xntr](http://tinyurl.com/jy2xntr)
 
-[^14]: Fukushima tikittää yhä uhkaavasti, HS (2013). [http://www.hs.fi/ulkomaat/a1385182163309](http://www.hs.fi/ulkomaat/a1385182163309)
+[^14]: Fukushima tikittää yhä uhkaavasti, HS (2013). [http://www.hs.fi/ulkomaat/a1385182163309](https://web.archive.org/web/20140217185329/http://www.hs.fi:80/ulkomaat/a1385182163309)
 
 [^15]: Worldwide health effects of the Fukushima Daiichi nuclear accident, DOI: 10.1039/c2ee22019a [http://www.stanford.edu/group/efmh/jacobson/TenHoeveEES12.pdf](http://www.stanford.edu/group/efmh/jacobson/TenHoeveEES12.pdf)
 
-[^16]: World Health Organization weighs in on Fukushima, Nature News Blog (2012). [http://tinyurl.com/jthbt7l](http://tinyurl.com/jthbt7l)
+[^16]: World Health Organization weighs in on Fukushima, Nature News Blog (2012). http://tinyurl.com/jthbt7l
 
-[^17]: Global report on Fukushima nuclear accident details health risks, WHO (2013). [http://tinyurl.com/pf5dcq8](http://tinyurl.com/pf5dcq8)
+[^17]: Global report on Fukushima nuclear accident details health risks, WHO (2013). http://tinyurl.com/pf5dcq8
 
-[^18]: Sopimus luettavissa Wikisource.org-palvelussa: [http://tinyurl.com/qhl3mqu](http://tinyurl.com/qhl3mqu). Luettu 3.1.2016
+[^18]: Sopimus luettavissa Wikisource.org-palvelussa: http://tinyurl.com/qhl3mqu. Luettu 3.1.2016
 
 [^19]: Kts. [http://rationalwiki.org/wiki/WHO-IAEA_conspiracy](http://rationalwiki.org/wiki/WHO-IAEA_conspiracy)
 
-[^20]: [http://www.who.int/ionizing_radiation/pub_meet/statement-iaea/en/](http://www.who.int/ionizing_radiation/pub_meet/statement-iaea/en/). Luettu 3.1.2016
+[^20]: [http://www.who.int/ionizing_radiation/pub_meet/statement-iaea/en/](https://web.archive.org/web/20180527025542/http://www.who.int:80/ionizing_radiation/pub_meet/statement-iaea/en/). Luettu 3.1.2016
 
-[^21]: [http://www.fukuleaks.org/web/?p=11668](http://www.fukuleaks.org/web/?p=11668). Luettu 3.1.2016
+[^21]: http://www.fukuleaks.org/web/?p=11668. Luettu 3.1.2016
 
-[^22]: Buesseler, Ken O. (2014). Fukushima and ocean radioactivity. Oceanography 27(1):92-105. Luettavissa [http://www.tos.org/oceanography/archive/27-1_buesseler.pdf](http://www.tos.org/oceanography/archive/27-1_buesseler.pdf)
+[^22]: Buesseler, Ken O. (2014). Fukushima and ocean radioactivity. Oceanography 27(1):92-105. Luettavissa [http://www.tos.org/oceanography/archive/27-1_buesseler.pdf](https://web.archive.org/web/20150201061503/http://www.tos.org/oceanography/archive/27-1_buesseler.pdf)

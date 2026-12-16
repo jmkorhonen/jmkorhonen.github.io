@@ -76,7 +76,7 @@ Kysymys on nyt ihan yksinkertaisesti siitä, kuka käyttää yhteiskunnallista v
 
 On useita syitä, miksi poliitikot käyttävät nykyisin valtaa enemmän rikkaiden eduksi.  
 
-Ennen pitkää tämä vaan koituu tavallisten ihmisten ja tulevien polvien vahingoksi. Jos eläisimme todella demokratiassa, jossa yhdellä ihmisellä olisi valtaa sen yhden äänen verran, päätöksen pitäisi olla hyvin yksinkertainen.[ Esimerkiksi eurooppalaisista peräti 92 prosenttia kannattaa hiilipäästöjen ajamista nollaan](https://ec.europa.eu/clima/citizens/support_en) vuoteen 2050 mennessä.  
+Ennen pitkää tämä vaan koituu tavallisten ihmisten ja tulevien polvien vahingoksi. Jos eläisimme todella demokratiassa, jossa yhdellä ihmisellä olisi valtaa sen yhden äänen verran, päätöksen pitäisi olla hyvin yksinkertainen.[ Esimerkiksi eurooppalaisista peräti 92 prosenttia kannattaa hiilipäästöjen ajamista nollaan](https://web.archive.org/web/20190923153338/https://ec.europa.eu/clima/citizens/support_en) vuoteen 2050 mennessä.  
 
 Se, että päätös on silti näinkin vaikea, on parhaita merkkejä siitä, että elämme enemmän tai vähemmän plutokratiassa. Ja tämä on se, mihin on nyt saatava muutos. Kaikki ympäristöstrategiat ja kiiltävälle paperille painetut raportit ovat enemmänkin sijaistekemistä, jos tarvittavia ja koko ajan suuremmiksi kasvavia muutoksia ei kuitenkaan voida rikkaiden ja köyhien pelossa tehdä. 
 

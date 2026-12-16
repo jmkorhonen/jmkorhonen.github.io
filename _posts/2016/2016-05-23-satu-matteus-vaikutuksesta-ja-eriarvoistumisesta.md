@@ -106,6 +106,6 @@ Yleisesti ottaen, yhteiskunnassamme on vallalla tutkimustiedon valossa vähintä
 
 Korkoa korolle on ajan kanssa vahva voima, myös yhteiskunnallisen eriarvoisuuden lähteenä – ja tämä on sentään satu, jolla on onnellinen loppu.
 
-Englantia taitaville hyvin samanlainen satu (ilman diplomi-insinöörejä) löytyy mainiona sarjakuvaversiona täältä: [http://thewireless.co.nz/articles/the-pencilsword-on-a-plate](http://thewireless.co.nz/articles/the-pencilsword-on-a-plate)
+Englantia taitaville hyvin samanlainen satu (ilman diplomi-insinöörejä) löytyy mainiona sarjakuvaversiona täältä: [http://thewireless.co.nz/articles/the-pencilsword-on-a-plate](https://web.archive.org/web/20160522063517/http://thewireless.co.nz:80/articles/the-pencilsword-on-a-plate)
 
  (Julkaistu alunperin [Uuden Suomen blogissani 23.5.2016](https://puheenvuoro.uusisuomi.fi/yyyy/217306-satu-matteus-vaikutuksesta-ja-eriarvoistumisesta/).)

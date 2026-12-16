@@ -29,4 +29,4 @@ published: true
 
 The "massive" tritium leak to sea from Fukushima since 2011 equals the tritium content of about 22 to 44 self-luminescent EXIT signs.
 
-More info about exit signs here: http://www.dep.state.pa.us/brp/radiation_control_division/tritium.htm
+More info about exit signs here: [http://www.dep.state.pa.us/brp/radiation_control_division/tritium.htm](https://web.archive.org/web/20130515162757/http://www.dep.state.pa.us/brp/Radiation_Control_Division/Tritium.htm)

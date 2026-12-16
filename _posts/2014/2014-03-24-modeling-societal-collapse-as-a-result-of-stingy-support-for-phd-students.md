@@ -89,7 +89,7 @@ Ehrlich, Paul R.; Holdren, John P. (1971). Impact of Population Growth.*Science*
 
 Motesharrei, S., Rivas, J., and Kalnay, E. (forthcoming). Human and Nature Dynamics (HANDY): Modeling Inequality and use of Resources in the Collapse or Sustainability of Societies. In press.
 
-Tainter, J. (2014) Commentary of Motesharrei et al. paper to Keith Kloor. [https://blogs.discovermagazine.com/collideascape/2014/03/21/judging-merits-media-hyped-collapse-study/](https://blogs.discovermagazine.com/collideascape/2014/03/21/judging-merits-media-hyped-collapse-study/)
+Tainter, J. (2014) Commentary of Motesharrei et al. paper to Keith Kloor. https://blogs.discovermagazine.com/collideascape/2014/03/21/judging-merits-media-hyped-collapse-study/
 
 Wilensky, U. (2005). NetLogo Wolf Sheep Predation (System Dynamics) model. [http://ccl.northwestern.edu/netlogo/models/WolfSheepPredation(SystemDynamics).](http://ccl.northwestern.edu/netlogo/models/WolfSheepPredation(SystemDynamics).) Center for Connected Learning and Computer-Based Modeling, Northwestern Institute on Complex Systems, Northwestern University, Evanston, IL.
 

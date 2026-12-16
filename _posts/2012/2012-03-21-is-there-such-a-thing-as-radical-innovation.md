@@ -30,7 +30,7 @@ original_url: https://jmkorhonen.wpcomstaging.com/2012/03/21/is-there-such-a-thi
 original_status: publish
 published: true
 ---
-Recently, I came across a [working paper](http://jnd.org/dn.mss/Norman%20%26%20Verganti.%20Design%20Research%20%26%20Innovation-18%20Mar%202012.pdf) by two very big names in design/innovation research - Donald A. Norman and Roberto Verganti. The paper was very interesting, not the least since the hill-climbing paradigm of innovation presented therein is almost exactly what I and Lotta Hassi wrote about nearly three years ago. In addition to this certified streak of pure genius, Norman's and Verganti's piece argues that  
+Recently, I came across a [working paper](https://web.archive.org/web/20120324015158/http://jnd.org:80/dn.mss/Norman%20&%20Verganti.%20Design%20Research%20&%20Innovation-18%20Mar%202012.pdf) by two very big names in design/innovation research - Donald A. Norman and Roberto Verganti. The paper was very interesting, not the least since the hill-climbing paradigm of innovation presented therein is almost exactly what I and Lotta Hassi wrote about nearly three years ago. In addition to this certified streak of pure genius, Norman's and Verganti's piece argues that  
 
 - human-centered design is fundamentally incremental and has failed to produce any radical change  
 - innovations happen in two dimensions, in technology and in meanings  

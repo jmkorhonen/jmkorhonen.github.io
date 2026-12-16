@@ -93,16 +93,16 @@ Greenpeacen arvioita sekä hiili- että ydinvoiman vaaroista käyttäen voisi hy
 
 ## Lähteet
 
-[^1]: Raportin julkaisivat IAEA, WHO, UNDP, FAO, UNEP, UN-OCHA, UNSCEAR, Maailman Pankki sekä Valko-Venäjän, Ukrainan ja Venäjän hallinnot. Raportti on ladattavissa osoitteesta [http://www.iaea.org/Publications/Booklets/Chernobyl/chernobyl.pdf](http://www.iaea.org/Publications/Booklets/Chernobyl/chernobyl.pdf)
+[^1]: Raportin julkaisivat IAEA, WHO, UNDP, FAO, UNEP, UN-OCHA, UNSCEAR, Maailman Pankki sekä Valko-Venäjän, Ukrainan ja Venäjän hallinnot. Raportti on ladattavissa osoitteesta [http://www.iaea.org/Publications/Booklets/Chernobyl/chernobyl.pdf](https://web.archive.org/web/20160112183344/https://www.iaea.org/Publications/Booklets/Chernobyl/chernobyl.pdf)
 
-[^2]: [http://www.chernobylreport.org/torch.pdf](http://www.chernobylreport.org/torch.pdf)
+[^2]: [http://www.chernobylreport.org/torch.pdf](https://web.archive.org/web/20170918204629/http://www.chernobylreport.org:80/torch.pdf)
 
 [^3]: [http://rationalwiki.org/wiki/Chernobyl:_Consequences_of_the_Catastrophe_for_People_and_the_Environment](http://rationalwiki.org/wiki/Chernobyl:_Consequences_of_the_Catastrophe_for_People_and_the_Environment)
 
-[^4]: [http://www.stuk.fi/sateily-ymparistossa/tshernobyl/fi_FI/laskeuma/](http://www.stuk.fi/sateily-ymparistossa/tshernobyl/fi_FI/laskeuma/)
+[^4]: [http://www.stuk.fi/sateily-ymparistossa/tshernobyl/fi_FI/laskeuma/](https://web.archive.org/web/20150606063659/http://www.stuk.fi/sateily-ymparistossa/tshernobyl/fi_FI/laskeuma/)
 
 [^5]: [http://en.wikipedia.org/wiki/Mining_accident](http://en.wikipedia.org/wiki/Mining_accident)
 
-[^6]: 7 million premature deaths annually linked to air pollution, World Health Organization (2014). [http://www.who.int/mediacentre/news/releases/2014/air-pollution/en/](http://www.who.int/mediacentre/news/releases/2014/air-pollution/en/)
+[^6]: 7 million premature deaths annually linked to air pollution, World Health Organization (2014). [http://www.who.int/mediacentre/news/releases/2014/air-pollution/en/](https://web.archive.org/web/20170425233855/http://www.who.int/mediacentre/news/releases/2014/air-pollution/en/)
 
 [^7]: European coal pollution causes 22,300 premature deaths a year, study shows, The Guardian (2013). [http://tinyurl.com/nyg6mpv](http://tinyurl.com/nyg6mpv)

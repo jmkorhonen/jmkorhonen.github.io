@@ -24,15 +24,15 @@ original_url: https://jmkorhonen.wpcomstaging.com/2015/10/01/the-environmental-p
 original_status: publish
 published: true
 ---
-Ecomodernism is a new environmental movement. Many people have asked whether there is anything new to it, or whether it is, as one commenter put it, a slogan searching for a meaning. Fair enough: so far, we've been content with the [Ecomodernist Manifesto](http://www.ecomodernism.org/manifesto-english/) and, here in Finland, with the[ Charter of the Ecomodernist Society of Finland.](http://ekomodernismi.fi/in-english/) But to become something more than just a slogan, we need to begin to give more or less concrete policy proposals.
+Ecomodernism is a new environmental movement. Many people have asked whether there is anything new to it, or whether it is, as one commenter put it, a slogan searching for a meaning. Fair enough: so far, we've been content with the [Ecomodernist Manifesto](http://www.ecomodernism.org/manifesto-english/) and, here in Finland, with the[ Charter of the Ecomodernist Society of Finland.](https://web.archive.org/web/20151207211735/http://ekomodernismi.fi:80/in-english/) But to become something more than just a slogan, we need to begin to give more or less concrete policy proposals.
 
-Therefore, we in the [Ecomodernist Society of Finland](http://ekomodernismi.fi/) have been preparing an initial draft of what we actually think about environmental policy. We hope to begin to illustrate what we hope to achieve, and *how *we are going to achieve that. To wit: [the policy guidelines](http://ekomodernismi.fi/mika-ekomodernismi/kannanotot/), in brief (!) and translated to English by yours truly. Feel free to use them in your own Ecomodernist or other endeavors!
+Therefore, we in the [Ecomodernist Society of Finland](http://ekomodernismi.fi/) have been preparing an initial draft of what we actually think about environmental policy. We hope to begin to illustrate what we hope to achieve, and *how *we are going to achieve that. To wit: [the policy guidelines](https://web.archive.org/web/20151006102054/http://ekomodernismi.fi:80/mika-ekomodernismi/kannanotot/), in brief (!) and translated to English by yours truly. Feel free to use them in your own Ecomodernist or other endeavors!
 
 Note that we strongly believe in living documents and in feedback. We readily accept that these are not perfect and could be improved greatly: therefore, any feedback is extremely valuable and will be taken seriously.
 
 Note also that there is still a lot of work to be done in fleshing out many of these policy guidelines and translating them to actual policy proposals. Help and comments are greatly valued.
 
-The original Finnish version[ can be found here. ](http://ekomodernismi.fi/mika-ekomodernismi/kannanotot/)
+The original Finnish version[ can be found here. ](https://web.archive.org/web/20151006102054/http://ekomodernismi.fi:80/mika-ekomodernismi/kannanotot/)
 
 ---
 

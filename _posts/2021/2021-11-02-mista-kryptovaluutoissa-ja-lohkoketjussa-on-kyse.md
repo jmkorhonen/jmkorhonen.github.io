@@ -118,4 +118,4 @@ Tähän peliin ei kuitenkaan kannata lähteä mukaan. Jos jonkin asian ymmärtä
 
 PS. suosittelen lukemaan myös alunperin vitsinä kehitetyn mutta valtavan arvokkaaksi spekulaatioinstrumentiksi nousseen Dogecoinin kehittäjän arvion kryptovaluutta-alasta. Yhdyn suunnilleen jokaiseen huomioon.  
 
-[https://twitter.com/ummjackson/status/1415353984617914370?s=20](https://twitter.com/ummjackson/status/1415353984617914370?s=20)
+https://twitter.com/ummjackson/status/1415353984617914370?s=20

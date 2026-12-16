@@ -27,10 +27,10 @@ Shares of electricity generating technologies in four sample countries. "Fossils
 
 Might want to see this as well:
 
-[Total electricity generated, kWh](http://www.google.com/publicdata/explore?ds=d5bncppjof8f9_&ctype=l&strail=false&bcs=d&nselm=h&met_y=electricity_production_kwh&scale_y=lin&ind_y=false&rdim=region&idim=country:DNK:FRA:DEU:SWE&ifdim=region&tstart=-289882800000&tend=1287954000000&ind=false)
+[Total electricity generated, kWh](https://web.archive.org/web/20131127153129/http://www.google.com/publicdata/explore?ds=d5bncppjof8f9_&ctype=l&strail=false&bcs=d&nselm=h&met_y=electricity_production_kwh&scale_y=lin&ind_y=false&rdim=region&idim=country:DNK:FRA:DEU:SWE&ifdim=region&tstart=-289882800000&tend=1287954000000&ind=false)
 
-[!](http://www.google.com/publicdata/explore?ds=d5bncppjof8f9_&ctype=l&strail=false&bcs=d&nselm=h&met_y=electricity_production_kwh&scale_y=lin&ind_y=false&rdim=region&idim=country:DNK:FRA:DEU:SWE&ifdim=region&tstart=-289882800000&tend=1287954000000&ind=false)
+[!](https://web.archive.org/web/20131127153129/http://www.google.com/publicdata/explore?ds=d5bncppjof8f9_&ctype=l&strail=false&bcs=d&nselm=h&met_y=electricity_production_kwh&scale_y=lin&ind_y=false&rdim=region&idim=country:DNK:FRA:DEU:SWE&ifdim=region&tstart=-289882800000&tend=1287954000000&ind=false)
 
 And, of course, there's this:
 
-[CO2 emissions per capita](http://www.google.com/publicdata/explore?ds=d5bncppjof8f9_&ctype=l&strail=false&bcs=d&nselm=h&met_y=en_atm_co2e_pc&scale_y=lin&ind_y=false&rdim=region&idim=country:DNK:FRA:DEU:SWE&ifdim=region&tstart=-289882800000&tend=1287954000000&ind=false)
+[CO2 emissions per capita](https://web.archive.org/web/20131127144616/http://www.google.com/publicdata/explore?ds=d5bncppjof8f9_&ctype=l&strail=false&bcs=d&nselm=h&met_y=en_atm_co2e_pc&scale_y=lin&ind_y=false&rdim=region&idim=country:DNK:FRA:DEU:SWE&ifdim=region&tstart=-289882800000&tend=1287954000000&ind=false)

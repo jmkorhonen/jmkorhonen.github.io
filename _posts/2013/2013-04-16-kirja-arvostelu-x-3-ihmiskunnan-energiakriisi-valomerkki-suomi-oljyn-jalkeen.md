@@ -29,7 +29,7 @@ published: true
 ---
 Ilmastokysymyksen ratkaisemisen kannalta keskeisessä roolissa on energiantuotannon muuttaminen vähähiiliseksi. Miten tämä tehdään ja mitä rajoituksia eri energianmuotoihin voi liittyä, onkin sitten monimutkaisempi kysymys. Perustietoa voi nyt hakea kolmesta viime vuosina ilmestyneestä suomenkielisestä energiakirjasta.
 
-(Kirjoitus on [julkaistu myös ilmastotieto-blogissa](http://ilmastotieto.wordpress.com/2013/05/16/energiaa-rautalangasta-kolme-kirjaa-tulevasta-energiakriisista/) sekä [Uuden Suomen blogissani](http://yyyy.puheenvuoro.uusisuomi.fi/140372-energiaa-rautalangasta-kolme-kirjaa-tulevasta-energiakriisista).)
+(Kirjoitus on [julkaistu myös ilmastotieto-blogissa](http://ilmastotieto.wordpress.com/2013/05/16/energiaa-rautalangasta-kolme-kirjaa-tulevasta-energiakriisista/) sekä Uuden Suomen blogissani.)
 
 Yksi tämän vuosituhannen alkupuolen tärkeimmistä yksittäisistä kysymyksistä on energia. Maailman väkiluvun ennustetaan kasvavan 9–10 miljardiin vuoteen 2050 mennessä, ja kaikki merkit viittaavat siihen, että nämä miljardit ihmiset kaipaavat samoja asioita kuin mekin: edullisen, luotettavan energian mahdollistamaa hyvinvointia. Samaan aikaan maailman energiavarat ovat hupenemassa, kun helposti hyödynnettävät fossiiliset energianlähteet - mitkä nykyisin kattavat jo liki 85% maailman energiankulutuksesta - toisaalta hupenevat, toisaalta pahentavat entisestään liki sietämättömiä ympäristövahinkoja.
 

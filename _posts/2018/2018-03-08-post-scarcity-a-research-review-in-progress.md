@@ -27,7 +27,7 @@ I've been slowly going through research literature on post-scarcity and so-calle
 
 TL;DR version: post-scarcity economy, where the economic problem of production has for all intents and purposes been solved and all the basic needs are met for all the people, seems to be a much more feasible proposition than many people believe. However, it will require development of new institutions to govern the new commons and political action to end the inequalities that threaten the world.
 
-My presentation at the [Finnish Political Science Association's 2018 conference](http://politiikkapaivat.utu.fi/finnish-political-science-2018/), 8.3.18:
+My presentation at the [Finnish Political Science Association's 2018 conference](https://web.archive.org/web/20180312181233/http://politiikkapaivat.utu.fi:80/finnish-political-science-2018/), 8.3.18:
 
 [(click here to go to Google Slides; feel free to comment!)](https://docs.google.com/presentation/d/1wq3M9GqKGej8XqzH1j8sok04VZSIPC_Mt0QGr1Mk_aU/edit?usp=sharing)
 

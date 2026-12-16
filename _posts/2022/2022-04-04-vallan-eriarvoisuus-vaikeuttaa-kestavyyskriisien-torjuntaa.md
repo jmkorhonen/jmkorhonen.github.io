@@ -29,7 +29,7 @@ original_url: https://jmkorhonen.fi/2022/04/04/vallan-eriarvoisuus-vaikeuttaa-ke
 original_status: publish
 published: true
 ---
-*(Tämä on hieman editoitu versio pamfletissa Mikä meitä estää? julkaistusta kirjoituksestani. Pamflettia voi tilata esim. [täältä](https://www.tiedonantaja.fi/kauppa/tuotteet/mik-meit-est).)*
+*(Tämä on hieman editoitu versio pamfletissa Mikä meitä estää? julkaistusta kirjoituksestani. Pamflettia voi tilata esim. [täältä](https://web.archive.org/web/20220420141608/https://www.tiedonantaja.fi/kauppa/tuotteet/mik-meit-est).)*
 
 ## Johdanto
 

@@ -26,7 +26,7 @@ original_url: https://jmkorhonen.fi/2016/10/04/lohkoketjun-palikkaselitys-luotta
 original_status: publish
 published: true
 ---
-*Kirjoitus on julkaistu alunperin [Aalto Leader's Insight-blogissa](http://www.aaltoee.fi/blog/lohkoketjun-palikkaselitys-luottamuksen-siirtoa-viestintakanavien-yli) 4.10.2016.*  
+*Kirjoitus on julkaistu alunperin Aalto Leader's Insight-blogissa 4.10.2016.*  
 ![aalto-leaders-insight-blockchain](/images/archive/2017/03/aalto-leaders-insight-blockchain.jpg)
 
 Mikä ihme on lohkoketju? Viime aikoina sana tai sen englanninkielinen alkujuuri "blockchain" on vilahdellut taajaan suomalaisissakin tiedotusvälineissä. Otsikot kertovat, että lohkoketju muuttaa maailman, on megatrendi, ja yhtä iso asia kuin Internet. Mutta mistä oikeastaan onkaan kyse?
@@ -67,4 +67,4 @@ Aivan vastaavasti emme vielä tiedä kovinkaan hyvin, mihin kaikkeen ja miten lo
 
 *Kuva 6: Kun henkilön lohko on osa lohkoketjua, hän pääsee lukemaan sitä milloin tahansa, mutta tietoa ei voi poistaa kaatamatta koko ketjua. *
 
-Syyskuussa käynnistynyt [ReCon-hankkeemme](http://recon.site) tutkii lohkoketjun mahdollisuuksia erityisesti suomalaisten yritysten näkökulmasta. Ota yhteyttä, jos kiinnostuit asiasta!
+Syyskuussa käynnistynyt [ReCon-hankkeemme](https://web.archive.org/web/20170302153837/http://recon.site:80/) tutkii lohkoketjun mahdollisuuksia erityisesti suomalaisten yritysten näkökulmasta. Ota yhteyttä, jos kiinnostuit asiasta!

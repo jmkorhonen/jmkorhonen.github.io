@@ -48,7 +48,7 @@ One of the legacies was the Soviet “Buran” shuttle program. Apparently, Bura
 
 ![1986 Soviet Civil Defence booklet spread](/images/1986_soviet_civil_defence__booklet_weapons_of_USA_space_shuttle.webp)
 
-Another legacy is the image above. Taken from a Soviet 1986 [civil defense booklet](http://bunker-datacenter.com/plakat.go/), it illustrates the “nuclear attack arsenal of the USA.” Prominently portrayed alongside MX missile is the “space system ‘Shuttle.’” In other words, the Soviets were so certain that the white elephant was simply a weapon in disguise that they printed it to a recognition guide!
+Another legacy is the image above. Taken from a Soviet 1986 [civil defense booklet](https://web.archive.org/web/20131206033832/http://bunker-datacenter.com:80/plakat.go/), it illustrates the “nuclear attack arsenal of the USA.” Prominently portrayed alongside MX missile is the “space system ‘Shuttle.’” In other words, the Soviets were so certain that the white elephant was simply a weapon in disguise that they printed it to a recognition guide!
 
 Many thanks to NAJ Taylor and Alex Wellerstein for bringing this to my attention, and to whoever so kindly provided the scans of this booklet in the first place.
 
@@ -58,6 +58,6 @@ Many thanks to NAJ Taylor and Alex Wellerstein for bringing this to my attention
 
 Garber, S. J. (2002). _Birds of a Feather? How Politics and Culture Affected the Designs of the U.S. Space Shuttle and the Soviet Buran_. Master’s thesis, Virginia Tech. Retrieved from [http://scholar.lib.vt.edu/theses/available/etd-01282002-104138/unrestricted/birdsfinalcomplete4.pdf](http://scholar.lib.vt.edu/theses/available/etd-01282002-104138/unrestricted/birdsfinalcomplete4.pdf)
 
-[http://bunker-datacenter.com/plakat.go/](http://bunker-datacenter.com/plakat.go/) – Hi-res scan of a Soviet 1986 civil defense booklet
+[http://bunker-datacenter.com/plakat.go/](https://web.archive.org/web/20131206033832/http://bunker-datacenter.com:80/plakat.go/) – Hi-res scan of a Soviet 1986 civil defense booklet
 
 *First published at [jmkorhonen.net.](https://jmkorhonen.net/2013/11/18/space-system-shuttle-part-of-usas-nuclear-attack-arsenal/)*.

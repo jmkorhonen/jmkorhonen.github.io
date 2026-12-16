@@ -24,7 +24,7 @@ original_url: https://jmkorhonen.fi/2018/03/19/kurdit-puolustavat-sivilisaatiota
 original_status: publish
 published: true
 ---
-Kirjoittaessani tätä jälleen yksi demokraattisen valtion kaupunki onnettomine asukkaineen on sortunut raakalaisten vallan alle. Taantumuksellisen diktaattorin johtaman Turkin ja sen ISIS-kätyrien - joista käyttäisin sanaa "keskiaikainen" ellei se loukkaisi keskiaikaa - petomainen hyökkäys kurdien tasa-arvoista, vapaata ja sekä ekologisesti että sosiaalisesti kestävään yhteiskuntaan pyrkivää projektia kohtaan on valtavan aseylivoimansa ansiosta onnistunut murtamaan [Afrinin kaupungin](http://pic.twitter.com/n4NijbjZWh) sisukkaan puolustuksen. Tämä sotaisan ja vanhoillisen Lähi-idän keskellä sijainnut edistyksen ja inhimillisyyden saareke on nyt kauloja katkomalla vapauden liekkiä tukahduttamaan pyrkivien, länsimaiden aseistamien barbaarien verentahrimissa käsissä, ja yöuniaan arvostavan olisi parempi olla miettimättä, millaiset kohtalot kaupungin asukkaita odottavat.
+Kirjoittaessani tätä jälleen yksi demokraattisen valtion kaupunki onnettomine asukkaineen on sortunut raakalaisten vallan alle. Taantumuksellisen diktaattorin johtaman Turkin ja sen ISIS-kätyrien - joista käyttäisin sanaa "keskiaikainen" ellei se loukkaisi keskiaikaa - petomainen hyökkäys kurdien tasa-arvoista, vapaata ja sekä ekologisesti että sosiaalisesti kestävään yhteiskuntaan pyrkivää projektia kohtaan on valtavan aseylivoimansa ansiosta onnistunut murtamaan Afrinin kaupungin sisukkaan puolustuksen. Tämä sotaisan ja vanhoillisen Lähi-idän keskellä sijainnut edistyksen ja inhimillisyyden saareke on nyt kauloja katkomalla vapauden liekkiä tukahduttamaan pyrkivien, länsimaiden aseistamien barbaarien verentahrimissa käsissä, ja yöuniaan arvostavan olisi parempi olla miettimättä, millaiset kohtalot kaupungin asukkaita odottavat.
 
 Miettimättä jättäminen on helppoa. Tähänkään mennessä emme ole montaa ajatusta uhranneet niille, jotka ovat yhdellä sivilisaation synnyinsijoista yrittäneet parhaansa rakentaakseen sodan ja hävityksen keskelle uutta sivistyksen keidasta.
 
@@ -44,7 +44,7 @@ Ja jos Eurooppa tekisi niinkuin on oikein, ja asettaisi arvovaltansa ja voimansa
 
 Jos haluat auttaa ihmisiä hädässä, ota heti tänään yhteys kansanedustajaasi ja europarlamentaarikkoosi. Kerro heille, että on tapahtumassa valtava vääryys ja todennäköisesti kansanmurha, ja tällä tulee olemaan seurauksia myös Eurooppaan: ISISin ihmismuotoisten hirviöiden hallitsemilla alueilla yhdenkään vapauden ja demokratian ystävän ei ole kerta kaikkisesti mahdollista elää, ja jos nyt ummistamme silmämme, vähintä mitä voimme tehdä on tarjota koti niille, jotka eivät kotonaan enää voi elää. Kerro edustajillesi, että lännen täytyy toimia nyt.
 
-Kansanedustajat ja heidän yhteystietonsa löydät [täältä.](https://www.eduskunta.fi/FI/kansanedustajat/nykyiset_kansanedustajat/Sivut/default.aspx) Europarlamentaarikkojen yhteystiedot ovat seuraavat:
+Kansanedustajat ja heidän yhteystietonsa löydät [täältä.](https://web.archive.org/web/20180612184506/https://www.eduskunta.fi/FI/kansanedustajat/nykyiset_kansanedustajat/Sivut/default.aspx) Europarlamentaarikkojen yhteystiedot ovat seuraavat:
 
 Jussi Halla-aho (Ps.) - jussi.halla-aho@europarl.europa.eu  
 Heidi Hautala (Vihr.) - heidi.hautala@europarl.europa.eu  

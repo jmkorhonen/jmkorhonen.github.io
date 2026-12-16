@@ -34,13 +34,13 @@ Se, että taloustieteilijät itse eivät juurikaan kyseenalaista alansa hiljaisi
 
 Otetaan esimerkiksi nimimerkki KissaOsaajan kertomus toimeentulotuella elämisestä; ei siksi, että nimimerkin kuvaamat tunteet olisivat jotenkin poikkeuksellisia, vaan nimenomaan siksi, miten yleisiä ne ovat. (Suosittelen lukemaan koko keskustelun.)  
 
-[https://twitter.com/KissaOsaaja/status/1067711109065523200](https://twitter.com/KissaOsaaja/status/1067711109065523200)
+https://twitter.com/KissaOsaaja/status/1067711109065523200
 
 KissaOsaaja kertoo twiittiketjussaan, miten vuosien toimeentulotukikierre masentaa ja lannistaa ihmiset, joilla saattaa jo valmiiksi olla vähintään taipumusta masennukseen. Kierteestä voi olla hyvin vaikea päästä pois, eivätkä hyvinvoivan keskiluokan tölväisyt "sinun täytyy vain ottaa itseäsi niskasta kiinni" tee muuta kuin paljastavat, ettei keskiluokalla ole hajuakaan todellisuudesta.
 
 Kaikella tällä on ollut KissaOsaajalle ja hänen kohtalotovereilleen selkeä hinta: mielenterveyden ja toimintakyvyn menettäminen ahdistuksen seurauksena. Tätä hintaa ei ehkä mitata rahassa, mutta se ei tee siitä yhtään vähemmän todellista. Kuten KissaOsaaja toteaa lopuksi, *"[n]äille yhteiskunnan byrokratioille pitäisi laskea myös emotionaalisen kaltoinkohtelun hinta. Miten paljon kustannuksia esim. kepin antaminen lopulta tuo."*  
 
-[https://twitter.com/KissaOsaaja/status/1067718519482195968](https://twitter.com/KissaOsaaja/status/1067718519482195968)
+https://twitter.com/KissaOsaaja/status/1067718519482195968
 
 Mutta miksi tätä hintaa ei lasketa, ja mitä seurauksia sillä on?
 

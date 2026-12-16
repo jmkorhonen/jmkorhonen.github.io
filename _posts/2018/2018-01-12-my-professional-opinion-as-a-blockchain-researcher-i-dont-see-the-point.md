@@ -46,11 +46,11 @@ However, the crypto-enthusiastic community loudly ignores that 1) there are abso
 
 So we will inevitably end up with some variation of Proof of Stake protocol - where we will simply have to trust some users more than others - just because Proof of Work, where we don't have to know or trust other users, is absolutely ridiculous waste of resources and will always have trouble scaling up.
 
-See, for example, how [Directed Acyclic Graph (DAG) "tangles"](https://getacryp.com/blockchain-vs-tangle-dag/) are proposed to work. And once we go down that route, it will become increasingly hard to avoid asking the question: since distributed computing in this sort of record-keeping is always going to be less efficient than centralised computing, what are the precise reasons we should not go the whole route and designate certain nodes as ... trusted intermediaries?
+See, for example, how [Directed Acyclic Graph (DAG) "tangles"](https://web.archive.org/web/20180224231851/https://getacryp.com/blockchain-vs-tangle-dag/) are proposed to work. And once we go down that route, it will become increasingly hard to avoid asking the question: since distributed computing in this sort of record-keeping is always going to be less efficient than centralised computing, what are the precise reasons we should not go the whole route and designate certain nodes as ... trusted intermediaries?
 
 So we'll end up with what is basically a buzzword-enhanced database solution with some redundancy and consensus algorithms built in. These are not new, [PAXOS consensus algorithms debuted in 1989](https://en.wikipedia.org/wiki/Paxos_(computer_science)) - and there are Reasons why they haven't been used very much. Namely, performance, and the fact that there is no pressing problem these would solve.
 
-Crypto applications will certainly be useful for verification of various things (again, these are not exactly new ideas) and I could foresee a micropayment and [alternative finance systems ](https://valuecraft.coop)that could well take off, provided the backbone is something else than blockchain as it is. (My money at the moment would be on DAGs, as both Bitcoin and Ethereum still seem to have grave problems scaling up - but it's even more likely that someone will come up with something better than current DAGs.) This could develop into a microinvestment vehicle of some sort, and unlocking the investment potential of the world's poor could well make some people very, very wealthy indeed.
+Crypto applications will certainly be useful for verification of various things (again, these are not exactly new ideas) and I could foresee a micropayment and [alternative finance systems ](https://web.archive.org/web/20180901161104/https://valuecraft.coop/)that could well take off, provided the backbone is something else than blockchain as it is. (My money at the moment would be on DAGs, as both Bitcoin and Ethereum still seem to have grave problems scaling up - but it's even more likely that someone will come up with something better than current DAGs.) This could develop into a microinvestment vehicle of some sort, and unlocking the investment potential of the world's poor could well make some people very, very wealthy indeed.
 
 However, there are also Reasons why such "penny stocks" have been regulated everywhere for decades if not centuries: they have always been fantastic vehicles for scamming the credulous. Cryptography is not some magic free lunch that totally changes the rules in investing and finance.
 
@@ -62,11 +62,11 @@ Interesting things are more likely to appear in the smart contracts field, and t
 
 Very good reads on the topic are becoming more numerous than it is possible to keep track of, but here are some of the best ones I've come across lately.
 
-[Preston Byrne: The Problem with Calling Bitcoin a “Ponzi Scheme” ](https://prestonbyrne.com/2017/12/08/bitcoin_ponzi/)("This is no pyramid scheme - our model is the trapezoid!")
+[Preston Byrne: The Problem with Calling Bitcoin a “Ponzi Scheme” ](https://web.archive.org/web/20180103091417/https://prestonbyrne.com/2017/12/08/bitcoin_ponzi/)("This is no pyramid scheme - our model is the trapezoid!")
 
-[Preston Byrne: The bear case for crypto, part I (the other parts are good too)](https://prestonbyrne.com/2017/09/01/the-bear-case-for-crypto/amp/)
+[Preston Byrne: The bear case for crypto, part I (the other parts are good too)](https://web.archive.org/web/20180123022457/https://prestonbyrne.com/2017/09/01/the-bear-case-for-crypto/amp/)
 
-[Webb Reports: Bitcoin: The world's first decentralized Ponzi scheme](https://webb-site.com/articles/bitcoinponzi.asp)
+[Webb Reports: Bitcoin: The world's first decentralized Ponzi scheme](https://web.archive.org/web/20180105230441/https://webb-site.com/articles/bitcoinponzi.asp)
 
 [Someone wants to create "legally binding agreements" for consensual sex, and store them in ... blockchain, because of course they would. ](https://twitter.com/matt_levine/status/951147744772743168)
 

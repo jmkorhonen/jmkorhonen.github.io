@@ -54,7 +54,7 @@ Ymmärrän toki heitä, joiden mielestä loputtoman talouskasvun on oltava mahdo
 
 (Palaan aiheeseen myöhemmin: todettakoon nyt, että mikään loputtoman kasvun teoriassa mahdollistava taloustieteen teoria ei todellakaan *takaa*, että talouskasvu, ja varsinkaan poliitikkojen odottama reipas, prosenteissa eikä prosentin kymmenyksissä mitattava kasvu i) tapahtuisi *käytännössä *ja ii) olisi ympäristömielessä kestävää. Tämä ero teoriassa mahdollisen ja käytännössä todennäköisen välillä unohtuu liki kaikilta loputonta talouskasvua rummuttavilta, vaikka ero mahdollisen ja todennäköisen välillä pitäisi pitää erittäin selvänä. Jos ette usko, katsokaa itse vaikkapa kahta keskeistä loputtoman kasvun perusteluna käytettyä teoriaa, neoklassista tai endogeenista kasvuteoriaa. Maksan heti satasen ensimmäiselle, joka todistaa, että jompi kumpi teorioista todistaa 100% varmuudella loputtoman, ympäristörajat huomioivan talouskasvun olevan varmaa. Pätevä todistus edes 10% varmuudesta tienaa 50 euroa.)
 
-Tiedote tutkimuksesta löytyy [täältä](https://www.eurekalert.org/pub_releases/2020-04/uadb-egi041420.php).
+Tiedote tutkimuksesta löytyy [täältä](https://web.archive.org/web/20200421164659/https://www.eurekalert.org/pub_releases/2020-04/uadb-egi041420.php).
 
 Suositukset:
 

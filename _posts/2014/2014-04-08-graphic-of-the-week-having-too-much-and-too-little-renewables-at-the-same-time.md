@@ -37,7 +37,7 @@ Or so we've been told. But can there be too much of a good thing?
 
 This is a problem where I would value your input, my dear reader. Please share your thoughts on whether I've made any mistake or overly simplified the situation, and what could be done to correct this problem. But first, let me explain.
 
-In order to understand the possible problem, look first at the Fig. 1 below. The graph shows a rather typical weekday load in the combined German/Austrian electricity grid (26.3.2014, to be precise: [source](http://www.transparency.eex.com/en/Statutory%20Publication%20Requirements%20of%20the%20Transmission%20System%20Operators/Power%20generation/Actual%20production%20of%20generating%20units%20of%20%E2%89%A5%20100%20MW)). From nighttime low, the load increases during the day, and falls back late in the evening. You may also note the contributions of wind (blue) and solar (yellow) power.
+In order to understand the possible problem, look first at the Fig. 1 below. The graph shows a rather typical weekday load in the combined German/Austrian electricity grid (26.3.2014, to be precise: [source](https://web.archive.org/web/20140226123217/http://www.transparency.eex.com:80/en/Statutory%20Publication%20Requirements%20of%20the%20Transmission%20System%20Operators/Power%20generation/Actual%20production%20of%20generating%20units%20of%20%E2%89%A5%20100%20MW)). From nighttime low, the load increases during the day, and falls back late in the evening. You may also note the contributions of wind (blue) and solar (yellow) power.
 
 [![Image](/images/archive/2014/04/2014-04-08-03-22-07-pm.png)](/images/archive/2014/04/2014-04-08-03-22-07-pm.png)
 *Figure 1: Total electricity production in the combined German/Austrian electricity network, 26.3.2014.*

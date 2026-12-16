@@ -26,7 +26,7 @@ The following is a short essay I wrote last year for the course "Developing prof
 - still produces recognition, grants, and other rewards  
 - may collapse the capitalist system.  
 
-The essay was originally published in 2011 in [Räsänen, Keijo (ed.) Tutkijat kertovat. Kymmenen esseetä akateemisesta työstä](http://hsepubl.lib.hse.fi/EN/publ/aalto/id107).
+The essay was originally published in 2011 in Räsänen, Keijo (ed.) Tutkijat kertovat. Kymmenen esseetä akateemisesta työstä.
 
 An English version may follow, or not.
 

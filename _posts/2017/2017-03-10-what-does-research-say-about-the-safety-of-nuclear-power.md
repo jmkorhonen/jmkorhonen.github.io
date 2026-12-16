@@ -40,7 +40,7 @@ ExternE (2005): Probably the most thorough study on the lifecycle risks of energ
 
 ---
 
-Friends of the Earth (2013): In 2013, environmental organization Friends of the Earth UK commissioned an independent research review of scientific research relevant to Britain's proposed new nuclear power project. The review was conducted by the respected Tyndall Centre of the University of Manchester, and is worth reading in full. Regarding the lifecycle risks of nuclear energy, the report concluded (p. 16; the full report can be found [here - PDF link)](https://www.foe.co.uk/sites/default/files/downloads/tyndall_evidence.pdf): 
+Friends of the Earth (2013): In 2013, environmental organization Friends of the Earth UK commissioned an independent research review of scientific research relevant to Britain's proposed new nuclear power project. The review was conducted by the respected Tyndall Centre of the University of Manchester, and is worth reading in full. Regarding the lifecycle risks of nuclear energy, the report concluded (p. 16; the full report can be found [here - PDF link)](https://web.archive.org/web/20170812100434/https://www.foe.co.uk/sites/default/files/downloads/tyndall_evidence.pdf): 
 
 > "Overall the safety risks associated with nuclear power appear to be more in line with lifecycle impacts from renewable energy technologies, and significantly lower than for coal and natural gas per MWh of supplied energy."
 
@@ -60,7 +60,7 @@ Okala design guide and EcoInvent database (2014): A valuable "simplified" lifecy
 
 ---
 
-References Anderson, K. *et al. *(2013). *A Review of Research Relevant to New Build Nuclear Power Plants in the UK (commissioned by the Friends of the Earth UK).* Tyndall Centre, University of Manchester. https://www.foe.co.uk/sites/default/files/downloads/tyndall_evidence.pdf Accessed 10.3.2017. Ecofys (2014). *Subsidies and costs of EU energy* (incl. Annexes). http://ec.europa.eu/energy/en/content/final-report-ecofys Accessed 10.3.2017. Markandya, A., & Wilkinson, P. (2007). Electricity generation and health. The Lancet, 370(9591), 979-990. https://doi.org/10.1016/S0140-6736(07)61253-7 White, P., St. Pierre, L., and Belletire, S. (2014). *Okala Practitioner. Integrating Ecological Design. *Okala Team / IDSA, Phoenix. 
+References Anderson, K. *et al. *(2013). *A Review of Research Relevant to New Build Nuclear Power Plants in the UK (commissioned by the Friends of the Earth UK).* Tyndall Centre, University of Manchester. [https://www.foe.co.uk/sites/default/files/downloads/tyndall_evidence.pdf](https://web.archive.org/web/20170812100434/https://www.foe.co.uk/sites/default/files/downloads/tyndall_evidence.pdf) Accessed 10.3.2017. Ecofys (2014). *Subsidies and costs of EU energy* (incl. Annexes). http://ec.europa.eu/energy/en/content/final-report-ecofys Accessed 10.3.2017. Markandya, A., & Wilkinson, P. (2007). Electricity generation and health. The Lancet, 370(9591), 979-990. https://doi.org/10.1016/S0140-6736(07)61253-7 White, P., St. Pierre, L., and Belletire, S. (2014). *Okala Practitioner. Integrating Ecological Design. *Okala Team / IDSA, Phoenix. 
 
 ---
 
@@ -107,4 +107,4 @@ Onkalo nuclear waste repository, Finland: The dangers of nuclear waste have been
 
 ---
 
-References Hjerpe, T., Ikonen, A. T. K., and Broed, R. (2010) Posiva Biosphere Assessment Report. Posiva 2010-03. http://www.posiva.fi/files/1230/POSIVA_2010-03web.pdf Accessed 10.3.2017.
+References Hjerpe, T., Ikonen, A. T. K., and Broed, R. (2010) Posiva Biosphere Assessment Report. Posiva 2010-03. [http://www.posiva.fi/files/1230/POSIVA_2010-03web.pdf](https://web.archive.org/web/20181012075359/http://www.posiva.fi/files/1230/POSIVA_2010-03web.pdf) Accessed 10.3.2017.

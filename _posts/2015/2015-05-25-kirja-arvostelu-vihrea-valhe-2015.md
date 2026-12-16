@@ -47,4 +47,4 @@ Itselleni kirja on mainio muistutus siitä ongelmasta, josta omassa kirjassamme 
 
 *Paunio, MikkoVihreä valhe: Valheen sysimustat juuret, sen salakavalat lonkerot ja murheelliset seurauksetAuditorium, Helsinki 2015255 s.*
 
-Arvostelu on julkaistu [Uuden Suomen blogissani ](http://yyyy.puheenvuoro.uusisuomi.fi/195749-vihreiden-viisaiden-poytakirjat-paljastuvat)25.5.2015.
+Arvostelu on julkaistu [Uuden Suomen blogissani ](https://web.archive.org/web/20150527224757/http://yyyy.puheenvuoro.uusisuomi.fi:80/195749-vihreiden-viisaiden-poytakirjat-paljastuvat)25.5.2015.

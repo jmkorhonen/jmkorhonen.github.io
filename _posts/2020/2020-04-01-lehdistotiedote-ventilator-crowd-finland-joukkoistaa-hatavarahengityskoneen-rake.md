@@ -48,4 +48,4 @@ Lisätietoja:
 
 Paavo Heiskanen, [paavo@ventilatorcrowds.com](mailto:paavo@ventilatorcrowds.com) tai [paavo.heiskanen@iki.fi](mailto:paavo.heiskanen@iki.fi)
 
-[www.ventilatorcrowds.com](http://www.ventilatorcrowds.com) (sivujen luonti käynnissä)
+[www.ventilatorcrowds.com](https://web.archive.org/web/20200424005638/http://www.ventilatorcrowds.com/) (sivujen luonti käynnissä)

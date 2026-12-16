@@ -275,5 +275,5 @@ After the swan had woken me up on the rocky shore of lake Iso-Holma, I boiled so
 [^3]: WWF (2011). The Energy Report.
 [^4]: Kaksilla rattailla ajamista. Blog post at *Passiivi-identiteetti* (Jani-Petri Martikainen): https://passiiviidentiteetti.wordpress.com/2015/05/29/kaksilla-rattailla-ajamista/ 29.5.2015. Accessed 26.10.2015.
 [^5]: Kotimainen energiaratkaisu - Vaihtoehto Fennovoimalle. Green League of Finland, 2014. Page 9.
-[^6]: D-Biomass. Energy Transition blog, http://energytransition.de/2012/09/e-biomass/ Accessed 26.10.2015.
+[^6]: D-Biomass. Energy Transition blog, [http://energytransition.de/2012/09/e-biomass/](https://web.archive.org/web/20151119065330/http://energytransition.de:80/2012/09/e-biomass/) Accessed 26.10.2015.
 [^7]: Loftus, P. J., Cohen, A. M., Long, J. C. S., & Jenkins, J. D. (2015). A critical review of global decarbonization scenarios: what do they tell us about feasibility? *Wiley Interdisciplinary Reviews: Climate Change,* 6(1), 93–112. doi:10.1002/wcc.324

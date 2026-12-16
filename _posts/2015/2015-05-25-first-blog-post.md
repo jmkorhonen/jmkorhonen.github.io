@@ -21,7 +21,7 @@ original_url: https://jmkorhonen.fi/2015/05/25/first-blog-post/
 original_status: publish
 published: true
 ---
-Tämän blogin tarkoituksena on toimia alustana pidemmille suomenkielisille kirjoituksilleni kaikenlaisista aiheista, mitkä minua sattuvat kiinnostamaan. Toisin sanoen, tänne ajattelin kirjoittaa kaikesta siitä, mistä en viitsi Uuden Suomen blogipalvelussa olevaan blogiini ([yyyy.puheenvuoro.uusisuomi.fi](http://yyyy.puheenvuoro.uusisuomi.fi)) kirjoittaa, tai mihin Uuden Suomen kankea blogialusta ei oikein taivu.
+Tämän blogin tarkoituksena on toimia alustana pidemmille suomenkielisille kirjoituksilleni kaikenlaisista aiheista, mitkä minua sattuvat kiinnostamaan. Toisin sanoen, tänne ajattelin kirjoittaa kaikesta siitä, mistä en viitsi Uuden Suomen blogipalvelussa olevaan blogiini ([yyyy.puheenvuoro.uusisuomi.fi](https://web.archive.org/web/20150704145403/http://yyyy.puheenvuoro.uusisuomi.fi/)) kirjoittaa, tai mihin Uuden Suomen kankea blogialusta ei oikein taivu.
 
 Pyrin kirjoittamaan esimerkiksi energiapolitiikasta, ympäristöstä, ja tekniikan ja keksintöjen historiasta tutkimustietoon perustuen, mutta mahdollisuuksien mukaan rautalangasta vääntäen - ja näin osaltani toteuttaa yliopistojen "kolmatta tehtävää."
 

@@ -39,7 +39,7 @@ Koska mehän tarkoitamme hyvää! Mehän olemme sivistyksen maanosa! Meillä on 
 
 Ainakin siihen asti, kunnes ihmisoikeuksien kunnioittaminen ei ole enää poliittisesti tarkoituksenmukaista tai kannattavaa. Kuten nyt, kun Kreikka kieltäytyy ottamasta vastaan turvapaikkahakemuksia, ja presidentti Niinistön* ***mukaan koko Euroopan Unioni tukee Kreikan ratkaisua. 
 
-[Kuten esimerkiksi Saku Timonen aiheellisesti huomauttaa](https://blogit.apu.fi/uuninpankkopoikasakutimonen/), *turvapaikan hakeminen on kansainvälisen oikeuden ja EU-maita velvoittavien sopimusten mukaan ihmisoikeus.* 
+[Kuten esimerkiksi Saku Timonen aiheellisesti huomauttaa](https://web.archive.org/web/20200329043745/https://blogit.apu.fi/uuninpankkopoikasakutimonen/), *turvapaikan hakeminen on kansainvälisen oikeuden ja EU-maita velvoittavien sopimusten mukaan ihmisoikeus.* 
 
 Kunnioitamme ihmisoikeuksia, kunnes yhtenä päivänä emme enää kunnioita niitä. Meillä on oikeusvaltio, kunnes yhtenä päivänä meillä ei enää ole sitä. Jokainen ratkaisu, missä uhraamme yhden yhteisesti sovitun periaatteemme poliittisen tarkoituksenmukaisuuden alttarille, tarkoittaa, että myös muiden periaatteiden uhraaminen on jatkossa helpompaa. Nyt keskeinen ihmisoikeus vietiin yhdeltä ihmisryhmältä; mitä seuraavaksi viedään, ja keneltä?
 
