@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Janne M. Korhonen @ GitHub"
+title: "J. M. Korhonen"
 description: "Janne M. Korhonen's public notebook and archive: essays, notes and logs on technology, energy, the environment and society, in English and Finnish."
 author_profile: true
 show_portrait: true
