@@ -36,7 +36,7 @@ layout: default
 			{% if page.title %}
 				<h1 class="page__title" itemprop="headline">{{ page.title | markdownify | remove: "<p>" | remove: "</p>" }}</h1>
 			{% endif %}
-			{% include meta-line.html item=page %}
+			{% include meta-line.html item=page %}{% include original-pub.html %}
 
         
         {% if page.collection == 'teaching' %}
@@ -89,7 +89,7 @@ layout: default
 		{% include license.html %}
       </footer>
 
-      {% if page.share %}{% include social-share.html %}{% endif %}
+      {% if page.id %}{% include permalink-share.html %}{% endif %}
 
       {% include post_pagination.html %}
     </div>

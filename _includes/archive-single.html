@@ -44,13 +44,14 @@
 		
 
 
+    {% comment %} Lists show the page's description; without one, a short excerpt. {% endcomment %}
+    {% if post.description and post.description != site.description %}
+    <p class="archive__item-excerpt archive__item-description" itemprop="description">{{ post.description | markdownify | strip_html | strip }}</p>
+    {% else %}
     {% assign ex_plain = post.excerpt | strip_html | replace: "…", "..." | strip | downcase %}{% assign t_plain = post.title | strip_html | strip | downcase %}{% assign t_limit = t_plain.size | plus: 15 %}
-    {% if ex_plain contains t_plain and ex_plain.size <= t_limit %}{% assign skip_excerpt = true %}{% else %}{% assign skip_excerpt = false %}{% endif %}
-    {% if skip_excerpt %}
-    {% elsif post.excerpt and site.read_more != 'enabled' %}
-    <div class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}</div>
-    {% elsif post.excerpt and site.read_more == 'enabled' %}
-    <div class="archive__item-excerpt" itemprop="description"><p>{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' }}</p><a class="read-more" href="{{ base_path }}{{ post.url }}" rel="permalink">{% if post.lang == "fi" %}Lue lisää{% else %}Read more{% endif %}</a></div>
+    {% unless ex_plain contains t_plain and ex_plain.size <= t_limit %}{% if post.excerpt %}
+    <p class="archive__item-excerpt archive__item-excerpt--clamp" itemprop="description">{{ post.excerpt | strip_html | strip | truncatewords: 60 }}</p>
+    {% endif %}{% endunless %}
     {% endif %}
     
     {% if post.citation and post.paperurl and post.slidesurl and post.bibtexurl %}

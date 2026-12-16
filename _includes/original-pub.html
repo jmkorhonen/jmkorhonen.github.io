@@ -1,0 +1,20 @@
+{% comment %}
+  "Originally published" line. Uses original_url (set for posts imported from the
+  old WordPress blogs), and optionally original_venue and original_date for pieces
+  that first appeared elsewhere (newspapers, magazines, other blogs).
+{% endcomment %}
+{% if page.original_url %}
+  {% assign o_url = page.original_url | replace: "jmkorhonen.wpcomstaging.com", "jmkorhonen.net" %}
+  {% if page.original_venue %}{% assign o_venue = page.original_venue %}{% else %}{% assign o_venue = o_url | split: "/" | slice: 2 | first | remove: "www." %}{% endif %}
+  {% assign o_date = page.original_date | default: page.date %}
+  <p class="original-pub">
+  {% if page.lang == "fi" %}
+    Julkaistu alun perin: <a href="{{ o_url }}">{{ o_venue }}</a>, {{ o_date | date: "%-d.%-m.%Y" }}
+  {% else %}
+    Originally published in <a href="{{ o_url }}">{{ o_venue }}</a>, {{ o_date | date: "%-d %B %Y" }}
+  {% endif %}
+  </p>
+{% elsif page.original_venue %}
+  {% assign o_date = page.original_date | default: page.date %}
+  <p class="original-pub">{% if page.lang == "fi" %}Julkaistu alun perin: {{ page.original_venue }}, {{ o_date | date: "%-d.%-m.%Y" }}{% else %}Originally published in {{ page.original_venue }}, {{ o_date | date: "%-d %B %Y" }}{% endif %}</p>
+{% endif %}

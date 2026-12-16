@@ -4,6 +4,7 @@
 
 <!-- Table of Contents javascript-->
 <script defer src="{{ '/assets/js/toc.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/captions.js' | relative_url }}"></script>
 
 <!-- Support for Academicons -->
 <link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
@@ -18,3 +19,6 @@
 <meta name="theme-color" content="#ffffff"/>
 
 <!-- end custom head snippets -->
+
+<!-- Trial: tinted paper. ?paper=warm|blue|white sets it and remembers it in this browser -->
+<script>(function(){try{var q=new URLSearchParams(location.search).get('paper');if(q){localStorage.setItem('paper',q);}var p=q||localStorage.getItem('paper');if(p&&p!=='white'){document.documentElement.setAttribute('data-paper',p);}}catch(e){}})();</script>
