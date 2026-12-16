@@ -1,6 +1,7 @@
 ---
 title: "\"Graph\" of the Week: What happens if nuclear waste repository leaks?"
 lang: en
+description: "Posiva's worst-case estimate for the Onkalo repository, 0.00018 mSv a year after 10,000 years, is about two bananas' worth of dose, using very conservative assumptions."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2013

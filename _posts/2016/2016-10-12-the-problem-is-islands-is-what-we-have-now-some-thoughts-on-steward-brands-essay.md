@@ -1,6 +1,7 @@
 ---
 title: "The problem is, islands is what we have now - some thoughts on Stewart Brand's essay \"Rethinking Extinction\""
 lang: en
+description: "Stewart Brand's Aeon essay says extinctions concentrate on small islands and biodiversity is rising overall; the post notes that Ilkka Hanski feared islands may be all that is left."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2016

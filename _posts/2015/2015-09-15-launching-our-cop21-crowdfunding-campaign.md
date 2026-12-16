@@ -1,6 +1,7 @@
 ---
 title: "Launching our COP21 crowdfunding campaign"
 lang: en
+description: "A short note announcing the crowdfunding campaign for distributing Climate Gamble at the COP21 climate conference, with a request for support."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2015

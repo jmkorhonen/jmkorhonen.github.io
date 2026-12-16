@@ -1,6 +1,7 @@
 ---
 title: "Mistä kryptovaluutoissa ja lohkoketjussa on kyse"
 lang: fi
+description: "Kirjoittaja selittää, miten kryptovaluutat syntyivät kryptoanarkistien ratkaisuksi luotettavien tahojen tarpeeseen, ja perustelee, miksi ne jäävät todennäköisesti kasinoiksi."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2021

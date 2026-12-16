@@ -1,6 +1,7 @@
 ---
 title: "Tasaisempi valta: Atomipommi ja teknisen vallan keskittyminen"
 lang: fi
+description: "Teller laski 1942, että atomipommi voisi sytyttää ilmakehän. Kirjaluonnoksen osio käyttää tapausta teknisen vallan keskittymisen esimerkkinä."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2021

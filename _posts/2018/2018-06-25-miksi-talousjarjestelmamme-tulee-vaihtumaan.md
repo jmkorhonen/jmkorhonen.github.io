@@ -1,6 +1,7 @@
 ---
 title: "Miksi talousjärjestelmämme tulee vaihtumaan"
 lang: fi
+description: "Nykyinen talousjärjestelmä tuhlaa luonnonvaroja ja ihmisiä ja on yhtä kestämätön kuin Neuvostoliiton 1970-luvulla. Politiikka on mitannut kasvua mutta ei sen hintaa."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

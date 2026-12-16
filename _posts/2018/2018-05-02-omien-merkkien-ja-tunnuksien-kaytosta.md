@@ -1,6 +1,7 @@
 ---
 title: "Omien merkkien ja tunnuksien käytöstä"
 lang: fi
+description: "Pirunnyrkki-sormus on peräisin Libanonista, ja ansaitsemattomien sotilastunnusten käyttöä paheksutaan. Kirjoittaja muistelee Kosovon-palvelustaan ja tunnusten merkitystä yhteisössä."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

@@ -1,6 +1,7 @@
 ---
 title: A Very Short and Fairly Understandable Introduction to Models
 lang: en
+description: "Prompted by the Nature modelling manifesto, the author wants a course teaching how to critically probe models used and abused in policy arguments, and asks for suitable resources."
 date: 2020-06-29 Mon 14:27
 author: Janne M. Korhonen
 license: Copyright

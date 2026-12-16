@@ -1,6 +1,7 @@
 ---
 title: "Tšernobylin ydinonnettomuus – Mitä tapahtui 26.4.1986?"
 lang: fi
+description: "Kuvaus Tšernobylin onnettomuuden syistä, kulusta ja terveysvaikutuksista Musta Hevonen -kirjan pohjalta, mukaan lukien vaihtoehtoiset tutkimukset ja niiden taustat."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

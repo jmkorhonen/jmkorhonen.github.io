@@ -1,6 +1,7 @@
 ---
 title: "Press release: Thousands of Climate Gamble books to be handed out in Paris"
 lang: en
+description: "A short press note inviting people at the COP21 climate talks in Paris to pick up a free copy of the special COP21 edition of Climate Gamble."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2015

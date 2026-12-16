@@ -1,6 +1,7 @@
 ---
 title: "The stagnation of clean energy, with more detail"
 lang: en
+description: "Graph of low-carbon share of world primary energy since 1965 from BP data, coloured by technology to show which sources do the heavy lifting; biomass, wind, solar separated."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2013

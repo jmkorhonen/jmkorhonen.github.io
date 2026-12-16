@@ -1,6 +1,7 @@
 ---
 title: "The environmental policy of Finnish ecomodernists, in brief"
 lang: en
+description: "English translation of the Ecomodernist Society of Finland's draft environmental policy: climate and energy, biodiversity, water, resources, air, chemicals and the green economy."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2015

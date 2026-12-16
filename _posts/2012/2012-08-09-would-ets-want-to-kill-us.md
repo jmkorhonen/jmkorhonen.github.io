@@ -1,6 +1,7 @@
 ---
 title: "Would E.Ts try to kill us off? (Nope. They'd be deterred.)"
 lang: en
+description: "Argues that extraterrestrials would be deterred, not hostile: interstellar drives are also powerful weapons, and a civilisation needs little from Earth's gravity well."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2012

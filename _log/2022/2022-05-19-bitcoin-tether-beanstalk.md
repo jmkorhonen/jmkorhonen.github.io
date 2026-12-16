@@ -1,6 +1,7 @@
 ---
 title: 2022-05-19 On Bitcoin, Tether, and Beanstalk
 lang: en
+description: "Bitcoin miners and fossil fuel firms now burn wellhead gas that would otherwise stay in the ground. Links Nicholas Weaver's case that Tether is a 'wildcat bank'."
 date: 2022-05-19 Thu 07:39
 author: Janne M. Korhonen
 license: CC-BY-SA

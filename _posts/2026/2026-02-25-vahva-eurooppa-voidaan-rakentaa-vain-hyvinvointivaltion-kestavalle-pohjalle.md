@@ -1,6 +1,7 @@
 ---
 title: "Vahva Eurooppa voidaan rakentaa vain hyvinvointivaltion kestävälle pohjalle"
 lang: fi
+description: "Puolustusmenojen rahoittaminen hyvinvointivaltiota leikkaamalla heikentäisi Eurooppaa. Uskottava yhteinen puolustus vaatii sosiaalisesti ja ekologisesti kestävän pohjan."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2026

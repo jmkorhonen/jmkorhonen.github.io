@@ -1,6 +1,7 @@
 ---
 title: "Talousviisaus ei ole neutraalia"
 lang: fi
+description: "Taloustiede perustuu hiljaisiin arvovalintoihin siitä, mitä lasketaan kustannukseksi. Toimeentulotuen aiheuttama mielenterveyden menetys ei näy laskelmissa, vaikka se on todellinen hinta."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

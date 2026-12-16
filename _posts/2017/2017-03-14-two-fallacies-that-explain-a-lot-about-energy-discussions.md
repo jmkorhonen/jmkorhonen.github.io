@@ -1,6 +1,7 @@
 ---
 title: "Two fallacies that explain A LOT about energy discussions"
 lang: en
+description: "Two fallacies behind much energy debate: that one's favourite technology leaps ahead while its competition stands still, and that fossil fuel use simply 'must' stop."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

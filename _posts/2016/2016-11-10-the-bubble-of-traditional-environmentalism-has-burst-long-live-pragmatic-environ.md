@@ -1,6 +1,7 @@
 ---
 title: "The bubble of traditional environmentalism has burst; long live pragmatic environmentalism"
 lang: en
+description: "Traditional environmental groups put opposing nuclear and other options ahead of cutting emissions; the post calls for a pragmatic environmentalism using every tool against climate change."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2016

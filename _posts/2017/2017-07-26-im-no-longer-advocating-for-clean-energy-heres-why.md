@@ -1,6 +1,7 @@
 ---
 title: "I'm no longer advocating for clean energy; here's why."
 lang: en
+description: "The author stops writing on energy and climate because he expects decarbonization by 2050 to fail, with about 3 degrees of warming, as uncritical optimism about renewables lulls us."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

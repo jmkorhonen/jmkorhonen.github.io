@@ -1,6 +1,7 @@
 ---
 title: "Atomic mail rockets, and how monocausal predictions are particularly dangerous"
 lang: en
+description: "Rocket mail was a staple of futurist predictions into the 1960s because speed had risen steadily; the example shows why extrapolating a single trend is dangerous."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

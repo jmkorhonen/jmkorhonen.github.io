@@ -1,6 +1,7 @@
 ---
 title: "What the necessity mothers: energy shortage and the development of copper smelting furnaces, 1900-1980"
 lang: en
+description: "Case study of flash smelting suggests necessity breeds inventors but not inventions: an energy shortage does not guarantee the needed technology will appear."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2025

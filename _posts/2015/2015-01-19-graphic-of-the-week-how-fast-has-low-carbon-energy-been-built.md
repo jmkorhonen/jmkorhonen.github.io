@@ -1,6 +1,7 @@
 ---
 title: "Graphic of the Week: How fast has low-carbon energy been built?"
 lang: en
+description: "Per capita, the best 15-year build-up rates between 1965 and 2013 were far higher for nuclear than for wind and solar, so the claim that nuclear is too slow is puzzling."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2015

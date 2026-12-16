@@ -1,6 +1,7 @@
 ---
 title: "Why we don't have the luxury of saying no to low-carbon energy, in one chart"
 lang: en
+description: "Anderson and Peters in Science show that most climate scenarios depend on negative emission technologies that do not yet exist, so rejecting low-carbon sources is a risk we cannot afford."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2016

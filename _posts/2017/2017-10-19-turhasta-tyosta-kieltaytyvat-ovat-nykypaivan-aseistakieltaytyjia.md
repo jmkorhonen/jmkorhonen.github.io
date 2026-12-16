@@ -1,6 +1,7 @@
 ---
 title: "Turhasta työstä kieltäytyvät ovat nykypäivän aseistakieltäytyjiä"
 lang: fi
+description: "Ossi Nymanin kohun jälkeen: nykyinen talousjärjestelmä on kuolemassa, ja automaatio sekä ekokatastrofi tekevät turhasta tai haitallisesta työstä kieltäytymisen yhä perustellummaksi."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

@@ -1,6 +1,7 @@
 ---
 title: "What the Finnish municipal elections tell, and don't tell, about nuclear power?"
 lang: en
+description: "Only 11 of the signatories of the nuclear district heating petition were elected, and the vote was driven by local issues, so the result says little about nuclear policy."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

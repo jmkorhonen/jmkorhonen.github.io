@@ -1,6 +1,7 @@
 ---
 title: "Viisi huomiota Suomen NATO-jäsenyydestä"
 lang: fi
+description: "Kirjoittaja kertoo muuttaneensa kantaansa ja esittää viisi perustetta Suomen NATO-jäsenyydelle: sodan ehkäisy, puolustuspolitiikan virheelliset oletukset ja jäsenyyden ajoitus."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2022

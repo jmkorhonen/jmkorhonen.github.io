@@ -1,6 +1,7 @@
 ---
 title: "Kurdit puolustavat sivilisaatiota. Miksi sivilisaatio ei puolusta kurdeja?"
 lang: fi
+description: "Afrinin kaupungin kaatuminen Turkin hyökkäyksessä on osoitus siitä, että länsi on jättänyt kurdien tasa-arvoisen ja demokraattisen hankkeen yksin. Kirjoittaja vaatii tukea kurdeille."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

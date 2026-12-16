@@ -1,6 +1,7 @@
 ---
 title: "Natseja vastustetaan vastustamalla natseja"
 lang: fi
+description: "Natsien marssiessa ongelmana pidetään heidän vastustajiaan, kuten 1930-luvullakin. Kirjoittaja vastaa Varustelekan perustajan väitteisiin ja vaatii natsien vastustamista ajoissa."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

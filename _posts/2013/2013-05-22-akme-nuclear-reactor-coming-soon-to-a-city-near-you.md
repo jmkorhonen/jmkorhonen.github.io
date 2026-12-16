@@ -1,6 +1,7 @@
 ---
 title: "AKME nuclear reactor coming soon to a city near you!"
 lang: en
+description: "Russia has licensed AKME-Engineering to build nuclear plants; the lead-bismuth cooled SVBR-100 reactor promises better fuel use and less, shorter-lived waste."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2013

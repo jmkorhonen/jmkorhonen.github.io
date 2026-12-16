@@ -1,6 +1,7 @@
 ---
 title: "Innovaatiot ja eriarvoisuus"
 lang: fi
+description: "Reilumpi resurssien jako lisäisi todennäköisesti innovatiivisuutta. Kirjoitus tarkastelee innovaatioiden roolia kasvun ja ympäristöongelmien ratkaisijana sekä suhdetta eriarvoisuuteen."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

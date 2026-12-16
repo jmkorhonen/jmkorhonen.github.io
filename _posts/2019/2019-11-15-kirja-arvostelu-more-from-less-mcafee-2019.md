@@ -1,6 +1,7 @@
 ---
 title: "Kirja-arvostelu: More from Less (McAfee, 2019)"
 lang: fi
+description: "McAfeen väite talouskasvun ja luonnonkäytön irtikytkennästä nojaa yhteen vertaisarvioituun tutkimukseen ja omiin laskelmiin, eikä se kestä koko arvoketjun tarkastelua."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2019

@@ -1,6 +1,7 @@
 ---
 title: "Teknologia ei ratkaise ympäristökriisejä"
 lang: fi
+description: "Pelkkä teknologia ei riitä ilmastokriisin ratkaisuun: se ei ehdi vähentää päästöjä riittävän nopeasti, ja ekotehokkuuden parannukset ostavat vain vähän lisäaikaa järjestelmämuutokselle."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2019

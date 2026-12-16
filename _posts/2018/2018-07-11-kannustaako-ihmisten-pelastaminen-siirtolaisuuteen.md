@@ -1,6 +1,7 @@
 ---
 title: "Kannustaako ihmisten pelastaminen siirtolaisuuteen?"
 lang: fi
+description: "Ajatus siitä, että meripelastus houkuttelee siirtolaisia, on huonosti perusteltu. Pelastusalusten estäminen lisää kuolemia mutta tuskin vähentää ylitysyritysten määrää."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

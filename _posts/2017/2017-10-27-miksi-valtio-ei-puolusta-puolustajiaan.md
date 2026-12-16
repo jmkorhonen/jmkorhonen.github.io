@@ -1,6 +1,7 @@
 ---
 title: "Miksi valtio ei puolusta puolustajiaan?"
 lang: fi
+description: "Raaseporin onnettomuuden jälkeen: asevelvollisen kuolemasta maksetaan 4 810 euroa, kun rauhanturvaajasta 200 000 euroa. Valtion tulisi korvata pakolla palvelleita reilusti."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

@@ -1,6 +1,7 @@
 ---
 title: "Ympäristökriisiä ei voi ratkaista, jos mikään ei muutu"
 lang: fi
+description: "Ympäristökriisille ei ole ratkaisua, jossa kukaan ei luovu mistään. Kysymys on siitä, luopuvatko tulevat sukupolvet, maailman köyhät, rikkaiden maiden asukkaat vai rikkaat."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2019

@@ -1,6 +1,7 @@
 ---
 title: "Power and the (European) anti-nuclear power movement"
 lang: en
+description: "The European anti-nuclear movement grew from Cold War powerlessness and opposition to nuclear weapons, which is why facts alone rarely change minds; power relations matter."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

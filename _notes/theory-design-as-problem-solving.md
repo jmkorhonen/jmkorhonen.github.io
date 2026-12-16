@@ -1,6 +1,7 @@
 ---
 title: Theories of design - is design problem-solving?
 lang: en
+description: "Argues that Schön's critics caricature Herbert Simon's theory of design as search through a design space, which in the 1996 edition is no naive optimisation."
 date: 2011-04-29 Fri 20:27
 permalink: /notes/theory-design-as-problem-solving/
 perma_id: id202512231324

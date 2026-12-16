@@ -1,6 +1,7 @@
 ---
 title: "Juhlaraha: kontekstilla on väliä"
 lang: fi
+description: "Itsenäisyyden juhlarahan ongelma ei ole sen taide vaan konteksti: punaisten teloitusta esittävää kolikkoa markkinoitiin juhlarahana, ja Dachaun uunin kuva näyttää eron."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

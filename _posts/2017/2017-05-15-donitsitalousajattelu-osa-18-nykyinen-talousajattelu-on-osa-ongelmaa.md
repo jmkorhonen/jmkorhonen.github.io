@@ -1,6 +1,7 @@
 ---
 title: "Donitsitalousajattelu, osa 1/8: Nykyinen talousajattelu on osa ongelmaa"
 lang: fi
+description: "Sarjan avaus Kate Raworthin Doughnut Economics -kirjasta: vallitseva, 1800-luvun lopulla muotoutunut taloustiede on ideologista ja vanhentunutta, ja siksi osa ongelmaa."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

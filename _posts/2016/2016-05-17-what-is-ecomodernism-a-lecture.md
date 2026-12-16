@@ -1,6 +1,7 @@
 ---
 title: "What is Ecomodernism? A lecture"
 lang: en
+description: "Link to an hour-long English lecture on ecomodernism given at Arcadia International Bookshop in Helsinki in January, with Finnish subtitles and filmed by Kaj Luukko."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2016

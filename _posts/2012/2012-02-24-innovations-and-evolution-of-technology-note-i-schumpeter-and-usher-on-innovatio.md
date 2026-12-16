@@ -1,6 +1,7 @@
 ---
 title: "Innovations and evolution of technology, note I: Schumpeter and Usher on innovations"
 lang: en
+description: "Notes on Ruttan's 1959 comparison of Schumpeter and Usher on innovation; Usher's cumulative synthesis underlies Arthur's combinatorial evolution of technology."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2012

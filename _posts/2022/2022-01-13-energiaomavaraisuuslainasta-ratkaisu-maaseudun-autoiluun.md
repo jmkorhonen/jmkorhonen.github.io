@@ -1,6 +1,7 @@
 ---
 title: "Energiaomavaraisuuslainasta ratkaisu maaseudun autoiluun"
 lang: fi
+description: "Polttoaineen myynnin kannattavuus romahtaa haja-asutusalueilla ensimmäisenä. Valtion tukemat erityislainat sähköautoihin ja -pyöriin turvaisivat maaseudun liikkumisen edullisesti."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2022

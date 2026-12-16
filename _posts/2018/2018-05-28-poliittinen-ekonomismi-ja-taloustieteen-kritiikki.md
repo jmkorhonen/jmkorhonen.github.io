@@ -1,6 +1,7 @@
 ---
 title: "Poliittinen ekonomismi ja taloustieteen kritiikki"
 lang: fi
+description: "Ekonomismi nostaa yksinkertaistetun taloustieteen poliittisten päätösten arvostelun yläpuolelle, kuten Katri Kulmunin twiitti osoittaa. Se ei ole sama asia kuin taloustiede."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

@@ -1,6 +1,7 @@
 ---
 title: "Suomettuminen 2.0 tuli taloon"
 lang: fi
+description: "Ukrainan sodan seurauksena entiset suomettumisen kriitikot vaativat nyt vapaan keskustelun hiljentämistä Kremlin takia. Kirjoittaja pitää tätä perusteena NATO-jäsenyydelle."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2022

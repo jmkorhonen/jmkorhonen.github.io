@@ -1,6 +1,7 @@
 ---
 title: "Tasaisempi valta: Unilateralismin kirous, eli miksi tekno-optimismi voi olla vaarallista (ja vaatii reilumpaa jakoa)"
 lang: fi
+description: "Kun yksi toimija voi päättää yksin asioista, jotka koskevat monia, päätökset huononevat keskimäärin. Siksi suuren vallan ja optimismin yhdistelmä on vaarallinen."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2021

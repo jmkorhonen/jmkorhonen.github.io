@@ -1,6 +1,7 @@
 ---
 title: "Mitä täysi-ikäisen pitäisi tietää liberalismista"
 lang: fi
+description: "Lukiosta valmistuville kirjoitettu johdatus liberalismiin: klassisen liberalismin yksilönvapaus, vastuu ja meritokratia sekä se, mitä tämä ajattelu jättää huomiotta."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

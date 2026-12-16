@@ -1,6 +1,7 @@
 ---
 title: "Environmentalists need to focus on what we can agree with"
 lang: en
+description: "After handing out nearly 2000 books at COP21, the author grants anti-nuclear arguments can be sincere and urges building on shared climate aims while keeping all options open."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2015

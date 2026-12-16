@@ -1,6 +1,7 @@
 ---
 title: "Tasaisempi valta: Miksi eriarvoisuus lietsoo kestävyyskriisiä"
 lang: fi
+description: "Ympäristörajojen ylittäminen johtuu vallan ja statuksen kilpailusta. Vaihtoehdot ovat vallan tasaisempi jako tai rajojen valvonta väkivallalla eli fasismi. Luonnos kirjan johdannosta."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2021

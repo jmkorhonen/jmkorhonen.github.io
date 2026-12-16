@@ -1,6 +1,7 @@
 ---
 title: "Elokapinasta ja aktivismista: mitä tutkimus sanoo?"
 lang: fi
+description: "Tutkimuskirjallisuuden mukaan aktivismi muuttaa mielipiteitä ja politiikkaa, ja ympäristöliikehdintä liittyy pienempiin päästöihin. Asiantuntijat pitävät sitä tehokkaana keinona."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2021

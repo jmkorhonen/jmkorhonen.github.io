@@ -1,6 +1,7 @@
 ---
 title: "Graphic of the Week: The hidden \"fuels\" of renewable energy"
 lang: en
+description: "Wind and solar need far more concrete, steel, aluminium, copper and glass per unit of energy than nuclear, and a renewables-only build-out would strain global material production."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2013

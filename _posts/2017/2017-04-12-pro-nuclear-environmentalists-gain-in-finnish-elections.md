@@ -1,6 +1,7 @@
 ---
 title: "Pro-nuclear environmentalists gain in Finnish elections"
 lang: en
+description: "The Greens won a record 12.4 percent in the Finnish municipal elections, and pro-nuclear candidates were not punished for it, which is encouraging for pro-nuclear environmentalists."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

@@ -1,6 +1,7 @@
 ---
 title: "Äärioikeisto harjoittaa stokastista terrorismia"
 lang: fi
+description: "Äärioikeiston kiihotus kansanryhmiä vastaan toimii stokastisena terrorismina, joka ohjaa satunnaisia yksilöitä väkivaltaan. Kirjoittajan mukaan kiihottajat tulisi saattaa vastuuseen."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2019

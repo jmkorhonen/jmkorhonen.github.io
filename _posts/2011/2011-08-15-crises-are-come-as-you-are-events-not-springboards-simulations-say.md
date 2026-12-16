@@ -1,6 +1,7 @@
 ---
 title: "Crises are \"come as you are\" events, not springboards, simulations say"
 lang: en
+description: "Over three million NK-model simulations found that resource constraints are on average neutral for technological progress, not a springboard; results varied widely."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2011

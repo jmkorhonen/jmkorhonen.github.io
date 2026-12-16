@@ -1,6 +1,7 @@
 ---
 title: "Is there such a thing as radical innovation?"
 lang: en
+description: "Questions the split into incremental and radical innovation: none of the innovations Janne has studied look radical, and 'radical' is defined partly circularly."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2012

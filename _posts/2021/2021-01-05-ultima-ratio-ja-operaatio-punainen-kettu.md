@@ -1,6 +1,7 @@
 ---
 title: "Ultima ratio ja Operaatio Punainen kettu"
 lang: fi
+description: "Nykyaseiden tuhovoima on valtava, ja sodan pitäisi olla viimeinen keino. Pohjana Helena Immosen Operaatio Punainen kettu, joka kuvaa mahdollista sotaa Suomen ja Venäjän välillä."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2021

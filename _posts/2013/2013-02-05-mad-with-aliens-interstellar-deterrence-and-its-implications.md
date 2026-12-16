@@ -1,6 +1,7 @@
 ---
 title: "MAD with Aliens? Interstellar deterrence and its implications"
 lang: en
+description: "Summarises the Acta Astronautica paper's argument from six assumptions: since no attack or defence is certain, interstellar deterrence makes exterminating others unattractive."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2013

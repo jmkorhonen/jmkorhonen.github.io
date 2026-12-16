@@ -1,6 +1,7 @@
 ---
 title: "Meidän täytyy miettiä, millainen olisi kestävä yhteiskunta"
 lang: fi
+description: "Sivilisaatio on törmäyskurssilla planeetan rajojen kanssa, ja lähes kaikki aiemmat monimutkaiset yhteiskunnat ovat romahtaneet. Kirjoitus hahmottelee kestävää, demokraattista yhteisöä."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

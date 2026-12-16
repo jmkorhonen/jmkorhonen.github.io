@@ -1,6 +1,7 @@
 ---
 title: "What if we really tried to save our civilization? An introduction to Plan B"
 lang: en
+description: "Climate crisis requires electrifying nearly everything, restricting fuels that cannot be electrified, reforesting and cutting material use. Schellnhuber: 30 years left to act."
 date: 2020-01-09 Thu 16:13
 author: Janne M. Korhonen
 license: Copyright

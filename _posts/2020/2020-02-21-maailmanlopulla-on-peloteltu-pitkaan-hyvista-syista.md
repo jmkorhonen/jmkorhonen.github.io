@@ -1,6 +1,7 @@
 ---
 title: "Maailmanlopulla on peloteltu pitkään. Hyvistä syistä."
 lang: fi
+description: "Argumentti, että maailmanlopulla on peloteltu ennenkin, ei kumoa ympäristöahdistusta. Kirjoitus käsittelee aiempia ympäristöennusteita ja ydinsodan pelkoa vertailukohtana."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

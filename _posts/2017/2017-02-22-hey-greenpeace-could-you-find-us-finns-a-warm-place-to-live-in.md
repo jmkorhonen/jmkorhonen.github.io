@@ -1,6 +1,7 @@
 ---
 title: "Hey Greenpeace, could you find us Finns a warm place to live in?"
 lang: en
+description: "By Greenpeace's own standard for Iitate in Fukushima, Finns are at greater risk, with an average radiation dose of 3.2 mSv a year and higher in places with uranium-rich bedrock."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

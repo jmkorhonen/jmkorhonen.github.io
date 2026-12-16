@@ -1,6 +1,7 @@
 ---
 title: "Miksi osaamme ennustaa ilmaston, mutta emme säätä tai talouskriisejä?"
 lang: fi
+description: "Yksittäisiä tapahtumia ei voi ennustaa, mutta keskimääräistä käyttäytymistä voi. Siksi ilmastoa voi ennustaa luotettavasti, vaikka sääennuste ja talouskriisien ennustaminen ovat vaikeita."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2019

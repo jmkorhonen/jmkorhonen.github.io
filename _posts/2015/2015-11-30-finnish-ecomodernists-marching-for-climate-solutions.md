@@ -1,6 +1,7 @@
 ---
 title: "Finnish Ecomodernists marching for climate solutions"
 lang: en
+description: "Finnish ecomodernists joined the Helsinki Climate March carrying pro-nuclear banners, arguing that renewables may stall like past energy revolutions and a plan B is needed."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2015

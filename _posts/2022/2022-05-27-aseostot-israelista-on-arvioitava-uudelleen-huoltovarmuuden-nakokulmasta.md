@@ -1,6 +1,7 @@
 ---
 title: "Aseostot Israelista on arvioitava uudelleen huoltovarmuuden näkökulmasta"
 lang: fi
+description: "Puolustusvoimien ilmatorjuntahankinnassa jatkoon pääsivät vain israelilaiset valmistajat. Kirjoittaja pitää huoltovarmuusriskiä Israelin Venäjä-myötäilyn takia vakavana."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2022

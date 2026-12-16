@@ -1,6 +1,7 @@
 ---
 title: "Oma wiki toisina aivoina - esittelyssä Zettelkasten ja Zim"
 lang: fi
+description: "Esittely Luhmannin Zettelkasten-menetelmästä ja ZimWikistä: lyhyiden muistiinpanojen verkottaminen auttoi kirjoittajaa kirjoittamaan 30 000 sanan käsikirjoituksen."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

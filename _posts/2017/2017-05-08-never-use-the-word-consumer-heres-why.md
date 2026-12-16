@@ -1,6 +1,7 @@
 ---
 title: "Never use the word \"consumer\". Here's why."
 lang: en
+description: "Experiments show that the word 'consumer' makes people feel less personally responsible and less trusting than 'citizen' or 'individual', so the author suggests avoiding it."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

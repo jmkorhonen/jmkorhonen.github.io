@@ -1,6 +1,7 @@
 ---
 title: "Lehdistötiedote: Ventilator Crowd Finland joukkoistaa hätävarahengityskoneen rakentamisen"
 lang: fi
+description: "Yli 40 asiantuntijan vapaaehtoisryhmä pyrkii tuottamaan kuudessa viikossa tuhat hengitystä avustavaa hätävarakonetta mahdollisen hengityskonepulan varalta."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

@@ -1,6 +1,7 @@
 ---
 title: "LA 92 näyttää tulevaisuudelta"
 lang: fi
+description: "Dokumentti Los Angelesin 1992 mellakoista osoittaa, että levottomuuksien taustalla ovat epäoikeudenmukaisuus ja köyhyys, ei etnisyys. Kirjoittaja näkee samaa kehitystä kohti Euroopassa."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

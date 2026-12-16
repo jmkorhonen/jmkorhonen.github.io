@@ -1,6 +1,7 @@
 ---
 title: "Flesh may be weak. Savotta is strong."
 lang: en
+description: "A recommendation of the Finnish maker Savotta, whose backpacks have lasted the author 17 years of travel and who he compares to the unbreakable Nokia 3310."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

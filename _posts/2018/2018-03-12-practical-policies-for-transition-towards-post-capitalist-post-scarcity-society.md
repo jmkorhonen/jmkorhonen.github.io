@@ -1,6 +1,7 @@
 ---
 title: "Practical policies for transition towards post-capitalist, post-scarcity society"
 lang: en
+description: "Kokoelma muiden ehdottamia käytännön politiikkatoimia siirtymiseen kapitalismin jälkeiseen yhteiskuntaan, alkaen Paul Masonin viidestä siirtymäperiaatteesta. Lista täydentyy jatkuvasti."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

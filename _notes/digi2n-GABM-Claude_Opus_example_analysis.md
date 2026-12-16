@@ -1,6 +1,7 @@
 ---
 title: Example of research dialogue with Claude Opus
 lang: en
+description: "In a test of LLM personas as consumer agents, the LLM's utility weights (MAE 0.148) were worse than rule-based defaults (0.104), overweighting warranty for every persona."
 date: 2026-03-06 Fri 17:50
 permalink: /notes/digi2n-GABM-Claude_Opus_example_analysis/
 perma_id: id202603061750

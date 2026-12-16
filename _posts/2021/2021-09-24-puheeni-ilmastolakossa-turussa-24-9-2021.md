@@ -1,6 +1,7 @@
 ---
 title: "Puheeni ilmastolakossa Turussa 24.9.2021"
 lang: fi
+description: "Puheessa orjakaupan vastustajien vuosikymmeniä kestänyt, lopulta voittoon johtanut työ esitetään esikuvaksi fossiilisten polttoaineiden käytön lopettamiselle."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2021

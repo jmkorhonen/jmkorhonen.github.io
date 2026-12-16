@@ -1,6 +1,7 @@
 ---
 title: "Notes: Examples of LLMs as Synthetic Human Responders and Agents"
 lang: en
+description: "Reference note, from ChatGPT Deep Research with checked references, on LLMs as synthetic survey respondents and agents, such as Stanford's 1,052 digital twins."
 date: 2025-10-29 Wed 17:56
 author: Janne M. Korhonen
 license: CC-BY-SA

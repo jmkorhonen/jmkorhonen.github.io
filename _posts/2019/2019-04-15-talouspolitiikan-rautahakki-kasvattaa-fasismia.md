@@ -1,6 +1,7 @@
 ---
 title: "Talouspolitiikan rautahäkki kasvattaa fasismia"
 lang: fi
+description: "Äärioikeiston nousu selittyy valkoisen keskiluokan taloudellisella epävarmuudella eikä maahanmuutolla, sillä nousu on voimakkainta maissa, joissa maahanmuuttajia on vähän."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2019

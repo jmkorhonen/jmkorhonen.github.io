@@ -1,6 +1,7 @@
 ---
 title: "Modeling Societal Collapse as a Result of Stingy Support for PhD Students"
 lang: en
+description: "A satirical mock paper that blames historical collapses on the lack of a modern scientific establishment, building on the IPAT equation and recent collapse studies."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2014

@@ -1,6 +1,7 @@
 ---
 title: "Vastine Petteri Taalakselle: ilman aktivismia ei ole muutosta, ja kestävyyskriisi on ilmastokriisiä laajempi ilmiö"
 lang: fi
+description: "Taalas on oikeassa fossiilisten polttoaineiden roolista, mutta ohittaa sen, miten ilmastotoimet saadaan demokratiassa aikaan: se vaatii kansalaisten toiminnan muuttumista."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

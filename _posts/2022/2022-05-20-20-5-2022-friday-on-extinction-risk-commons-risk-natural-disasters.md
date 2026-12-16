@@ -1,6 +1,7 @@
 ---
 title: "20.5.2022 Friday - On extinction risk, commons risk, \"natural disasters\""
 lang: en
+description: "Notes on Cotton-Barratt, Daniel and Sandberg's classification of extinction risks into defence layers, with commons risk, such as sustainability problems, as the key category."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2022

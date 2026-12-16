@@ -1,6 +1,7 @@
 ---
 title: "Uskallammeko voittaa teollisuuden uusjaossa?"
 lang: fi
+description: "Energiakriisi antaa Suomelle mahdollisuuden houkutella korkean lisäarvon teollisuutta, mutta se edellyttää panostuksia vetyyn, biotalouteen ja mineraaliosaamiseen."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2022

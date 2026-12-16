@@ -1,6 +1,7 @@
 ---
 title: "Kaikki käytetään mikä kaivetaan"
 lang: fi
+description: "Kaivannaisten käyttö mukautuu tarjontaan ja hintaan, joten kaikki kaivettu myös käytetään. Kirjoittajan mukaan mineraalien niukkuus ei estä siirtymää kestävään yhteiskuntaan."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2021

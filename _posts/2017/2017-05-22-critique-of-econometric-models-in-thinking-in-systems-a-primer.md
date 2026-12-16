@@ -1,6 +1,7 @@
 ---
 title: "Critique of econometric models in Thinking in Systems: a Primer"
 lang: en
+description: "Donella Meadows argues that econometric models stress flows over stocks and assume stable links between flows, so they predict poorly beyond the near term and cannot guide change."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

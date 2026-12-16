@@ -1,6 +1,7 @@
 ---
 title: "Voisiko lohkoketjukronikka ennaltaehkäistä Totuuskuution?"
 lang: fi
+description: "Esa Mäkisen dystopiaromaani Totuuskuutio kuvaa uutisten manipulointia, joka olisi teknisesti mahdollista jo nyt. Kirjoitus pohtii, voisiko lohkoketjukronikka estää sen."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

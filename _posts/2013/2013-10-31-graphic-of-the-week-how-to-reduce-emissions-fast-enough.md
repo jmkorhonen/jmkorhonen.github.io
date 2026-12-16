@@ -1,6 +1,7 @@
 ---
 title: "Graphic of the Week: How to reduce emissions fast enough?"
 lang: en
+description: "Sweden, Belgium and France cut CO2 fastest as a side effect of nuclear energy policy, not climate policy; Germany's post-1990 record owes much to East German closures."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2013

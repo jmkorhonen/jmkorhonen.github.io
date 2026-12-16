@@ -1,6 +1,7 @@
 ---
 title: "Mitä design voisi opettaa taloustiedettä lukeneille"
 lang: fi
+description: "Muotoilualan kokemus opetti, ettei maailmaa saa nähdä pelkkinä numeroina. Abstrakti numeroajattelu sivuuttaa ihmisten käytännön tarpeet, kuten maatilatöiden esimerkki näyttää."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

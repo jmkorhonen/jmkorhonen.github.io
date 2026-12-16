@@ -1,6 +1,7 @@
 ---
 title: "Why I am an Ecomodernist"
 lang: en
+description: "The author explains why he helped found the Ecomodernist Society of Finland: opposition to nuclear power and genetic engineering made existing environmental movements hard to join."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2015

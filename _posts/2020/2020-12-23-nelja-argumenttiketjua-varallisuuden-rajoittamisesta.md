@@ -1,6 +1,7 @@
 ---
 title: "Neljä argumenttiketjua varallisuuden rajoittamisesta"
 lang: fi
+description: "Neljä luonnosmaista argumenttiketjua, joiden mukaan varallisuuden rajoittaminen on rajallisessa maailmassa ennen pitkää välttämätöntä; ensimmäinen käsittelee vallan keskittymistä."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

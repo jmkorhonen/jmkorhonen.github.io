@@ -1,6 +1,7 @@
 ---
 title: "Lisää ilmastotaloustieteen vaikeuksista"
 lang: fi
+description: "Taloustiede on pätevä tieteenala, mutta neoklassinen kehys sopii huonosti ilmastokriisin kaltaiseen eksistentiaaliseen riskiin. Kritiikin kohde on ennen kaikkea ekonomismi."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

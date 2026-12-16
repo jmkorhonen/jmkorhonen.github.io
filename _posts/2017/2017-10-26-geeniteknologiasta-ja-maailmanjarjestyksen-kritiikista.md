@@ -1,6 +1,7 @@
 ---
 title: "Geeniteknologiasta ja maailmanjärjestyksen kritiikistä"
 lang: fi
+description: "Geenitekniikan vastustus perustuu pitkälti kirsikanpoimintaan ja pelkoon epäpuhtaasta, ja se peittää alleen aiheellisen huolen suuryritysten vallasta ruoantuotannossa."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

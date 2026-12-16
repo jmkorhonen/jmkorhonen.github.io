@@ -1,6 +1,7 @@
 ---
 title: "Miksi voitontavoittelu sopii paremmin teollisuuteen kuin terveyspalveluihin? Talousteoreettinen vastine Juhana Vartiaiselle"
 lang: fi
+description: "Laadun mitattavuus, informaatioasymmetria, vaihtamisen helppous ja kustannusrakenne selittävät, miksi voitontavoittelu toimii Nokialla mutta aiheuttaa ongelmia hoivassa."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

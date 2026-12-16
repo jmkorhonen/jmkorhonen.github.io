@@ -1,6 +1,7 @@
 ---
 title: "Suomen täytyy tukea palestiinalaisia ja asettaa Israel kauppasaartoon"
 lang: fi
+description: "Kirjoittaja vaatii Suomea tukemaan palestiinalaisia ja asettamaan Israelin kauppasaartoon vedoten Israelin apartheidiksi kutsuttuun politiikkaan ja Suomen omaan historiaan."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2021

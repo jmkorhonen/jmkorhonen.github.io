@@ -1,6 +1,7 @@
 ---
 title: "Syrjinnän vastustaminen on kiusaamisen vastustamista"
 lang: fi
+description: "Kulttuuri, jossa toisille nauraminen hyväksytään, ei voi vähentää kiusaamista. Kirjoittaja puolustaa loukkaamisen kyseenalaistamista omiin kokemuksiinsa ja tutkimuksiin nojaten."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

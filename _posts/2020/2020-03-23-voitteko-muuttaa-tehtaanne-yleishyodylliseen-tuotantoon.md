@@ -1,6 +1,7 @@
 ---
 title: "Voitteko muuttaa työpaikkanne yleishyödylliseen tuotantoon?"
 lang: fi
+description: "Lucas Aerospacen työntekijät kehittivät 1970-luvulla irtisanomisuhan alaisille tehtaille yhteiskunnallisesti tarpeellista tuotantoa. Kirjoittaja ehdottaa samaa koronakriisiin."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

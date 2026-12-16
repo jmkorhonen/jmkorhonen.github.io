@@ -1,6 +1,7 @@
 ---
 title: "20-07-02 Neoklassiset mallit ilmastonmuutoksesta ovat älyllinen itsemurha"
 lang: fi
+description: "Ilmastotalouden IAM-mallit aliarvioivat vahingot: Nordhausin DICE antaa 6 asteen lämpenemisestä vain 4,7 prosentin BKT-menetyksen eikä huomioi keikahduspisteitä."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

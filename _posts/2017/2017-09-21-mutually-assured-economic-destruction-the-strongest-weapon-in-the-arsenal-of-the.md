@@ -1,6 +1,7 @@
 ---
 title: "Mutually Assured Economic Destruction: the strongest weapon in the arsenal of the masses"
 lang: en
+description: "Brexit and similar votes can be read as the poor's credible threat of mutually assured economic destruction, a rational if desperate bargaining move against the well-off."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

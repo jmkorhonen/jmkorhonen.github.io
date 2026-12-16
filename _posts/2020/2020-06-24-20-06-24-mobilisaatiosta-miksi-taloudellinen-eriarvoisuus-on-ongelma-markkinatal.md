@@ -1,6 +1,7 @@
 ---
 title: "20-06-24 Mobilisaatiosta, miksi taloudellinen eriarvoisuus on ongelma markkinataloudessa, linkkejä"
 lang: fi
+description: "Markkinataloudessa varallisuus muuttuu helposti sosiaaliseksi vallaksi, joten suuret erot ovat ongelma. Mukana linkki tiivistelmään USA:n sotatalouden mobilisaatiosta."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

@@ -1,6 +1,7 @@
 ---
 title: "Kirja-arvostelu x 3: Ihmiskunnan energiakriisi, Valomerkki, Suomi öljyn jälkeen"
 lang: fi
+description: "Kolmen suomenkielisen energiakirjan arvostelu: Keskitalon Ihmiskunnan energiakriisi, Laitisen Valomerkki sekä Partasen, Paloheimon ja Wariksen Suomi öljyn jälkeen."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2013

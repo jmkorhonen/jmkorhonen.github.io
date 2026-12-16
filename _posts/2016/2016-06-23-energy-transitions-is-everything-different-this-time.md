@@ -1,6 +1,7 @@
 ---
 title: "Energy transitions: is everything different this time?"
 lang: en
+description: "Replying to David Roberts, the post argues that history's S-curves suggest renewables may stall, as nuclear did, so the real question is whether the transition will be complete enough."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2016

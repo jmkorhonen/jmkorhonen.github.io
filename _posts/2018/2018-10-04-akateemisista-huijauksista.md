@@ -1,6 +1,7 @@
 ---
 title: "Akateemisista huijauksista"
 lang: fi
+description: "Tekaistujen parodioiden julkaisu 'vääryystutkimuksen' lehdissä kertoo luottamukseen perustuvista julkaisukäytännöistä ja julkaisupaineesta, ei pelkästään tiettyjen alojen heikkoudesta."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

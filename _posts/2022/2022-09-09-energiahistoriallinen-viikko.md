@@ -1,6 +1,7 @@
 ---
 title: "(Energia)historiallinen viikko!"
 lang: fi
+description: "Bloombergin laskelman mukaan polypiin tuotantokapasiteetti riittäisi vuonna 2025 yhteensä 940 gigawatin aurinkopaneeleihin vuodessa, mikä on energiamurros ennennäkemättömässä mittakaavassa."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2022

@@ -1,6 +1,7 @@
 ---
 title: "ADDER: A proposal for an improved model for studying technological evolution"
 lang: en
+description: "Korhonen and Kasmire propose ADDER, a simpler simulation model of technological evolution that fixes the NK model's exogenous landscape and ignored technology dependencies."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2012

@@ -1,6 +1,7 @@
 ---
 title: "On the relationship between regulation, technological change and competitiveness"
 lang: en
+description: "Argues that the Porter hypothesis, that tight environmental regulation spurs innovation and competitiveness, is seductive but has weak empirical support after two decades."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2013

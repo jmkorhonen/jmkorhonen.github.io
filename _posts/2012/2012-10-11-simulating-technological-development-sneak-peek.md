@@ -1,6 +1,7 @@
 ---
 title: "Simulating technological development: sneak peek!"
 lang: en
+description: "Preview of simulation output showing a graph of technology 'parentage' with node colours for technological level; multiple parents and knowledge transfer remain to be added."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2012

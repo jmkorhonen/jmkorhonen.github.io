@@ -1,6 +1,7 @@
 ---
 title: "Venäjä ei kykene merkittävään teollisuuden liikekannallepanoon"
 lang: fi
+description: "Venäjän aseteollisuus oli vaikeuksissa jo ennen sotaa, eikä siviiliteollisuutta voi muuttaa sotatuotantoon nopeasti, joten teollinen liikekannallepano ei käännä sodan kulkua."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2022

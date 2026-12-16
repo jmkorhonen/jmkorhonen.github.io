@@ -1,6 +1,7 @@
 ---
 title: "There is now a far-right environmental movement, and I welcome it"
 lang: en
+description: "A new French far-right environmental group backs nuclear power, and the author argues that environmentalism fragmenting is inevitable and that cooperation on shared aims should be possible."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2016

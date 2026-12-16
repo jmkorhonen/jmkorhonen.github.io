@@ -1,6 +1,7 @@
 ---
 title: "Do not conflate environmentalism with technology advocacy: a response to the Ecologist"
 lang: en
+description: "Reply to the Ecologist's critique of Climate Gamble: traditional environmentalism has failed to curb emissions, and environmentalism should not mean opposing particular technologies."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2015

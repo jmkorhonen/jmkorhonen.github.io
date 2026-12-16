@@ -1,6 +1,7 @@
 ---
 title: "“Tein vain työtäni:” Pakkopalautuksia toteuttavien vastuusta"
 lang: fi
+description: "Pakkopalautuksiin osallistuvat, kuten Finnairin työntekijät, muistetaan historiassa samoin kuin aiemmat lakia noudattaneet. Jokainen voi itse välttää osallisuuden oikeudenloukkauksiin."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

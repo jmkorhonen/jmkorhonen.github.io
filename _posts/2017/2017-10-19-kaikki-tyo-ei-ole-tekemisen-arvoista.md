@@ -1,6 +1,7 @@
 ---
 title: "Kaikki työ ei ole tekemisen arvoista"
 lang: fi
+description: "Osa työstä on vahingollista: Äänekosken biotuotetehdas pienentäisi hiilinieluja noin 286 miljoonalla hiilidioksiditonnilla, joten töistä kieltäytyminen voi olla eettisesti perusteltua."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

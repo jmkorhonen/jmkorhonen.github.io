@@ -1,6 +1,7 @@
 ---
 title: "A Response to Lawrence, Sovacool, and Stirling. (Reblogged)"
 lang: en
+description: "A reblogged critique finds a basic math error in a study claiming nuclear commitment slows CO2 cuts; correcting it suggests nuclear countries achieve better reductions."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2016

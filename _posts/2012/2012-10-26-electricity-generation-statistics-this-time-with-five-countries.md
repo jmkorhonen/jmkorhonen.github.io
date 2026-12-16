@@ -1,6 +1,7 @@
 ---
 title: "Electricity generation statistics: this time with five countries :)"
 lang: en
+description: "Graphs of clean electricity in five countries, including Finland, showing how the choice of series lets one tell different stories about Germany, Denmark and nuclear."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2012

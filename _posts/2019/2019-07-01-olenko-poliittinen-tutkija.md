@@ -1,6 +1,7 @@
 ---
 title: "Olenko poliittinen tutkija?"
 lang: fi
+description: "Arvovapaa tutkimus on mahdollista vain harvoilla luonnontieteen aloilla, joten tutkijan 'poliittisuus' ei mitätöi tuloksia. Kirjoittaja pohtii omaa asemaansa ja saamaansa kritiikkiä."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2019

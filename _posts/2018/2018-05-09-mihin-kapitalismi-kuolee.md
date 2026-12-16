@@ -1,6 +1,7 @@
 ---
 title: "Mihin kapitalismi kuolee"
 lang: fi
+description: "Suomen Yrittäjien työttömyyskassakampanja heikentää ammattiliittoja ja neuvotteluvoimaa. Vastavoimien murskaaminen voi kannattaa yksittäiselle yrittäjälle mutta vahingoittaa kapitalismia."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

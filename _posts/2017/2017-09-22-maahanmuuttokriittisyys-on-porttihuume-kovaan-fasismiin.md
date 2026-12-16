@@ -1,6 +1,7 @@
 ---
 title: "\"Maahanmuuttokriittisyys\" on porttihuume kovaan fasismiin"
 lang: fi
+description: "Maltillinen 'altlight' ja suomalainen maahanmuuttokriittisyys ovat porttihuume äärioikeistolle; kirjoittaja vahvistaa omasta kokemuksestaan, että julkisivun takana on fasismia."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

@@ -1,6 +1,7 @@
 ---
 title: "Satu Matteus-vaikutuksesta ja eriarvoistumisesta"
 lang: fi
+description: "Satu kahdesta samana päivänä samassa kunnassa syntyneestä, yhtä lahjakkaasta pojasta, jonka erilaiset lähtökohdat havainnollistavat Matteus-vaikutusta ja eriarvoistumista."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2016

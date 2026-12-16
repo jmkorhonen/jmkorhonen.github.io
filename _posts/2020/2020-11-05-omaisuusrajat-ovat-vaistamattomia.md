@@ -1,6 +1,7 @@
 ---
 title: "Omaisuusrajat ovat väistämättömiä"
 lang: fi
+description: "Kun planeetan rajat on ylitetty, omaisuus on valtaa käyttää rajallisia resursseja, joten omaisuusrajat tulevat ennen pitkää. Aiheena Vasemmistonuorten viiden miljoonan euron ehdotus."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

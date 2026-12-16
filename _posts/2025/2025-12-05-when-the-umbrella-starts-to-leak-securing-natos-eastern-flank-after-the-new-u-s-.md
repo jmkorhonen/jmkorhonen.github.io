@@ -1,6 +1,7 @@
 ---
 title: "When the umbrella starts to leak: Securing NATO's Eastern Flank after the new U.S. security strategy"
 lang: en
+description: "The new US National Security Strategy pushes Europe to take responsibility for its own defence, so the Nordic and Baltic states need a regional security plan B."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2025

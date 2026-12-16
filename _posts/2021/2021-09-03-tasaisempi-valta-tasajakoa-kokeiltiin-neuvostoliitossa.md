@@ -1,6 +1,7 @@
 ---
 title: "Tasaisempi valta: \"Tasajakoa kokeiltiin Neuvostoliitossa\""
 lang: fi
+description: "Neuvostoliiton talouden ongelmana oli suunnitelmatalouden jäykkyys, ei eriarvoisuuden vähäisyys, joten maata ei voi käyttää perusteluna eriarvoisuuden rajoittamista vastaan."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2021
