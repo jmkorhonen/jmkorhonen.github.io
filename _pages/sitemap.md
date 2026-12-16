@@ -1,6 +1,7 @@
 ---
 layout: archive
-title: Sitemap
+title: Sitemap
+description: "A list of every page and post on this site."
 permalink: /sitemap/
 author_profile: true
 last_update: 2025-11-13 10:46

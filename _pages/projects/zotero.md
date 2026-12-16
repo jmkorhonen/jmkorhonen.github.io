@@ -1,5 +1,6 @@
 ---
-title: Zotero plugins and extensions
+title: Zotero plugins and extensions
+description: "Plugins and extensions for the Zotero reference manager: a Helsingin Sanomat translator, DOI to URL, and Zotero File Exporter."
 date: 2026-12-09 Wed 15:18
 layout: archive
 permalink: /zotero/

@@ -1,5 +1,6 @@
 ---
-title: "MapEditor - a simple, customizable GIS input tool"
+title: "MapEditor - a simple, customizable GIS input tool"
+description: "MapEditor: a simple browser-based tool for entering location-based data on a map and exporting it to Excel or GeoJSON. Easy to customise."
 date: 2025-11-04
 author: Janne M. Korhonen
 license: CC-BY-SA

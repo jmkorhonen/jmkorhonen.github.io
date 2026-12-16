@@ -1,34 +1,27 @@
 ---
 title: Log
 description: "My logbook: news, websites and other things I have found interesting, by date."
-layout: single
+layout: archive
+permalink: /log/
 author_profile: false
 toc: true
-collection: log
-permalink: /log/
-author_profile: true
-toc: false
+toc_index: true
+toc_years: true
+toc_label: "Years"
 date: 2025-11-14
-last_update: 2025-11-14 Fri 14:01
-modified:
+last_update: 2026-12-16 Wed
 published: true
 ---
-My logbook: news, websites, and other things I've found interesting for one reason or another.
+My logbook: news, websites, and other things I've found interesting for one reason or another. Newest first.
 
 {% include base_path %}
-{% assign written_year = 'None' %}
-{% assign written_month = 'None' %}
 {% assign logs = site.log | sort: 'date' | reverse %}
+{% assign written_year = 'None' %}
 {% for post in logs %}
-	{% assign year = post.date | date: '%Y' %}
-	{% assign month = post.date | date: '%B' %}
-	{% if year != written_year %}
-# {{ year }}
-		{% assign written_year = year %}
-	{% endif %}
-	{% if month != written_month %}
-## {{ month }}
-		{% assign written_month = month %}
-	{% endif %}
-	{% include archive-log.html %}
+{% assign year = post.date | date: '%Y' %}
+{% if year != written_year %}
+<h2 id="{{ year | slugify }}" class="archive__subtitle">{{ year }}</h2>
+{% assign written_year = year %}
+{% endif %}
+{% include archive-single.html %}
 {% endfor %}
