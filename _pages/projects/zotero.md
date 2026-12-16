@@ -22,7 +22,7 @@ tags:
   - Tools
   - JavaScript
   - Projects
-last_update: 2026-12-15 Tue 16:29
+last_update: 2026-12-16 Wed 10:17
 modified:
 ---
 This page contains plugins and extensions for [Zotero reference manager](https://www.zotero.org/). All are developed for Zotero 10 and are CC-BY-SA 4.0 unless otherwise noted.
@@ -58,7 +58,7 @@ The translator was developed in December 2026 using six sample articles and thei
 
 ## DOI to URL (v0.1.1)
 
-**[Version 0.1.1](/files/zotero/zotero-doi-to-url-0.1.1-zotero10.xpi){: download="zotero-doi-to-url-0.1.1-zotero10.xpi"} | Zotero 10 plugin | Free and open-source**
+[Version 0.1.1](/files/zotero/zotero-doi-to-url-0.1.1-zotero10.xpi){: download="zotero-doi-to-url-0.1.1-zotero10.xpi"} | Zotero 10 plugin | Free and open-source
 
 SHA-256: `bb68b702831fb3c66ad3a748ac177326bccd4985680991750c68517d4d5bc72f`
 
@@ -100,7 +100,7 @@ This is an experimental, independently developed plugin, not affiliated with the
 
 ## Zotero File Exporter (v0.2.3)
 
-**[Version 0.2.3](/files/zotero/zotero-file-exporter-0.2.3-zotero10.xpi){: download="zotero-file-exporter-0.2.3-zotero10.xpi"} | Zotero 10 plugin | Free and open-source**
+[Version 0.2.3](/files/zotero/zotero-file-exporter-0.2.3-zotero10.xpi){: download="zotero-file-exporter-0.2.3-zotero10.xpi"} | Zotero 10 plugin | Free and open-source
 
 SHA-256: `a9419324e4e00749c47b4962c3b0a1685ac2316766d26de9157b41ab16082002`
 

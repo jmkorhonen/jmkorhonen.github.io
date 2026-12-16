@@ -90,9 +90,37 @@
               "icon": "lucide-file",
               "title": "index"
             }
+          },
+          {
+            "id": "cb246737d83f0f5d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "_pages/projects/MapEditor.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "MapEditor"
+            }
+          },
+          {
+            "id": "8e859bb7c2b7040e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "_pages/projects/zotero.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "zotero"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 7
       },
       {
         "id": "acbb94ec77013fbb",
@@ -104,12 +132,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_pages/projects.md",
+                "file": "_pages/projects/zotero.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "projects"
+              "title": "zotero"
             }
           }
         ]
@@ -263,22 +291,34 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6dcfdc3eaac17e01",
+  "active": "7bd35dbd7e1cc945",
   "lastOpenFiles": [
-    "_posts/2026/2026-09-24_kill_all_humans_and_then_what.md",
+    "images/archive/2020/02/imgur-2E0et.jpg",
+    "images/archive/2020/02/4dc99-wargames-quote-not-to-play.jpg",
+    "images/archive/2020/01/jos-yrittc384isimme-pelastaa-maailman2.png",
+    "images/archive/2020/01/jos-yrittc384isimme-pelastaa-maailman1.png",
+    "images/archive/2020/01/jos-yrittc384isimme-pelastaa-maailman.png",
+    "images/archive/2020/01/b-24_willow-run.jpg",
+    "images/archive/2020/01/834px-we_can_do_it_nara_535413_-_restoration_2.jpg",
+    "images/archive/2022/09/russian-industrial-mobilization-cannot-a-gdocs-548e38.png",
+    "images/archive/2022/09/russian-industrial-mobilization-cannot-a-gdocs-3799ee.png",
+    "images/archive/2022/09/pasted_image.png",
+    "images/archive/2022/08/image.png",
+    "images/archive/2020/02",
+    "images/archive/2020/01",
+    "images/archive/2022/09",
+    "images/archive/2022/08",
+    "images/archive/2022/05",
+    "images/archive/2022/04",
+    "images/archive/2021/09",
+    "images/archive/2021/05",
+    "images/archive/2019/05",
+    "images/archive/2018/09",
     "_posts/2026/2026-09-24-kill_all_humans_and_then_what.md",
-    "files/zotero/zotero-file-exporter-0.2.3-zotero10.xpi",
-    "files/zotero/zotero-doi-to-url-0.1.1-zotero10.xpi",
-    "files/zotero/updates-file-exporter.json",
-    "files/zotero/updates-doi-to-url.json",
-    "files/zotero/zotero-file-exporter-0.2.2-zotero10-rebuilt.xpi",
-    "files/zotero/zotero-doi-to-url-0.1.0-zotero10.xpi",
-    "files/zotero/Helsingin Sanomat.js",
-    "files/zotero",
-    "_pages/projects.md",
-    "files/publications/jannesguide_prototype_web.pdf",
-    "_pages/projects/zotero/Helsingin Sanomat.js",
+    "_pages/projects/MapEditor.md",
     "_pages/projects/zotero.md",
+    "_pages/projects.md",
+    "_posts/2026/2026-09-24_kill_all_humans_and_then_what.md",
     "_posts/2026/2026-02-25-vahva-eurooppa-voidaan-rakentaa-vain-hyvinvointivaltion-kestavalle-pohjalle.md",
     "_posts/2025/2025-12-23-is-finlands-prime-minister-going-to-abandon-ukraine-to-win-the-elections.md",
     "_posts/2025/2025-12-05-when-the-umbrella-starts-to-leak-securing-natos-eastern-flank-after-the-new-u-s-.md",
@@ -298,18 +338,6 @@
     "_posts/2022/2022-04-28-energiaitsenaisyyden-saavuttaminen-mita-se-vaatisi.md",
     "_posts/2022/2022-04-04-vallan-eriarvoisuus-vaikeuttaa-kestavyyskriisien-torjuntaa.md",
     "_posts/2022/2022-03-11-viisi-huomiota-suomen-nato-jasenyydesta.md",
-    "_posts/2022/2022-02-08-miksi-yksiloiden-rikastuminen-on-aina-jollain-tavalla-joltain-pois.md",
-    "_posts/2022/2022-01-13-energiaomavaraisuuslainasta-ratkaisu-maaseudun-autoiluun.md",
-    "_posts/2021/2021-11-02-mista-kryptovaluutoissa-ja-lohkoketjussa-on-kyse.md",
-    "images/1986_soviet_civil_defence__booklet_weapons_of_USA_space_shuttle.webp",
-    "images/GABM-SD-EEIO_framework_2025-12-08_Slide5_conceptualizing_GABM.PNG",
-    "images/GABM-SD-EEIO_framework_2025-12-08_Slide11_The_Coupling_Workflow.PNG",
-    "images/2025-12-01-Franklin-the-turtle-is-prosecuted-for-War-Crimes-and-Murder-on-the-High-Seas-Will-Stancil.jpg",
-    "images/2025-12-01-Franklin-the-turtle-learns-about-Laws-of-Armed-Conflict-Shashank-Joshi.jpg",
-    "images/2025-12-01-Franklin-the-turtle-learns-about-the-Peleus-Trial.jpg",
-    "images/2025-12-01-Franklin-the-turtle-learns-about-Laws-of-Armed-Conflict-(Shashank-Joshi).jpg",
-    "images/2025-12-01-Franklin-the-turtle-is-prosecuted-for-War-Crimes-and-Murder-on-the-High-Seas-(Will-Stancil).jpg",
-    "images/2025-12-01-Franklin-the-turtle-goes-to-the-Hague.jpg",
-    "images/2025-12-01 Franklin the turtle learns about Laws of Armed Conflict (Shashank Joshi).jpg"
+    "_posts/2022/2022-02-08-miksi-yksiloiden-rikastuminen-on-aina-jollain-tavalla-joltain-pois.md"
   ]
 }
