@@ -1,0 +1,12 @@
+{% comment %}
+  Related posts by shared tags. Each shared tag scores 1000 / (number of posts
+  with that tag), so rare tags count for more than broad ones. Ties go to the
+  newer post. Fills up with recent posts if fewer than four share a tag.
+{% endcomment %}{% assign rel_keys = "" | split: "" %}{% if page.tags.size > 0 %}{% for cand in site.posts %}{% if cand.url != page.url %}{% assign rel_score = 0 %}{% for t in page.tags %}{% if cand.tags contains t %}{% assign t_n = site.tags[t].size | default: 1 %}{% assign t_w = 1000 | divided_by: t_n %}{% assign rel_score = rel_score | plus: t_w %}{% endif %}{% endfor %}{% if rel_score > 0 %}{% assign rel_pad = rel_score | plus: 1000000 %}{% capture rel_key %}{{ rel_pad }}-{{ cand.date | date: "%Y%m%d%H%M" }}-{{ forloop.index0 }}{% endcapture %}{% assign rel_keys = rel_keys | push: rel_key %}{% endif %}{% endif %}{% endfor %}{% endif %}{% assign rel_keys = rel_keys | sort | reverse %}{% assign rel_shown = "" | split: "" %}{% for k in rel_keys limit: 4 %}{% assign k_idx = k | split: "-" | last | plus: 0 %}{% assign rel_post = site.posts[k_idx] %}{% assign rel_shown = rel_shown | push: rel_post.url %}{% endfor %}{% if rel_shown.size < 4 %}{% for cand in site.posts %}{% if rel_shown.size >= 4 %}{% break %}{% endif %}{% if cand.url != page.url %}{% unless rel_shown contains cand.url %}{% assign rel_shown = rel_shown | push: cand.url %}{% endunless %}{% endif %}{% endfor %}{% endif %}{% if rel_shown.size > 0 %}
+    <div class="page__related">
+      <h4 class="page__related-title">You may also enjoy</h4>
+      <div class="grid__wrapper">
+        {% for u in rel_shown %}{% for post in site.posts %}{% if post.url == u %}{% include archive-single.html type="grid" %}{% break %}{% endif %}{% endfor %}{% endfor %}
+      </div>
+    </div>
+{% endif %}
