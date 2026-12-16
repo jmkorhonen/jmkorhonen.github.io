@@ -1,5 +1,6 @@
 ---
 title: "Finnish Ecomodernists marching for climate solutions"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2015

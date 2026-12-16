@@ -1,5 +1,6 @@
 ---
 title: "Olenko poliittinen tutkija?"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2019

@@ -1,5 +1,6 @@
 ---
 title: "My professional opinion as a blockchain researcher: I don't see the point (yet)"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

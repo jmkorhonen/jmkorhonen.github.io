@@ -1,5 +1,6 @@
 ---
 title: "Jos vaikka haluaisimme pelastaa maailman: PLAN B"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2019

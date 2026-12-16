@@ -1,5 +1,6 @@
 ---
 title: "19.5.2022 - Bitcoin, Tether, Beanstalk"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2022

@@ -1,5 +1,6 @@
 ---
 title: "Elokapinasta ja aktivismista: mitä tutkimus sanoo?"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2021

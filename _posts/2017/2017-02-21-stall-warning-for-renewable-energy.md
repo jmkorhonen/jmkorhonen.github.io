@@ -1,5 +1,6 @@
 ---
 title: "Stall warning for renewable energy?"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

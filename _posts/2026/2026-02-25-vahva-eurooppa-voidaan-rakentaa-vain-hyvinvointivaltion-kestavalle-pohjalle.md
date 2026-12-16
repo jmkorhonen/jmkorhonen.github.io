@@ -1,5 +1,6 @@
 ---
 title: "Vahva Eurooppa voidaan rakentaa vain hyvinvointivaltion kestävälle pohjalle"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2026

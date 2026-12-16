@@ -1,5 +1,6 @@
 ---
 title: "Suoraan Twitteristä: näin eriarvoisuus toimii tuhokehityksen moottorina"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

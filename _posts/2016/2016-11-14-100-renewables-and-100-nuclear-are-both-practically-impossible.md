@@ -1,5 +1,6 @@
 ---
 title: "100% renewables and 100% nuclear are both practically impossible"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2016

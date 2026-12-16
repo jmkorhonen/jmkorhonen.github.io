@@ -1,5 +1,6 @@
 ---
 title: "What does research say about the safety of nuclear power?"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

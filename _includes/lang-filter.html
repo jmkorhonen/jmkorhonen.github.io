@@ -1,0 +1,43 @@
+<nav class="lang-filter" aria-label="Language / Kieli" hidden>
+  <span class="lang-filter__label">Show / Näytä:</span>
+  <button type="button" data-filter="all" aria-pressed="true">All / Kaikki <span class="lang-filter__count"></span></button>
+  <button type="button" data-filter="fi" lang="fi" aria-pressed="false">Suomeksi <span class="lang-filter__count"></span></button>
+  <button type="button" data-filter="en" aria-pressed="false">In English <span class="lang-filter__count"></span></button>
+</nav>
+<script>
+(function () {
+  var nav = document.currentScript.previousElementSibling;
+  var root = nav.parentNode;
+  var items = Array.prototype.slice.call(root.querySelectorAll('.list__item[data-lang], .grid__item[data-lang]'));
+  if (!items.length) return;
+  var buttons = Array.prototype.slice.call(nav.querySelectorAll('button'));
+  var headings = Array.prototype.slice.call(root.querySelectorAll('.archive__subtitle'));
+  buttons.forEach(function (b) {
+    var f = b.getAttribute('data-filter');
+    var n = f === 'all' ? items.length : items.filter(function (i) { return i.getAttribute('data-lang') === f; }).length;
+    b.querySelector('.lang-filter__count').textContent = '(' + n + ')';
+  });
+  function apply(f, push) {
+    items.forEach(function (i) { i.hidden = !(f === 'all' || i.getAttribute('data-lang') === f); });
+    // Hide year headings with nothing visible under them
+    headings.forEach(function (h) {
+      var el = h.nextElementSibling, any = false;
+      while (el && !el.classList.contains('archive__subtitle')) {
+        if (el.hasAttribute('data-lang') && !el.hidden) { any = true; break; }
+        el = el.nextElementSibling;
+      }
+      h.hidden = !any;
+    });
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-filter') === f)); });
+    if (push && window.history && history.replaceState) {
+      var u = new URL(window.location.href);
+      if (f === 'all') u.searchParams.delete('lang'); else u.searchParams.set('lang', f);
+      history.replaceState(null, '', u);
+    }
+  }
+  buttons.forEach(function (b) { b.addEventListener('click', function () { apply(b.getAttribute('data-filter'), true); }); });
+  var start = new URLSearchParams(window.location.search).get('lang');
+  apply(start === 'fi' || start === 'en' ? start : 'all', false);
+  nav.hidden = false;
+})();
+</script>

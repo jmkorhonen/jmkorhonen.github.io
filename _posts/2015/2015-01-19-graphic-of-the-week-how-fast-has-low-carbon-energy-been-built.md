@@ -1,5 +1,6 @@
 ---
 title: "Graphic of the Week: How fast has low-carbon energy been built?"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2015

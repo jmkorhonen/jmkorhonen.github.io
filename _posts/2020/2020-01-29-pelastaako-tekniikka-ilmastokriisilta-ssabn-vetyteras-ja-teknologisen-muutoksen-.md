@@ -1,5 +1,6 @@
 ---
 title: "Pelastaako tekniikka ilmastokriisiltä? SSAB:n vetyteräs ja teknologisen muutoksen logiikka"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

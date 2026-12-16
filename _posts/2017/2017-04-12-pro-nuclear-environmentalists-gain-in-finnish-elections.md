@@ -1,5 +1,6 @@
 ---
 title: "Pro-nuclear environmentalists gain in Finnish elections"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

@@ -1,5 +1,6 @@
 ---
 title: "Tšernobylin ydinonnettomuus – Mitä tapahtui 26.4.1986?"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

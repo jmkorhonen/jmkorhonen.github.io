@@ -1,5 +1,6 @@
 ---
 title: Space system “Shuttle,” part of USA’s nuclear attack arsenal?
+lang: en
 date: 2013-11-18 Mon 17:49
 author: Janne M. Korhonen
 license: Copyright

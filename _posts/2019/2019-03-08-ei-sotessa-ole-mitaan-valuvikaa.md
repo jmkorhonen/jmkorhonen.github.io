@@ -1,5 +1,6 @@
 ---
 title: "Ei sotessa ole mitään valuvikaa"
+lang: fi
 description: "Valimotekninen fiktio soteuudistuksesta: monimutkainen sote-malline, kiireinen insinööri ja valu, joka ei mahdu valukehään."
 author: Janne M. Korhonen
 license: Copyright

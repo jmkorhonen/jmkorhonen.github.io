@@ -1,5 +1,6 @@
 ---
 title: "Miksi kannatan lähes kaikkia päästövähennyskeinoja - yhdessä kuvassa"
+lang: fi
 description: "Miksi kannatan lähes kaikkia päästövähennyskeinoja, yhdessä kuvassa: nopeimmat päästövähennykset on tähän mennessä saavutettu rakentamalla ydinvoimaa."
 author: Janne M. Korhonen
 license: Copyright

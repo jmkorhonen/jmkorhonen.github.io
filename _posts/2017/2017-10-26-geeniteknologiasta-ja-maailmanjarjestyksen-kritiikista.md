@@ -1,5 +1,6 @@
 ---
 title: "Geeniteknologiasta ja maailmanjärjestyksen kritiikistä"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

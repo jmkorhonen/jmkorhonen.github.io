@@ -1,5 +1,6 @@
 ---
 title: "Toivomukseni tolkun ihmisille 6.12.2017"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

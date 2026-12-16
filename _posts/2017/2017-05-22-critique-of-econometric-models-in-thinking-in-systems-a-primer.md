@@ -1,5 +1,6 @@
 ---
 title: "Critique of econometric models in Thinking in Systems: a Primer"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

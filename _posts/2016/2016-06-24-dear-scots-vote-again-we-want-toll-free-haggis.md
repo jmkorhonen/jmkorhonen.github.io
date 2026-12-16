@@ -1,5 +1,6 @@
 ---
 title: "Dear Scots; vote again, we want toll-free haggis"
+lang: en
 description: "A one-picture post addressed to Scottish voters, published the day after the 2016 Brexit referendum."
 author: Janne M. Korhonen
 license: Copyright

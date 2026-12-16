@@ -1,5 +1,6 @@
 ---
 title: "Yhteinen kartta Suomen tulevaisuuteen? Hiski Haukkala (2020), Suuren pelin paluu"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

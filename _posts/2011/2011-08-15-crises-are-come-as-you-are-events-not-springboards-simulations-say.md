@@ -1,5 +1,6 @@
 ---
 title: "Crises are \"come as you are\" events, not springboards, simulations say"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2011

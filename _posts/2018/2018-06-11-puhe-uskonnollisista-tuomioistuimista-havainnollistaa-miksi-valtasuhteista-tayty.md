@@ -1,5 +1,6 @@
 ---
 title: "Ehdotukset uskonnollisesta tapaoikeudesta havainnollistavat, miksi valtasuhteista täytyy puhua"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

@@ -1,5 +1,6 @@
 ---
 title: "Horton (2023): Large Language Models as Simulated Economic Agents"
+lang: en
 author: Janne M. Korhonen
 license: CC-BY-SA
 copyright_year: 2025

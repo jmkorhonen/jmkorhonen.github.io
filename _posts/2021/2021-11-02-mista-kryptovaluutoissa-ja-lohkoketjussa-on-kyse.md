@@ -1,5 +1,6 @@
 ---
 title: "Mistä kryptovaluutoissa ja lohkoketjussa on kyse"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2021

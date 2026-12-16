@@ -1,5 +1,6 @@
 ---
 title: "Minority report - for now? Finnish Green candidates call for nuclear power"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

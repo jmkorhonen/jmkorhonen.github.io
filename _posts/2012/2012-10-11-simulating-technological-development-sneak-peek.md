@@ -1,5 +1,6 @@
 ---
 title: "Simulating technological development: sneak peek!"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2012

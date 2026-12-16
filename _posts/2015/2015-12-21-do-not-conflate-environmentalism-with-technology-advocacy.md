@@ -1,5 +1,6 @@
 ---
 title: "Do not conflate environmentalism with technology advocacy: a response to the Ecologist"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2015

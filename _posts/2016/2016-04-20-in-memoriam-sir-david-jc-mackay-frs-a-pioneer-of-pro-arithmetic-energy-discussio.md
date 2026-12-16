@@ -1,5 +1,6 @@
 ---
 title: "In Memoriam: Sir David JC MacKay FRS, a pioneer of pro-arithmetic energy discussion"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2016

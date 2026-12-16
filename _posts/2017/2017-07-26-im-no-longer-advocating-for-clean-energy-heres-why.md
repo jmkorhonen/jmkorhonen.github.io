@@ -1,5 +1,6 @@
 ---
 title: "I'm no longer advocating for clean energy; here's why."
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

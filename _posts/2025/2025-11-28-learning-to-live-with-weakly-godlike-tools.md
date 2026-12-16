@@ -1,5 +1,6 @@
 ---
 title: "Learning to live with weakly godlike tools"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2025

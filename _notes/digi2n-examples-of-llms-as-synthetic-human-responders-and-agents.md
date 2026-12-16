@@ -1,5 +1,6 @@
 ---
 title: "Notes: Examples of LLMs as Synthetic Human Responders and Agents"
+lang: en
 date: 2025-10-29 Wed 17:56
 author: Janne M. Korhonen
 license: CC-BY-SA

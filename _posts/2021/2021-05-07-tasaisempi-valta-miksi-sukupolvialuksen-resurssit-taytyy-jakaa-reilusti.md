@@ -1,5 +1,6 @@
 ---
 title: "Tasaisempi valta: miksi sukupolvialuksen resurssit täytyy jakaa reilusti"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2021

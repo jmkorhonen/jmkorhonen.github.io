@@ -1,5 +1,6 @@
 ---
 title: "Venäjä ei kykene merkittävään teollisuuden liikekannallepanoon"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2022

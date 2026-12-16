@@ -1,5 +1,6 @@
 ---
 title: "Mielipide: Malmiesiintymiä ei ole pakko luovuttaa sijoittajille"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

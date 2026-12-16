@@ -1,5 +1,6 @@
 ---
 title: "Energiaitsenäisyyden saavuttaminen: mitä se vaatisi?"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2022

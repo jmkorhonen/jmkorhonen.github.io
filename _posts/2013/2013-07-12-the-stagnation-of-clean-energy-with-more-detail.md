@@ -1,5 +1,6 @@
 ---
 title: "The stagnation of clean energy, with more detail"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2013

@@ -1,5 +1,6 @@
 ---
 title: "What if we really tried to save our civilization? An introduction to Plan B"
+lang: en
 date: 2020-01-09 Thu 16:13
 author: Janne M. Korhonen
 license: Copyright

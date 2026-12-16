@@ -1,5 +1,6 @@
 ---
 title: "Ympäristökriisiä ei voi ratkaista, jos mikään ei muutu"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2019

@@ -1,5 +1,6 @@
 ---
 title: "Talousviisaus ei ole neutraalia"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

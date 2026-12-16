@@ -1,5 +1,6 @@
 ---
 title: "\"Graph\" of the Week: What happens if nuclear waste repository leaks?"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2013

@@ -1,5 +1,6 @@
 ---
 title: "Kurdit puolustavat sivilisaatiota. Miksi sivilisaatio ei puolusta kurdeja?"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

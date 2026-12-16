@@ -1,5 +1,6 @@
 ---
 title: 'Book review: McAfee (2019), More from Less'
+lang: en
 date: 2019-11-15 Fri 11:44
 author: Janne M. Korhonen
 license: Copyright

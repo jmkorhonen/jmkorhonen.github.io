@@ -1,5 +1,6 @@
 ---
 title: "Necessity is the mother of inventors (my PhD lecture, 12.12.2017)"
+lang: en
 date: 2017-12-15 Fri 12:39
 author: Janne M. Korhonen
 license: Copyright

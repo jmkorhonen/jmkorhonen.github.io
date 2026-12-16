@@ -1,5 +1,6 @@
 ---
 title: "Aseostot Israelista on arvioitava uudelleen huoltovarmuuden näkökulmasta"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2022

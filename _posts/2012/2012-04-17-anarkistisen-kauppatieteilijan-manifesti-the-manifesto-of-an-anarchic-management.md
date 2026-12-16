@@ -1,5 +1,6 @@
 ---
 title: "Anarkistisen kauppatieteilijän manifesti (The Manifesto of an Anarchic Management Scholar)"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2012

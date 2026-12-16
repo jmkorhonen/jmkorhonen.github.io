@@ -1,5 +1,6 @@
 ---
 title: "Mutually Assured Economic Destruction: the strongest weapon in the arsenal of the masses"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

@@ -1,5 +1,6 @@
 ---
 title: "Meidän on opeteltava elämään ilman talouskasvua"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2019

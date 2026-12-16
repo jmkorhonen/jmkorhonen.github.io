@@ -1,5 +1,6 @@
 ---
 title: "What the Finnish municipal elections tell, and don't tell, about nuclear power?"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

@@ -1,5 +1,6 @@
 ---
 title: "Miksi osaamme ennustaa ilmaston, mutta emme säätä tai talouskriisejä?"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2019

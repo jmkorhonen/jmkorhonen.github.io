@@ -1,5 +1,6 @@
 ---
 title: "Flesh may be weak. Savotta is strong."
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

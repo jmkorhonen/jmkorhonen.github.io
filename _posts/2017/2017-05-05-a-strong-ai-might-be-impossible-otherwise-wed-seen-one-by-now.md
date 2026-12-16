@@ -1,5 +1,6 @@
 ---
 title: "A \"strong\" AI might be impossible - otherwise we'd seen one by now"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

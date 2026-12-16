@@ -1,5 +1,6 @@
 ---
 title: "OSWC 2012: Big Data Is So 2011, It's Broad Data Now"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2012

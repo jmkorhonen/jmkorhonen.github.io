@@ -1,5 +1,6 @@
 ---
 title: "Circular Economy: indicators and measurements"
+lang: en
 date: 2025-11-28 Fri 11:36
 permalink: /notes/CE-circular-economy-indicators-and-measurements/
 perma_id: id202511281136

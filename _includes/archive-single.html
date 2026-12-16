@@ -12,8 +12,8 @@
   {% assign title = post.title %}
 {% endif %}
 
-<div class="{{ include.type | default: "list" }}__item">
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+<div class="{{ include.type | default: "list" }}__item"{% if post.lang %} data-lang="{{ post.lang }}"{% endif %}>
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork"{% if post.lang %} lang="{{ post.lang }}"{% endif %}>
     {% if include.type == "grid" and teaser %}
       <div class="archive__item-teaser">
         <img src=
@@ -32,6 +32,7 @@
       {% else %}
         <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
       {% endif %}
+      {% if post.lang %}<abbr class="lang-label" lang="en" title="{% if post.lang == "fi" %}In Finnish / suomeksi{% else %}In English{% endif %}">{{ post.lang | upcase }}</abbr>{% endif %}
     </h2>
     
     {% if post.read_time %}

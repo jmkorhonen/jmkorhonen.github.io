@@ -1,5 +1,6 @@
 ---
 title: "Justifying liberalism and socialism without God (a commentary to Yuval Harari's \"Sapiens\")"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2016

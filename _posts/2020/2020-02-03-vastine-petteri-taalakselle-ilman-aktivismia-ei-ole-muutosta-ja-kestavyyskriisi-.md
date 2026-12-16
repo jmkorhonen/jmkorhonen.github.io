@@ -1,5 +1,6 @@
 ---
 title: "Vastine Petteri Taalakselle: ilman aktivismia ei ole muutosta, ja kestävyyskriisi on ilmastokriisiä laajempi ilmiö"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

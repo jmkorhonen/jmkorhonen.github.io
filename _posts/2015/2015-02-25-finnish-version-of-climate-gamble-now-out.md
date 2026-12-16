@@ -1,5 +1,6 @@
 ---
 title: "Finnish version of \"Climate Gamble\" now out!"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2015

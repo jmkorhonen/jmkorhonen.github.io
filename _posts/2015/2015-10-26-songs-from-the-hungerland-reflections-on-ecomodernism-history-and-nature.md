@@ -1,5 +1,6 @@
 ---
 title: "Songs from the Hungerland: reflections on Ecomodernism, history, and Nature"
+lang: en
 description: "A reply to The Guardian on ecomodernism: how Finland's forests and wildlife recovered once surplus energy freed most people from working the land."
 author: Janne M. Korhonen
 license: Copyright

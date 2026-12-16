@@ -1,5 +1,6 @@
 ---
 title: "Mark Lynas' \"Nuclear 2.0:\" The case for a Grand Alliance of Low Carbon"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2013

@@ -1,5 +1,6 @@
 ---
 title: "Suomettuminen 2.0 tuli taloon"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2022

@@ -1,5 +1,6 @@
 ---
 title: "When the umbrella starts to leak: Securing NATO's Eastern Flank after the new U.S. security strategy"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2025

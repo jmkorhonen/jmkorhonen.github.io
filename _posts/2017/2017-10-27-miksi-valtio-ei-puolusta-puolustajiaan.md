@@ -1,5 +1,6 @@
 ---
 title: "Miksi valtio ei puolusta puolustajiaan?"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

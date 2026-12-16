@@ -1,5 +1,6 @@
 ---
 title: "20.5.2022 Friday - On extinction risk, commons risk, \"natural disasters\""
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2022

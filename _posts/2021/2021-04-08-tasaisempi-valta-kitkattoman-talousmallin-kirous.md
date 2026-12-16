@@ -1,5 +1,6 @@
 ---
 title: "Tasaisempi valta: kitkattoman talousmallin kirous"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2021

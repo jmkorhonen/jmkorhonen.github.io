@@ -1,5 +1,6 @@
 ---
 title: "Graphic of the Week: Having too much and too little renewables - at the same time"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2014

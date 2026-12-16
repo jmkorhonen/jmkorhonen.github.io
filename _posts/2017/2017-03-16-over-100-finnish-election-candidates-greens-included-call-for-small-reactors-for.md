@@ -1,5 +1,6 @@
 ---
 title: "Over 100 Finnish election candidates - Greens included - call for small reactors for district heating"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

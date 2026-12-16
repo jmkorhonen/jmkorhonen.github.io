@@ -1,5 +1,6 @@
 ---
 title: "Mitä bitcoineihin (ja muihin kryptovaluuttoihin) sijoittavan kannattaa tietää"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

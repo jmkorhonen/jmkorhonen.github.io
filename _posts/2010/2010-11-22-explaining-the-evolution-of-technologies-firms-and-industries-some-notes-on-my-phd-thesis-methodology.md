@@ -1,5 +1,6 @@
 ---
 title: Explaining the evolution of technologies, firms, and industries
+lang: en
 date: 2010-11-22 Mon 12:31
 permalink: /posts/2010/2010-11-22-explaining-the-evolution-of-technologies-firms-and-industries-some-notes-on-my-phd-thesis-methodology/
 perma_id: id202512231314

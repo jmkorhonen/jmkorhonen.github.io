@@ -1,5 +1,6 @@
 ---
 title: "Solidarity matters: why Finland joined Nazis, and lessons for democracies today"
+lang: en
 date: 2023-02-06 Mon 12:51
 permalink: /posts/2023/2023-02-06-why-finland-joined-nazis-and-why-democracy-requires-solidarity/
 perma_id: id202302061251

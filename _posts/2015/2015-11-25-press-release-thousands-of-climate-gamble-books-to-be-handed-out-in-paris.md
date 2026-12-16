@@ -1,5 +1,6 @@
 ---
 title: "Press release: Thousands of Climate Gamble books to be handed out in Paris"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2015

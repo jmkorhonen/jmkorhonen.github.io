@@ -1,5 +1,6 @@
 ---
 title: "Is Finland's prime minister going to abandon Ukraine to win the elections?"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2025

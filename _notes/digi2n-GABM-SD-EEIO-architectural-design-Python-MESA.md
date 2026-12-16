@@ -1,5 +1,6 @@
 ---
 title: Architectural design of a GABM/SD+EEIO model in Python Mesa
+lang: en
 date: 2025-12-12 Fri 13:24
 permalink: /notes/digi2n-GABM-SD-EEIO-architectural-design-Python-MESA/
 perma_id: id202512121324

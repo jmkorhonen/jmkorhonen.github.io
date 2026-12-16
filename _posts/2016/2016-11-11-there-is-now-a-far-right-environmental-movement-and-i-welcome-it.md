@@ -1,5 +1,6 @@
 ---
 title: "There is now a far-right environmental movement, and I welcome it"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2016

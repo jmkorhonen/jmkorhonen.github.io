@@ -1,5 +1,6 @@
 ---
 title: "Kommentti raporttiin Lohkoketjuteknologia - Luottamuksen koodi hajautuneessa yhteiskunnassa"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

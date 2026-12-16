@@ -1,5 +1,6 @@
 ---
 title: "Graphic of the Week: Estimates of world energy consumption to 2100, and renewables generation to 2050"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2014

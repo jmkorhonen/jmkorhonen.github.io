@@ -1,5 +1,6 @@
 ---
 title: "Miksi voitontavoittelu sopii paremmin teollisuuteen kuin terveyspalveluihin? Talousteoreettinen vastine Juhana Vartiaiselle"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

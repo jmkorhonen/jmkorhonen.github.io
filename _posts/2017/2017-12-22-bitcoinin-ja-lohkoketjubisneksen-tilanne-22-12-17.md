@@ -1,5 +1,6 @@
 ---
 title: "Bitcoinin ja lohkoketjubisneksen tilanne, 22.12.17"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

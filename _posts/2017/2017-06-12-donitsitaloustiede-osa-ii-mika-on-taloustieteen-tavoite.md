@@ -1,5 +1,6 @@
 ---
 title: "Donitsitaloustiede, osa 2/8: Mikä on taloustieteen tavoite?"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

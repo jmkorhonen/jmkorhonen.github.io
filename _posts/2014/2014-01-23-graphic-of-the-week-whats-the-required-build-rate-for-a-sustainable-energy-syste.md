@@ -1,5 +1,6 @@
 ---
 title: "Graphic of the Week: What's the required build rate for a sustainable energy system?"
+lang: en
 description: "How much capacity can 1 GW of new power plants a year ultimately sustain? A NetLogo simulation shows why plant lifetime matters so much."
 author: Janne M. Korhonen
 license: Copyright

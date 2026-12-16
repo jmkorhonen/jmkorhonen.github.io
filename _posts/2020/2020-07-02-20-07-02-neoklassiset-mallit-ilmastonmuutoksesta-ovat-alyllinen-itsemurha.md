@@ -1,5 +1,6 @@
 ---
 title: "20-07-02 Neoklassiset mallit ilmastonmuutoksesta ovat älyllinen itsemurha"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

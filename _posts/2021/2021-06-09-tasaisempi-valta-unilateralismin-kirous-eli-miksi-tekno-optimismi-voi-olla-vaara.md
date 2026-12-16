@@ -1,5 +1,6 @@
 ---
 title: "Tasaisempi valta: Unilateralismin kirous, eli miksi tekno-optimismi voi olla vaarallista (ja vaatii reilumpaa jakoa)"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2021

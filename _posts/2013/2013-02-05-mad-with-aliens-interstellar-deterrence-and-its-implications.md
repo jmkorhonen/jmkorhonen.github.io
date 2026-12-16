@@ -1,5 +1,6 @@
 ---
 title: "MAD with Aliens? Interstellar deterrence and its implications"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2013

@@ -1,5 +1,6 @@
 ---
 title: "Shares of electricity generation in four countries"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2012

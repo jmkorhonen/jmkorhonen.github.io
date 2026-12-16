@@ -1,5 +1,6 @@
 ---
 title: "Graphic of the Week: How to reduce emissions fast enough?"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2013

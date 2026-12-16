@@ -1,5 +1,6 @@
 ---
 title: "Kirja-arvostelu x 3: Ihmiskunnan energiakriisi, Valomerkki, Suomi öljyn jälkeen"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2013

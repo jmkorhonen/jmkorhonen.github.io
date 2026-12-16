@@ -1,5 +1,6 @@
 ---
 title: "Why we don't have the luxury of saying no to low-carbon energy, in one chart"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2016

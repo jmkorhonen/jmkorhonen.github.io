@@ -1,5 +1,6 @@
 ---
 title: "Climate shouldn't be used as a political sledgehammer"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

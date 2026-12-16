@@ -1,5 +1,6 @@
 ---
 title: "Miksi palveluiden kilpailuttaminen on vaarallista"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

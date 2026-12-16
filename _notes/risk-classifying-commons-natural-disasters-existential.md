@@ -1,5 +1,6 @@
 ---
 title: On extinction risk, commons risk, and "natural" disasters
+lang: en
 date: 2022-05-22 Fri 11:53
 author: Janne M. Korhonen
 license: CC-BY-SA

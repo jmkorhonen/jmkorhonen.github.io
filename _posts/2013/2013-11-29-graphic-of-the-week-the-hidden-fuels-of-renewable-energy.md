@@ -1,5 +1,6 @@
 ---
 title: "Graphic of the Week: The hidden \"fuels\" of renewable energy"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2013

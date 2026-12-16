@@ -1,5 +1,6 @@
 ---
 title: "Meidän täytyy miettiä, millainen olisi kestävä yhteiskunta"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

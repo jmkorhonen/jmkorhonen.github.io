@@ -1,5 +1,6 @@
 ---
 title: "Voitteko muuttaa työpaikkanne yleishyödylliseen tuotantoon?"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

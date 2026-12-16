@@ -1,5 +1,6 @@
 ---
 title: Why Sustainable Societies Must Be Democratic
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2025

@@ -1,5 +1,6 @@
 ---
 title: "Miksi yksilöiden rikastuminen on aina jollain tavalla joltain pois?"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2022

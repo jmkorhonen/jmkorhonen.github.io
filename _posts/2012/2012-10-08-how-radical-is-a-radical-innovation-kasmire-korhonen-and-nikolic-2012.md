@@ -1,5 +1,6 @@
 ---
 title: "\"How Radical is a Radical Innovation?\" Kasmire, Korhonen and Nikolic (2012)"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2012

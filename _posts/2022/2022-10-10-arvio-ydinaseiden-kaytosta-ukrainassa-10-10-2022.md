@@ -1,5 +1,6 @@
 ---
 title: "Arvio ydinaseiden käytöstä Ukrainassa, 10.10.2022"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2022

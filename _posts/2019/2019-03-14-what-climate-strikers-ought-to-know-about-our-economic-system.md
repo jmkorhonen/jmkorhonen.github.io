@@ -1,5 +1,6 @@
 ---
 title: "What climate strikers ought to know about our economic system"
+lang: en
 description: "An open letter to climate strikers: why humanity has done next to nothing about climate change, and how our fossil-fuelled economic system explains it."
 author: Janne M. Korhonen
 license: Copyright

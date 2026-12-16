@@ -1,5 +1,6 @@
 ---
 title: "Mihin kapitalismi kuolee"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

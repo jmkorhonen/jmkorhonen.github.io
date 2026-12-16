@@ -1,5 +1,6 @@
 ---
 title: "Of nuclear weapons, nuclear threats, and nuclear-free world"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2011

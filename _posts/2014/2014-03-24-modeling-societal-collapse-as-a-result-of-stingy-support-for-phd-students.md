@@ -1,5 +1,6 @@
 ---
 title: "Modeling Societal Collapse as a Result of Stingy Support for PhD Students"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2014

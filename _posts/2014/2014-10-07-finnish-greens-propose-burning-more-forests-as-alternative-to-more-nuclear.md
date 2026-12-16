@@ -1,5 +1,6 @@
 ---
 title: "Finnish Greens propose burning more forests as alternative to more nuclear"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2014

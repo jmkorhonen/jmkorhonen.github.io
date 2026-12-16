@@ -1,5 +1,6 @@
 ---
 title: "Power and the (European) anti-nuclear power movement"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

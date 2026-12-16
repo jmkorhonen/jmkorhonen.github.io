@@ -1,5 +1,6 @@
 ---
 title: "Lista maailman toiseksi pahimpaan talouskriisiin (2008) eniten vastuullisten saamista rangaistuksista"
+lang: fi
 description: "Täydellinen lista vuoden 2008 talouskriisistä eniten vastuussa olleiden saamista rangaistuksista. Lista on lyhyt."
 author: Janne M. Korhonen
 license: Copyright

@@ -1,5 +1,6 @@
 ---
 title: "Practical policies for transition towards post-capitalist, post-scarcity society"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

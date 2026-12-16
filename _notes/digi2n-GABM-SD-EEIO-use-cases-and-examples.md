@@ -1,5 +1,6 @@
 ---
 title: Use cases for GABM/SD+EEIO in Circular Economy market analysis
+lang: en
 date: 2025-12-12 Fri 13:08
 permalink: /notes/digi2n-GABM-SD-EEIO-use-cases-and-examples/
 perma_id: id202512121308

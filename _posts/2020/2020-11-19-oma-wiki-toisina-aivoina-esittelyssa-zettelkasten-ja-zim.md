@@ -1,5 +1,6 @@
 ---
 title: "Oma wiki toisina aivoina - esittelyssä Zettelkasten ja Zim"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

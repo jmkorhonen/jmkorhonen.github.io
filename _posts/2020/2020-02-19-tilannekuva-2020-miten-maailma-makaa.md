@@ -1,5 +1,6 @@
 ---
 title: "Tilannekuva 2020: miten maailma makaa?"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

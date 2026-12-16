@@ -1,5 +1,6 @@
 ---
 title: "Bitcoin is not a good fit for renewable energy. Here's why."
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

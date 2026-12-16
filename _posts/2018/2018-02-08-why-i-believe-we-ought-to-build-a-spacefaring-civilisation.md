@@ -1,5 +1,6 @@
 ---
 title: "Why I believe we ought to build a spacefaring civilisation"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

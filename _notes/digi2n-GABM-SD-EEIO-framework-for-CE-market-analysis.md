@@ -1,5 +1,6 @@
 ---
 title: Generative Agent Based Modelling + System Dynamics + Environmentally Extended Input Output model framework for Circular Economy Market Analysis
+lang: en
 date: 2025-12-08 Mon 13:18
 permalink: /notes/digi2n-GABM-SD-EEIO-framework-for-CE-market-analysis/
 perma_id: id202512081318

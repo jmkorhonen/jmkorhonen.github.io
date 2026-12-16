@@ -1,5 +1,6 @@
 ---
 title: "Ultima ratio ja Operaatio Punainen kettu"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2021

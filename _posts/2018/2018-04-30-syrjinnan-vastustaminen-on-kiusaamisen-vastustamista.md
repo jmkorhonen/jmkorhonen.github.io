@@ -1,5 +1,6 @@
 ---
 title: "Syrjinnän vastustaminen on kiusaamisen vastustamista"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

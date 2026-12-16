@@ -1,5 +1,6 @@
 ---
 title: "The problem is, islands is what we have now - some thoughts on Stewart Brand's essay \"Rethinking Extinction\""
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2016

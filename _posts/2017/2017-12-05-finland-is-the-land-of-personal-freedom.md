@@ -1,5 +1,6 @@
 ---
 title: Finland is the land of personal freedom, and that's why I love it
+lang: en
 date: 2017-12-05 Tue 14:57
 permalink: /posts/2017/2017-12-05-finland-is-the-land-of-personal-freedom/
 perma_id: id201712051457

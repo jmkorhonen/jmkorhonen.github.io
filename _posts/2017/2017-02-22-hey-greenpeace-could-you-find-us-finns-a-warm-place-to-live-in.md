@@ -1,5 +1,6 @@
 ---
 title: "Hey Greenpeace, could you find us Finns a warm place to live in?"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

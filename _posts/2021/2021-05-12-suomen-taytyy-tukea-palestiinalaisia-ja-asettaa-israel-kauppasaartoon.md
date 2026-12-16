@@ -1,5 +1,6 @@
 ---
 title: "Suomen täytyy tukea palestiinalaisia ja asettaa Israel kauppasaartoon"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2021

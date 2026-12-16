@@ -1,5 +1,6 @@
 ---
 title: "Electricity generation statistics: this time with five countries :)"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2012

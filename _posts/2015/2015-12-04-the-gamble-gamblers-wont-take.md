@@ -1,5 +1,6 @@
 ---
 title: "The gamble gamblers won’t take"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2015

@@ -1,5 +1,6 @@
 ---
 title: "Janne M. Korhosen kirjoituksia"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2015

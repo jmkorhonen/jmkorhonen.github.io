@@ -1,5 +1,6 @@
 ---
 title: "Kuukauden kirjat: Tammikuu 2018"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

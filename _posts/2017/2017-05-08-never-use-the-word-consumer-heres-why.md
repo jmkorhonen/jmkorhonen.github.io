@@ -1,5 +1,6 @@
 ---
 title: "Never use the word \"consumer\". Here's why."
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

@@ -1,5 +1,6 @@
 ---
 title: Minimum Viable Product demo of GABM/SD model - 15 Dec 2025 version
+lang: en
 date: 2025-12-15 Mon 15:06
 permalink: /notes/digi2n-GABM-MVP-demo-structure-2025-12-15/
 perma_id: id202512151506

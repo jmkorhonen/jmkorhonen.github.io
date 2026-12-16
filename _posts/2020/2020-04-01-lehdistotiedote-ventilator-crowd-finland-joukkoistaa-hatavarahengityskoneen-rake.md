@@ -1,5 +1,6 @@
 ---
 title: "Lehdistötiedote: Ventilator Crowd Finland joukkoistaa hätävarahengityskoneen rakentamisen"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

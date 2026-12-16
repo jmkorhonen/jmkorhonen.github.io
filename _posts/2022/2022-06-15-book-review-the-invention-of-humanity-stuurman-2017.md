@@ -1,5 +1,6 @@
 ---
 title: "Book review: The Invention of Humanity (Stuurman 2017)"
+lang: en
 date: 2022-06-15 Wed 13:08
 author: Janne M. Korhonen
 license: Copyright

@@ -1,5 +1,6 @@
 ---
 title: "Tekoäly tietää pian tarkasti, miten sinuun vaikutetaan"
+lang: fi
 description: "HS:n mielipidekirjoitus 2018: tekoäly tehostaa mielipiteiden manipulointia, ja siksi kestävä yhteiskunta edellyttää myös taloudellista demokratiaa."
 author: Janne M. Korhonen
 license: Copyright

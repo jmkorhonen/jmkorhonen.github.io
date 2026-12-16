@@ -1,5 +1,6 @@
 ---
 title: 'Russian industrial mobilization cannot alter the outcome of the war'
+lang: en
 date: 2022-09-21 Wed 14:44
 author: Janne M. Korhonen
 license: Copyright

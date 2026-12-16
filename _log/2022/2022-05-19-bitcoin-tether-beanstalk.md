@@ -1,5 +1,6 @@
 ---
 title: 2022-05-19 On Bitcoin, Tether, and Beanstalk
+lang: en
 date: 2022-05-19 Thu 07:39
 author: Janne M. Korhonen
 license: CC-BY-SA

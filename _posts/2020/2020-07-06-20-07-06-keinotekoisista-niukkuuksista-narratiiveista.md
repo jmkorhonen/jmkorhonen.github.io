@@ -1,5 +1,6 @@
 ---
 title: "20-07-06 Keinotekoisista niukkuuksista, narratiiveista"
+lang: fi
 description: "Muistiinpanoja: kapitalismi luo keinotekoisia niukkuuksia, esimerkkinä kuukausimaksulliset auton lisävarusteet, sekä tarinoista ja niiden muuttamisesta."
 author: Janne M. Korhonen
 license: Copyright

@@ -1,5 +1,6 @@
 ---
 title: "Graphic of the Week: Can nuclear plants load-follow?"
+lang: en
 description: "German data from July 2013 show nuclear plants throttling output down and up more than gas plants: nuclear power can and does load-follow."
 author: Janne M. Korhonen
 license: Copyright

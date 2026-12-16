@@ -1,5 +1,6 @@
 ---
 title: "DIGI2N: Examples and use cases of Large Language Models in research"
+lang: en
 date: 2025-11-21 Fri 12:06
 permalink: /notes/digi2n-LLM-use-cases-in-research/
 perma_id: id202511211206

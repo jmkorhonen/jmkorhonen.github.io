@@ -1,5 +1,6 @@
 ---
 title: "Two fallacies that explain A LOT about energy discussions"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

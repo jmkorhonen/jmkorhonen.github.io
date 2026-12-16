@@ -1,5 +1,6 @@
 ---
 title: "Lisää ilmastotaloustieteen vaikeuksista"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

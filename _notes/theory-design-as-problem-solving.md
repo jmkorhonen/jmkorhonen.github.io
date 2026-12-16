@@ -1,5 +1,6 @@
 ---
 title: Theories of design - is design problem-solving?
+lang: en
 date: 2011-04-29 Fri 20:27
 permalink: /notes/theory-design-as-problem-solving/
 perma_id: id202512231324

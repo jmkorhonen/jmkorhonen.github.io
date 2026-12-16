@@ -1,5 +1,6 @@
 ---
 title: "Sähkön hintakriisi johtuu vihreän siirtymän hitaudesta"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2022

@@ -1,5 +1,6 @@
 ---
 title: "Launching our COP21 crowdfunding campaign"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2015

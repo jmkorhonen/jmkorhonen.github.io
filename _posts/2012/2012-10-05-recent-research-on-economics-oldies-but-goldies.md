@@ -1,5 +1,6 @@
 ---
 title: "Recent research on economics + oldies but goldies"
+lang: en
 description: "A pointer to A Fine Theorem, a blog that neatly summarises current and classic research papers in economics, including work on innovation."
 author: Janne M. Korhonen
 license: Copyright

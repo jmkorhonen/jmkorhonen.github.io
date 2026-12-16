@@ -1,5 +1,6 @@
 ---
 title: "Donitsitalousajattelu, osa 1/8: Nykyinen talousajattelu on osa ongelmaa"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

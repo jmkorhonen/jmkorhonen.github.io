@@ -1,5 +1,6 @@
 ---
 title: "AKME nuclear reactor coming soon to a city near you!"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2013

@@ -1,5 +1,6 @@
 ---
 title: "A Response to Lawrence, Sovacool, and Stirling. (Reblogged)"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2016

@@ -1,5 +1,6 @@
 ---
 title: "\"Maahanmuuttokriittisyys\" on porttihuume kovaan fasismiin"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

@@ -1,5 +1,6 @@
 ---
 title: "The bubble of traditional environmentalism has burst; long live pragmatic environmentalism"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2016

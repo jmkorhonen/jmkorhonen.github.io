@@ -1,5 +1,6 @@
 ---
 title: "Turhasta työstä kieltäytyvät ovat nykypäivän aseistakieltäytyjiä"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

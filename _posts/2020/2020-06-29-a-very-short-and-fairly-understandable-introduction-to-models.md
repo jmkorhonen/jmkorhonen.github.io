@@ -1,5 +1,6 @@
 ---
 title: A Very Short and Fairly Understandable Introduction to Models
+lang: en
 date: 2020-06-29 Mon 14:27
 author: Janne M. Korhonen
 license: Copyright

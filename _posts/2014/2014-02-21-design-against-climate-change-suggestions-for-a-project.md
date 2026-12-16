@@ -1,5 +1,6 @@
 ---
 title: "Design against climate change - suggestions for a project?"
+lang: en
 description: "A call for ideas: climate change projects that could use an excellent industrial designer's skills, passion and investment."
 author: Janne M. Korhonen
 license: Copyright

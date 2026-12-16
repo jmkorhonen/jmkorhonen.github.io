@@ -1,5 +1,6 @@
 ---
 title: "Innovations and evolution of technology, note I: Schumpeter and Usher on innovations"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2012

@@ -1,5 +1,6 @@
 ---
 title: "Satu Matteus-vaikutuksesta ja eriarvoistumisesta"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2016

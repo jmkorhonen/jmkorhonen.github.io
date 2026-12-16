@@ -1,5 +1,6 @@
 ---
 title: "Confidence in 100% RE plans is poorly justified and may be dangerous"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

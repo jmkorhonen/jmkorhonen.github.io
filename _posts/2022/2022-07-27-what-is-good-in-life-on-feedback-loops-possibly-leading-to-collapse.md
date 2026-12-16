@@ -1,5 +1,6 @@
 ---
 title: "What is Good in Life? On feedback loops possibly leading to a collapse"
+lang: en
 date: 2022-07-27 Fri 11:55
 author: Janne M. Korhonen
 license: Copyright

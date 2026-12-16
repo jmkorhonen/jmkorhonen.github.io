@@ -1,5 +1,6 @@
 ---
 title: "20-06-24 Mobilisaatiosta, miksi taloudellinen eriarvoisuus on ongelma markkinataloudessa, linkkejä"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

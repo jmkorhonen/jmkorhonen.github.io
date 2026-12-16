@@ -1,5 +1,6 @@
 ---
 title: "ADDER: A proposal for an improved model for studying technological evolution"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2012

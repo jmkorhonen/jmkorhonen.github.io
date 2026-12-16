@@ -1,5 +1,6 @@
 ---
 title: "Why I am an Ecomodernist"
+lang: en
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2015

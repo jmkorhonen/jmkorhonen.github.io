@@ -1,5 +1,6 @@
 ---
 title: "Juhlaraha: kontekstilla on väliä"
+lang: fi
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017
