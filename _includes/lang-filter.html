@@ -19,7 +19,7 @@
   });
   function apply(f, push) {
     items.forEach(function (i) { i.hidden = !(f === 'all' || i.getAttribute('data-lang') === f); });
-    // Hide year headings with nothing visible under them
+    /* Hide year headings with nothing visible under them */
     headings.forEach(function (h) {
       var el = h.nextElementSibling, any = false;
       while (el && !el.classList.contains('archive__subtitle')) {
