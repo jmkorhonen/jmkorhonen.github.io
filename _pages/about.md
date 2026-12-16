@@ -2,6 +2,7 @@
 permalink: /
 title: "Janne M. Korhonen @ GitHub"
 author_profile: true
+show_portrait: true
 redirect_from: 
   - /about/
   - /about.html
