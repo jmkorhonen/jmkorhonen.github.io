@@ -1,7 +1,7 @@
 ---
 title: "19.5.2022 - Bitcoin, Tether, Beanstalk"
 lang: en
-description: "Linkkikooste kertoo, kuinka bitcoinin louhijat polttavat kaasukaivojen luona muuten hyödyntämätöntä fossiilikaasua, ja siteeraa Nicholas Weaveria Tetheristä villinä pankkina."
+description: "Link digest: Bitcoin miners burn fossil gas at wellheads that would otherwise stay in the ground, and Nicholas Weaver on Tether as a 'wildcat bank'."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2022

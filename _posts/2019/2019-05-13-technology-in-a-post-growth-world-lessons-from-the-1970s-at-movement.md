@@ -1,7 +1,7 @@
 ---
 title: "Technology in a Post-Growth World: Lessons from the 1970s AT Movement"
 lang: en
-description: "Oppeja 1970-luvun sopivan teknologian liikkeestä kasvun jälkeisen yhteiskunnan teknologian suunnitteluun. Pohjana Helsinki Sustainability Science Days 2019 -esitys."
+description: "Lessons from the 1970s appropriate technology movement for designing technology in a post-growth society. Based on a talk at Helsinki Sustainability Science Days 2019."
 date: 2019-05-13 Mon 16:26
 author: Janne M. Korhonen
 license: Copyright

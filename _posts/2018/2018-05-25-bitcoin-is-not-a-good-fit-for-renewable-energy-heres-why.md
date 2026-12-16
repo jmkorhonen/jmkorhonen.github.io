@@ -1,7 +1,7 @@
 ---
 title: "Bitcoin is not a good fit for renewable energy. Here's why."
 lang: en
-description: "Bitcoinin louhinta vaatii tasaista halpaa sähköä ympäri vuorokauden, joten se sijoittuu kivihiilen luo eikä sovi uusiutuvalle. Se todennäköisesti lisää hiilen käyttöä."
+description: "Bitcoin mining needs cheap, steady power around the clock, so it settles next to coal rather than renewables, and is likely to increase coal use."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

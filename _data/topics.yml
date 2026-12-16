@@ -1,0 +1,427 @@
+# Topical index of posts, notes and logs. Each entry is a file path
+# relative to the site root; an entry may sit under more than one topic.
+# Edit freely: add a path under a topic, or add a new topic.
+
+- id: nuclear
+  title: "Nuclear power"
+  blurb: "Safety, accidents, waste, costs and the politics of nuclear energy, including the Finnish and German debates."
+  items:
+    - _posts/2013/2013-05-22-akme-nuclear-reactor-coming-soon-to-a-city-near-you.md
+    - _posts/2013/2013-07-11-mark-lynas-nuclear-2-0-the-case-for-a-grand-alliance-of-low-carbon.md
+    - _posts/2013/2013-08-05-graph-of-the-week-fukushima-tritium-leak-in-context.md
+    - _posts/2013/2013-08-15-graph-of-the-week-what-happens-if-nuclear-waste-repository-leaks.md
+    - _posts/2013/2013-09-04-graphic-of-the-week-comparing-land-use-of-wind-and-nuclear-energy.md
+    - _posts/2013/2013-10-31-graphic-of-the-week-how-to-reduce-emissions-fast-enough.md
+    - _posts/2014/2014-10-07-finnish-greens-propose-burning-more-forests-as-alternative-to-more-nuclear.md
+    - _posts/2015/2015-01-19-graphic-of-the-week-how-fast-has-low-carbon-energy-been-built.md
+    - _posts/2015/2015-02-19-graphic-of-the-week-can-nuclear-plants-load-follow.md
+    - _posts/2015/2015-11-04-the-elon-musk-approach-to-nuclear-power-costs.md
+    - _posts/2016/2016-10-12-a-response-to-lawrence-sovacool-and-stirling.md
+    - _posts/2017/2017-02-22-hey-greenpeace-could-you-find-us-finns-a-warm-place-to-live-in.md
+    - _posts/2017/2017-03-06-minority-report-for-now-finnish-green-candidates-call-for-nuclear-power.md
+    - _posts/2017/2017-03-10-what-does-research-say-about-the-safety-of-nuclear-power.md
+    - _posts/2017/2017-03-11-fukushiman-vuosipaiva-mita-japanissa-tapahtui-11-3-2011-kirjasta-musta-hevonen.md
+    - _posts/2017/2017-03-16-over-100-finnish-election-candidates-greens-included-call-for-small-reactors-for.md
+    - _posts/2017/2017-03-28-mita-tapahtui-three-mile-islandissa-kirjasta-musta-hevonen.md
+    - _posts/2017/2017-04-12-pro-nuclear-environmentalists-gain-in-finnish-elections.md
+    - _posts/2017/2017-04-18-what-the-finnish-municipal-elections-tell-and-dont-tell-about-nuclear-power.md
+    - _posts/2017/2017-04-26-tshernobylin-ydinonnettomuus-mita-tapahtui.md
+    - _posts/2017/2017-11-14-power-and-the-european-anti-nuclear-power-movement.md
+    - _posts/2018/2018-02-26-pragmatic-inclusive-energy-discussion-works.md
+    - _posts/2022/2022-08-31-miksi-saksa-luopui-ydinvoimasta.md
+
+- id: transition
+  title: "Energy transition and decarbonisation"
+  blurb: "How fast low-carbon energy can be built, the limits of renewables-only plans, Climate Gamble and the energy crisis."
+  items:
+    - _posts/2012/2012-10-25-shares-of-electricity-generation-in-four-countries.md
+    - _posts/2012/2012-10-26-electricity-generation-statistics-this-time-with-five-countries.md
+    - _posts/2013/2013-04-16-kirja-arvostelu-x-3-ihmiskunnan-energiakriisi-valomerkki-suomi-oljyn-jalkeen.md
+    - _posts/2013/2013-07-12-the-stagnation-of-clean-energy-with-more-detail.md
+    - _posts/2013/2013-09-04-graphic-of-the-week-comparing-land-use-of-wind-and-nuclear-energy.md
+    - _posts/2013/2013-10-03-graphic-of-the-week-the-great-80-of-worlds-energy-could-be-generated-from-renewa.md
+    - _posts/2013/2013-10-31-graphic-of-the-week-how-to-reduce-emissions-fast-enough.md
+    - _posts/2013/2013-11-29-graphic-of-the-week-the-hidden-fuels-of-renewable-energy.md
+    - _posts/2014/2014-01-23-graphic-of-the-week-whats-the-required-build-rate-for-a-sustainable-energy-syste.md
+    - _posts/2014/2014-04-08-graphic-of-the-week-having-too-much-and-too-little-renewables-at-the-same-time.md
+    - _posts/2014/2014-12-15-graphic-of-the-week-estimates-of-world-energy-consumption-to-2100-and-renewables.md
+    - _posts/2015/2015-01-19-graphic-of-the-week-how-fast-has-low-carbon-energy-been-built.md
+    - _posts/2015/2015-02-25-finnish-version-of-climate-gamble-now-out.md
+    - _posts/2015/2015-08-17-english-version-of-climate-gamble-now-out.md
+    - _posts/2015/2015-09-15-launching-our-cop21-crowdfunding-campaign.md
+    - _posts/2015/2015-11-25-press-release-thousands-of-climate-gamble-books-to-be-handed-out-in-paris.md
+    - _posts/2015/2015-12-04-the-gamble-gamblers-wont-take.md
+    - _posts/2016/2016-04-20-in-memoriam-sir-david-jc-mackay-frs-a-pioneer-of-pro-arithmetic-energy-discussio.md
+    - _posts/2016/2016-06-23-energy-transitions-is-everything-different-this-time.md
+    - _posts/2016/2016-10-17-why-we-dont-have-the-luxury-of-saying-no-to-low-carbon-energy-in-one-chart.md
+    - _posts/2016/2016-11-14-100-renewables-and-100-nuclear-are-both-practically-impossible.md
+    - _posts/2017/2017-02-21-stall-warning-for-renewable-energy.md
+    - _posts/2017/2017-03-14-two-fallacies-that-explain-a-lot-about-energy-discussions.md
+    - _posts/2017/2017-03-24-2017-edition-of-climate-gamble.md
+    - _posts/2017/2017-04-10-miksi-kannatan-lahes-kaikkia-paastovahennyskeinoja-yhdessa-kuvassa.md
+    - _posts/2017/2017-04-10-why-i-support-almost-all-measures-to-reduce-co2-emissions-in-one-graph.md
+    - _posts/2017/2017-06-21-confidence-in-100-re-plans-is-poorly-justified-and-may-be-dangerous.md
+    - _posts/2017/2017-07-26-im-no-longer-advocating-for-clean-energy-heres-why.md
+    - _posts/2018/2018-05-25-bitcoin-is-not-a-good-fit-for-renewable-energy-heres-why.md
+    - _posts/2019/2019-01-07-unohda-uusiutuvat-puhu-paastoista.md
+    - _posts/2019/2019-10-03-jos-vaikka-haluaisimme-pelastaa-maailman.md
+    - _posts/2020/2020-01-09-What-if-we-really-tried-to-save-our-civilization.md
+    - _posts/2021/2021-03-26-kaikki-kaytetaan-mika-kaivetaan.md
+    - _posts/2022/2022-01-13-energiaomavaraisuuslainasta-ratkaisu-maaseudun-autoiluun.md
+    - _posts/2022/2022-04-28-energiaitsenaisyyden-saavuttaminen-mita-se-vaatisi.md
+    - _posts/2022/2022-05-19-19-5-2022-bitcoin-tether-beanstalk.md
+    - _posts/2022/2022-08-25-uskallammeko-voittaa-teollisuuden-uusjaossa.md
+    - _posts/2022/2022-08-30-sahkon-hintakriisi-johtuu-vihrean-siirtyman-hitaudesta.md
+    - _posts/2022/2022-09-01-suora-tuki-kuluttajille-on-paras-tapa-helpottaa-energiakriisia.md
+    - _posts/2022/2022-09-09-energiahistoriallinen-viikko.md
+
+- id: ecomod
+  title: "Ecomodernism and the environmental movement"
+  blurb: "Pragmatic environmentalism, ecomodernism and its critics, and where the green movement went wrong (and right)."
+  items:
+    - _posts/2014/2014-10-07-finnish-greens-propose-burning-more-forests-as-alternative-to-more-nuclear.md
+    - _posts/2015/2015-05-25-kirja-arvostelu-vihrea-valhe-2015.md
+    - _posts/2015/2015-09-24-why-i-am-an-ecomodernist.md
+    - _posts/2015/2015-10-01-the-environmental-policy-of-finnish-ecomodernists-in-brief.md
+    - _posts/2015/2015-10-26-songs-from-the-hungerland-reflections-on-ecomodernism-history-and-nature.md
+    - _posts/2015/2015-11-30-finnish-ecomodernists-marching-for-climate-solutions.md
+    - _posts/2015/2015-12-08-environmentalists-need-to-focus-on-what-we-can-agree-with.md
+    - _posts/2015/2015-12-21-do-not-conflate-environmentalism-with-technology-advocacy.md
+    - _posts/2016/2016-05-02-more-responses-to-ecomodernisms-critics.md
+    - _posts/2016/2016-05-17-what-is-ecomodernism-a-lecture.md
+    - _posts/2016/2016-10-12-the-problem-is-islands-is-what-we-have-now-some-thoughts-on-steward-brands-essay.md
+    - _posts/2016/2016-11-10-the-bubble-of-traditional-environmentalism-has-burst-long-live-pragmatic-environ.md
+    - _posts/2016/2016-11-11-there-is-now-a-far-right-environmental-movement-and-i-welcome-it.md
+    - _posts/2017/2017-02-14-climate-shouldnt-be-used-as-a-political-sledgehammer.md
+    - _posts/2017/2017-03-01-they-knew-the-truth-about-climate-change.md
+    - _posts/2017/2017-04-12-huhtikuun-12-on-luonnonsuojelun-merkkipaiva.md
+    - _posts/2017/2017-10-26-geeniteknologiasta-ja-maailmanjarjestyksen-kritiikista.md
+    - _posts/2018/2018-02-26-pragmatic-inclusive-energy-discussion-works.md
+    - _posts/2020/2020-03-25-avoin-kirje-luontojarjestoille-ja-luonnossa-liikkuville-mihin-ohjaisitte-elvytys.md
+
+- id: climate
+  title: "Climate crisis, activism and responsibility"
+  blurb: "What the climate crisis demands, why little has been done, civil disobedience and who should be held to account."
+  items:
+    - _posts/2014/2014-02-21-design-against-climate-change-suggestions-for-a-project.md
+    - _posts/2017/2017-02-14-climate-shouldnt-be-used-as-a-political-sledgehammer.md
+    - _posts/2017/2017-07-26-im-no-longer-advocating-for-clean-energy-heres-why.md
+    - _posts/2017/2017-10-19-kaikki-tyo-ei-ole-tekemisen-arvoista.md
+    - _posts/2018/2018-08-28-edistys-etenee-puhuvista-paista-huolimatta.md
+    - _posts/2018/2018-08-29-maailma-on-epalineaarinen-siksi-kaikki-aktivismi-kannattaa.md
+    - _posts/2018/2018-10-10-the-possible-anatomy-of-coming-climate-change-trials.md
+    - _posts/2019/2019-03-01-mita-ilmastolakkolaisen-tulisi-tietaa-taloudesta.md
+    - _posts/2019/2019-03-11-miksi-osaamme-ennustaa-ilmaston-mutta-emme-saata-tai-talouskriiseja.md
+    - _posts/2019/2019-03-14-what-climate-strikers-ought-to-know-about-our-economic-system.md
+    - _posts/2019/2019-03-18-teknologia-ei-ratkaise-ymparistokriiseja.md
+    - _posts/2019/2019-09-12-ymparistokriisia-ei-voi-ratkaista-jos-mikaan-ei-muutu.md
+    - _posts/2019/2019-09-18-ymparistorealistin-kasikirja-vahan-realismia-paljon-kasienheiluttelua.md
+    - _posts/2019/2019-10-03-jos-vaikka-haluaisimme-pelastaa-maailman.md
+    - _posts/2019/2019-10-30-miksi-tuen-elokapinaa.md
+    - _posts/2020/2020-01-09-What-if-we-really-tried-to-save-our-civilization.md
+    - _posts/2020/2020-01-29-pelastaako-tekniikka-ilmastokriisilta-ssabn-vetyteras-ja-teknologisen-muutoksen-.md
+    - _posts/2020/2020-02-03-vastine-petteri-taalakselle-ilman-aktivismia-ei-ole-muutosta-ja-kestavyyskriisi-.md
+    - _posts/2020/2020-02-19-tilannekuva-2020-miten-maailma-makaa.md
+    - _posts/2020/2020-02-21-maailmanlopulla-on-peloteltu-pitkaan-hyvista-syista.md
+    - _posts/2020/2020-07-02-20-07-02-neoklassiset-mallit-ilmastonmuutoksesta-ovat-alyllinen-itsemurha.md
+    - _posts/2020/2020-07-07-lisaa-ilmastotaloustieteen-vaikeuksista.md
+    - _posts/2021/2021-04-22-fortum-ja-teknisten-riskien-moraalikato.md
+    - _posts/2021/2021-05-04-miksi-yritykset-haluavat-esittaa-maailmanparannuksen-yksilon-valintoina.md
+    - _posts/2021/2021-09-24-puheeni-ilmastolakossa-turussa-24-9-2021.md
+    - _posts/2021/2021-09-29-elokapinasta-ja-aktivismista-mita-tutkimus-sanoo.md
+    - _posts/2022/2022-04-04-vallan-eriarvoisuus-vaikeuttaa-kestavyyskriisien-torjuntaa.md
+
+- id: econ
+  title: "Economics and its critics"
+  blurb: "Growth, decoupling, Jevons paradox, Doughnut economics, economism, and what mainstream economics leaves out."
+  items:
+    - _notes/CE-circular-economy-indicators-and-measurements.md
+    - _posts/2012/2012-04-17-anarkistisen-kauppatieteilijan-manifesti-the-manifesto-of-an-anarchic-management.md
+    - _posts/2012/2012-10-05-recent-research-on-economics-oldies-but-goldies.md
+    - _posts/2013/2013-08-21-on-the-relationship-between-regulation-technological-change-and-competitiveness.md
+    - _posts/2017/2017-03-29-kirja-arvostelu-energian-aika.md
+    - _posts/2017/2017-05-08-never-use-the-word-consumer-heres-why.md
+    - _posts/2017/2017-05-15-donitsitalousajattelu-osa-18-nykyinen-talousajattelu-on-osa-ongelmaa.md
+    - _posts/2017/2017-05-22-critique-of-econometric-models-in-thinking-in-systems-a-primer.md
+    - _posts/2017/2017-06-12-donitsitaloustiede-osa-ii-mika-on-taloustieteen-tavoite.md
+    - _posts/2017/2017-07-05-mielipide-malmiesiintymia-ei-ole-pakko-luovuttaa-sijoittajille.md
+    - _posts/2017/2017-07-12-donitsitaloustiede-osa-38-miten-kerromme-talouden-tarinan.md
+    - _posts/2018/2018-03-07-miksi-palveluiden-kilpailuttaminen-on-vaarallista.md
+    - _posts/2018/2018-03-16-miten-niukkuudet-tekivat-minusta-talousteoriaskeptikon.md
+    - _posts/2018/2018-05-09-mihin-kapitalismi-kuolee.md
+    - _posts/2018/2018-05-28-poliittinen-ekonomismi-ja-taloustieteen-kritiikki.md
+    - _posts/2018/2018-06-25-miksi-talousjarjestelmamme-tulee-vaihtumaan.md
+    - _posts/2018/2018-09-18-lista-maailman-toiseksi-pahimpaan-talouskriisiin-2008-eniten-vastuullisten-saami.md
+    - _posts/2018/2018-11-29-talousviisaus-ei-ole-neutraalia.md
+    - _posts/2019/2019-03-01-mita-ilmastolakkolaisen-tulisi-tietaa-taloudesta.md
+    - _posts/2019/2019-03-14-what-climate-strikers-ought-to-know-about-our-economic-system.md
+    - _posts/2019/2019-04-15-talouspolitiikan-rautahakki-kasvattaa-fasismia.md
+    - _posts/2019/2019-08-19-meidan-on-opeteltava-elamaan-ilman-talouskasvua.md
+    - _posts/2019/2019-11-15-book-review-mcafee-more-from-less.md
+    - _posts/2019/2019-11-15-kirja-arvostelu-more-from-less-mcafee-2019.md
+    - _posts/2020/2020-02-24-miksi-voitontavoittelu-sopii-paremmin-teollisuuteen-kuin-terveyspalveluihin-talo.md
+    - _posts/2020/2020-04-03-mita-design-voisi-opettaa-taloustiedetta-lukeneille.md
+    - _posts/2020/2020-06-22-20-06-21-paatoksenteon-heuristiikoista-talouskasvun-rajoista-miten-taloustiede-v.md
+    - _posts/2020/2020-07-02-20-07-02-neoklassiset-mallit-ilmastonmuutoksesta-ovat-alyllinen-itsemurha.md
+    - _posts/2020/2020-07-07-lisaa-ilmastotaloustieteen-vaikeuksista.md
+    - _posts/2021/2021-02-03-jevonsin-paradoksi-eli-miksi-tekniikka-ei-pelasta-ymparistoa.md
+    - _posts/2021/2021-03-26-kaikki-kaytetaan-mika-kaivetaan.md
+    - _posts/2021/2021-04-08-tasaisempi-valta-kitkattoman-talousmallin-kirous.md
+    - _posts/2021/2021-04-22-fortum-ja-teknisten-riskien-moraalikato.md
+    - _posts/2021/2021-05-04-miksi-yritykset-haluavat-esittaa-maailmanparannuksen-yksilon-valintoina.md
+
+- id: inequality
+  title: "Inequality and power"
+  blurb: "Why concentrated wealth and power drive the sustainability crisis, and the case for limits: drafts of Tasaisempi valta."
+  items:
+    - _posts/2016/2016-05-23-satu-matteus-vaikutuksesta-ja-eriarvoistumisesta.md
+    - _posts/2017/2017-09-21-mutually-assured-economic-destruction-the-strongest-weapon-in-the-arsenal-of-the.md
+    - _posts/2017/2017-11-14-power-and-the-european-anti-nuclear-power-movement.md
+    - _posts/2018/2018-09-18-lista-maailman-toiseksi-pahimpaan-talouskriisiin-2008-eniten-vastuullisten-saami.md
+    - _posts/2018/2018-09-26-suoraan-twitterista-nain-eriarvoisuus-toimii-tuhokehityksen-moottorina.md
+    - _posts/2018/2018-10-18-la-92-nayttaa-tulevaisuudelta.md
+    - _posts/2019/2019-09-12-ymparistokriisia-ei-voi-ratkaista-jos-mikaan-ei-muutu.md
+    - _posts/2020/2020-06-24-20-06-24-mobilisaatiosta-miksi-taloudellinen-eriarvoisuus-on-ongelma-markkinatal.md
+    - _posts/2020/2020-11-05-omaisuusrajat-ovat-vaistamattomia.md
+    - _posts/2020/2020-12-22-innovaatiot-ja-eriarvoisuus.md
+    - _posts/2020/2020-12-23-nelja-argumenttiketjua-varallisuuden-rajoittamisesta.md
+    - _posts/2021/2021-01-27-tasaisempi-valta-miksi-eriarvoisuus-lietsoo-kestavyyskriisia.md
+    - _posts/2021/2021-04-08-tasaisempi-valta-kitkattoman-talousmallin-kirous.md
+    - _posts/2021/2021-04-16-tasaisempi-valta-atomipommi-ja-teknisen-vallan-keskittyminen.md
+    - _posts/2021/2021-05-07-tasaisempi-valta-miksi-sukupolvialuksen-resurssit-taytyy-jakaa-reilusti.md
+    - _posts/2021/2021-06-09-tasaisempi-valta-unilateralismin-kirous-eli-miksi-tekno-optimismi-voi-olla-vaara.md
+    - _posts/2021/2021-09-03-tasaisempi-valta-tasajakoa-kokeiltiin-neuvostoliitossa.md
+    - _posts/2022/2022-02-08-miksi-yksiloiden-rikastuminen-on-aina-jollain-tavalla-joltain-pois.md
+    - _posts/2022/2022-04-04-vallan-eriarvoisuus-vaikeuttaa-kestavyyskriisien-torjuntaa.md
+    - _posts/2025/2025-11-28-learning-to-live-with-weakly-godlike-tools.md
+
+- id: postscarcity
+  title: "Post-scarcity, post-capitalism and work"
+  blurb: "Utopias, post-scarcity research, useless and harmful work, and practical steps beyond capitalism."
+  items:
+    - _posts/2017/2017-10-19-kaikki-tyo-ei-ole-tekemisen-arvoista.md
+    - _posts/2017/2017-10-19-turhasta-tyosta-kieltaytyvat-ovat-nykypaivan-aseistakieltaytyjia.md
+    - _posts/2018/2018-01-26-kohti-luksusavaruuskommunismia-ja-sananen-utopioiden-tarpeellisuudesta.md
+    - _posts/2018/2018-03-08-post-scarcity-a-research-review-in-progress.md
+    - _posts/2018/2018-03-12-practical-policies-for-transition-towards-post-capitalist-post-scarcity-society.md
+    - _posts/2018/2018-06-25-miksi-talousjarjestelmamme-tulee-vaihtumaan.md
+    - _posts/2019/2019-05-13-technology-in-a-post-growth-world-lessons-from-the-1970s-at-movement.md
+    - _posts/2020/2020-03-23-voitteko-muuttaa-tehtaanne-yleishyodylliseen-tuotantoon.md
+    - _posts/2020/2020-07-06-20-07-06-keinotekoisista-niukkuuksista-narratiiveista.md
+
+- id: innovation
+  title: "Technology, innovation and scarcity"
+  blurb: "How technologies evolve, whether necessity breeds invention, radical innovation, design theory, and the limits of techno-optimism."
+  items:
+    - _posts/2010/2010-11-22-explaining-the-evolution-of-technologies-firms-and-industries-some-notes-on-my-phd-thesis-methodology.md
+    - _posts/2011/2011-04-27-descriptive-theories-of-change.md
+    - _posts/2011/2011-04-29-theories-of-design-is-design-problem-solving.md
+    - _posts/2011/2011-08-15-crises-are-come-as-you-are-events-not-springboards-simulations-say.md
+    - _posts/2012/2012-02-24-innovations-and-evolution-of-technology-note-i-schumpeter-and-usher-on-innovatio.md
+    - _posts/2012/2012-03-21-is-there-such-a-thing-as-radical-innovation.md
+    - _posts/2012/2012-06-08-adder-a-proposal-for-an-improved-model-for-studying-technological-evolution.md
+    - _posts/2012/2012-10-08-how-radical-is-a-radical-innovation-kasmire-korhonen-and-nikolic-2012.md
+    - _posts/2012/2012-10-11-simulating-technological-development-sneak-peek.md
+    - _posts/2013/2013-05-20-what-the-necessity-mothers-energy-shortage-and-the-development-of-copper-smelting-furnaces-1900-1980.md
+    - _posts/2013/2013-08-21-on-the-relationship-between-regulation-technological-change-and-competitiveness.md
+    - _posts/2017/2017-01-17-atomic-mail-rockets-and-how-monocausal-predictions-are-particularly-dangerous.md
+    - _posts/2017/2017-12-15-necessity-is-the-mother-of-inventors.md
+    - _posts/2018/2018-03-16-miten-niukkuudet-tekivat-minusta-talousteoriaskeptikon.md
+    - _posts/2019/2019-03-18-teknologia-ei-ratkaise-ymparistokriiseja.md
+    - _posts/2019/2019-05-13-technology-in-a-post-growth-world-lessons-from-the-1970s-at-movement.md
+    - _posts/2020/2020-01-29-pelastaako-tekniikka-ilmastokriisilta-ssabn-vetyteras-ja-teknologisen-muutoksen-.md
+    - _posts/2020/2020-12-22-innovaatiot-ja-eriarvoisuus.md
+    - _posts/2021/2021-02-03-jevonsin-paradoksi-eli-miksi-tekniikka-ei-pelasta-ymparistoa.md
+    - _posts/2021/2021-04-16-tasaisempi-valta-atomipommi-ja-teknisen-vallan-keskittyminen.md
+    - _posts/2021/2021-06-09-tasaisempi-valta-unilateralismin-kirous-eli-miksi-tekno-optimismi-voi-olla-vaara.md
+
+- id: models
+  title: "Models, simulation and methods"
+  blurb: "Simulation models of technological evolution, critical use of models in policy, forecasting, and LLM agents in research."
+  items:
+    - _notes/digi2n-GABM-Claude_Opus_example_analysis.md
+    - _notes/summary-horton-2023-large-language-models-as-simulated-economic-agents.md
+    - _posts/2011/2011-08-15-crises-are-come-as-you-are-events-not-springboards-simulations-say.md
+    - _posts/2012/2012-02-22-oswc-2012-big-data-is-so-2011-its-broad-data-now.md
+    - _posts/2012/2012-06-08-adder-a-proposal-for-an-improved-model-for-studying-technological-evolution.md
+    - _posts/2012/2012-10-11-simulating-technological-development-sneak-peek.md
+    - _posts/2014/2014-01-23-graphic-of-the-week-whats-the-required-build-rate-for-a-sustainable-energy-syste.md
+    - _posts/2017/2017-05-22-critique-of-econometric-models-in-thinking-in-systems-a-primer.md
+    - _posts/2019/2019-03-11-miksi-osaamme-ennustaa-ilmaston-mutta-emme-saata-tai-talouskriiseja.md
+    - _posts/2020/2020-06-29-a-very-short-and-fairly-understandable-introduction-to-models.md
+    - _posts/2021/2021-09-22-mita-yhteista-on-ihmisuhreilla-flunssarohdoilla-ja-tyollisyyspolitiikalla.md
+    - _posts/2025/2025-10-29-notes-examples-of-llms-as-synthetic-human-responders-and-agents.md
+    - _posts/2026/2026-09-24-kill_all_humans_and_then_what.md
+
+- id: ai
+  title: "Artificial intelligence"
+  blurb: "AI risk and dependence, LLMs as synthetic respondents and agents, and AI as a tool of influence."
+  items:
+    - _notes/digi2n-GABM-Claude_Opus_example_analysis.md
+    - _notes/summary-horton-2023-large-language-models-as-simulated-economic-agents.md
+    - _posts/2017/2017-05-05-a-strong-ai-might-be-impossible-otherwise-wed-seen-one-by-now.md
+    - _posts/2018/2018-04-14-tekoaly-tietaa-pian-tarkasti-miten-sinuun-vaikutetaan.md
+    - _posts/2025/2025-10-29-notes-examples-of-llms-as-synthetic-human-responders-and-agents.md
+    - _posts/2025/2025-11-28-learning-to-live-with-weakly-godlike-tools.md
+    - _posts/2026/2026-09-24-kill_all_humans_and_then_what.md
+
+- id: crypto
+  title: "Blockchain and cryptocurrencies"
+  blurb: "What blockchains are good (and not good) for, Bitcoin speculation and energy use, from a former blockchain researcher."
+  items:
+    - _posts/2016/2016-10-04-lohkoketjun-palikkaselitys-luottamuksen-siirtoa-viestintakanavien-yli.md
+    - _posts/2017/2017-04-19-voisiko-lohkoketjukronikka-ennaltaehkaista-totuuskuution.md
+    - _posts/2017/2017-11-02-kommentti-raporttiin-lohkoketjuteknologia-luottamuksen-koodi-hajautuneessa-yhtei.md
+    - _posts/2017/2017-12-22-bitcoinin-ja-lohkoketjubisneksen-tilanne-22-12-17.md
+    - _posts/2018/2018-01-12-my-professional-opinion-as-a-blockchain-researcher-i-dont-see-the-point.md
+    - _posts/2018/2018-02-23-mita-bitcoineihin-sijoittavan-kannattaa-tietaa.md
+    - _posts/2018/2018-05-25-bitcoin-is-not-a-good-fit-for-renewable-energy-heres-why.md
+    - _posts/2021/2021-11-02-mista-kryptovaluutoissa-ja-lohkoketjussa-on-kyse.md
+    - _posts/2022/2022-05-19-19-5-2022-bitcoin-tether-beanstalk.md
+
+- id: security
+  title: "War, security and defence"
+  blurb: "Nuclear weapons, Russia's war against Ukraine, Finland and NATO, European defence, and arms procurement."
+  items:
+    - _log/2024/2024-11-25.md
+    - _log/2025/2025-11-14.md
+    - _log/2025/2025-11-26.md
+    - _log/2025/2025-12-01.md
+    - _log/2025/2025-12-11.md
+    - _posts/2011/2011-10-18-of-nuclear-weapons-nuclear-threats-and-nuclear-free-world.md
+    - _posts/2013/2013-11-18-space-system-shuttle-part-of-usas-nuclear-attack-arsenal.md
+    - _posts/2017/2017-10-27-miksi-valtio-ei-puolusta-puolustajiaan.md
+    - _posts/2018/2018-03-19-kurdit-puolustavat-sivilisaatiota-miksi-sivilisaatio-ei-puolusta-kurdeja.md
+    - _posts/2020/2020-06-24-20-06-24-mobilisaatiosta-miksi-taloudellinen-eriarvoisuus-on-ongelma-markkinatal.md
+    - _posts/2020/2020-11-03-yhteinen-kartta-suomen-tulevaisuuteen-hiski-haukkala-2020-suuren-pelin-paluu.md
+    - _posts/2021/2021-01-05-ultima-ratio-ja-operaatio-punainen-kettu.md
+    - _posts/2021/2021-05-12-suomen-taytyy-tukea-palestiinalaisia-ja-asettaa-israel-kauppasaartoon.md
+    - _posts/2022/2022-02-23-on-the-kremlins-imperialism.md
+    - _posts/2022/2022-03-11-viisi-huomiota-suomen-nato-jasenyydesta.md
+    - _posts/2022/2022-05-05-suomettuminen-2-0-tuli-taloon.md
+    - _posts/2022/2022-05-27-aseostot-israelista-on-arvioitava-uudelleen-huoltovarmuuden-nakokulmasta.md
+    - _posts/2022/2022-09-21-russian-industrial-mobilization-cannot-alter-the-outcome-of-the-war.md
+    - _posts/2022/2022-09-21-venaja-ei-kykene-merkittavaan-teollisuuden-liikekannallepanoon.md
+    - _posts/2022/2022-10-10-arvio-ydinaseiden-kaytosta-ukrainassa-10-10-2022.md
+    - _posts/2025/2025-12-05-when-the-umbrella-starts-to-leak-securing-natos-eastern-flank-after-the-new-u-s-.md
+    - _posts/2025/2025-12-23-is-finlands-prime-minister-going-to-abandon-ukraine-to-win-the-elections.md
+    - _posts/2026/2026-02-25-vahva-eurooppa-voidaan-rakentaa-vain-hyvinvointivaltion-kestavalle-pohjalle.md
+
+- id: democracy
+  title: "Democracy, rights and the far right"
+  blurb: "Liberalism, fascism and how to resist it, migration and deportations, civil liberties and human rights."
+  items:
+    - _posts/2016/2016-10-03-justifying-liberalism-and-socialism-without-god-a-commentary-to-yuval-hararis-sa.md
+    - _posts/2016/2016-11-09-after-the-u-s-elections.md
+    - _posts/2017/2017-01-30-ill-also-ban-travel-to-united-states.md
+    - _posts/2017/2017-09-21-mutually-assured-economic-destruction-the-strongest-weapon-in-the-arsenal-of-the.md
+    - _posts/2017/2017-09-22-maahanmuuttokriittisyys-on-porttihuume-kovaan-fasismiin.md
+    - _posts/2017/2017-12-06-toivomukseni-tolkun-ihmisille-6-12-2017.md
+    - _posts/2018/2018-03-19-kurdit-puolustavat-sivilisaatiota-miksi-sivilisaatio-ei-puolusta-kurdeja.md
+    - _posts/2018/2018-04-14-tekoaly-tietaa-pian-tarkasti-miten-sinuun-vaikutetaan.md
+    - _posts/2018/2018-05-22-mita-taysi-ikaisen-pitaisi-tietaa-liberalismista.md
+    - _posts/2018/2018-06-11-puhe-uskonnollisista-tuomioistuimista-havainnollistaa-miksi-valtasuhteista-tayty.md
+    - _posts/2018/2018-06-26-ei-palvelua-fasisteille.md
+    - _posts/2018/2018-07-04-tein-vain-tyotani-pakkopalautuksia-toteuttavien-vastuusta.md
+    - _posts/2018/2018-07-11-kannustaako-ihmisten-pelastaminen-siirtolaisuuteen.md
+    - _posts/2018/2018-07-12-turvallisuusviranomaisten-valtuuksista-ja-niiden-laajentamisesta-aarnio-jupakan-.md
+    - _posts/2018/2018-08-28-edistys-etenee-puhuvista-paista-huolimatta.md
+    - _posts/2018/2018-12-05-natseja-vastustetaan-vastustamalla-natseja.md
+    - _posts/2019/2019-03-25-aarioikeisto-harjoittaa-stokastista-terrorismia.md
+    - _posts/2019/2019-04-15-talouspolitiikan-rautahakki-kasvattaa-fasismia.md
+    - _posts/2020/2020-03-03-meidan-taytyy-miettia-millainen-olisi-kestava-yhteiskunta.md
+    - _posts/2020/2020-03-05-sivistys-ei-ole-saavutuksia-vaan-parempaan-pyrkimista.md
+    - _posts/2020/2020-10-06-vakivallaton-vastarinta-toimii.md
+    - _posts/2021/2021-05-12-suomen-taytyy-tukea-palestiinalaisia-ja-asettaa-israel-kauppasaartoon.md
+    - _posts/2022/2022-06-15-book-review-the-invention-of-humanity-stuurman-2017.md
+    - _posts/2025/2025-10-30-why-sustainable-civilizations-must-be-democratic.md
+
+- id: finsoc
+  title: "Finnish society and politics"
+  blurb: "Finnish public services, the welfare state, history and current politics."
+  items:
+    - _log/2025/2025-11-20.md
+    - _log/2025/2025-12-11.md
+    - _posts/2017/2017-04-26-juhlaraha-kontekstilla-on-valia.md
+    - _posts/2017/2017-07-05-mielipide-malmiesiintymia-ei-ole-pakko-luovuttaa-sijoittajille.md
+    - _posts/2017/2017-10-27-miksi-valtio-ei-puolusta-puolustajiaan.md
+    - _posts/2017/2017-12-05-finland-is-the-land-of-personal-freedom.md
+    - _posts/2018/2018-03-07-miksi-palveluiden-kilpailuttaminen-on-vaarallista.md
+    - _posts/2018/2018-04-30-syrjinnan-vastustaminen-on-kiusaamisen-vastustamista.md
+    - _posts/2018/2018-05-09-mihin-kapitalismi-kuolee.md
+    - _posts/2018/2018-07-12-turvallisuusviranomaisten-valtuuksista-ja-niiden-laajentamisesta-aarnio-jupakan-.md
+    - _posts/2019/2019-03-08-ei-sotessa-ole-mitaan-valuvikaa.md
+    - _posts/2020/2020-02-24-miksi-voitontavoittelu-sopii-paremmin-teollisuuteen-kuin-terveyspalveluihin-talo.md
+    - _posts/2020/2020-10-06-vakivallaton-vastarinta-toimii.md
+    - _posts/2020/2020-11-02-onko-vastaamo-vielakaan-turvallinen.md
+    - _posts/2022/2022-01-13-energiaomavaraisuuslainasta-ratkaisu-maaseudun-autoiluun.md
+    - _posts/2022/2022-08-25-uskallammeko-voittaa-teollisuuden-uusjaossa.md
+    - _posts/2022/2022-09-01-suora-tuki-kuluttajille-on-paras-tapa-helpottaa-energiakriisia.md
+    - _posts/2026/2026-02-25-vahva-eurooppa-voidaan-rakentaa-vain-hyvinvointivaltion-kestavalle-pohjalle.md
+
+- id: existential
+  title: "Space, collapse and existential risk"
+  blurb: "Spacefaring civilisation, interstellar deterrence, extinction risks, and whether complex societies must collapse."
+  items:
+    - _posts/2011/2011-10-18-of-nuclear-weapons-nuclear-threats-and-nuclear-free-world.md
+    - _posts/2012/2012-08-09-would-ets-want-to-kill-us.md
+    - _posts/2013/2013-02-05-mad-with-aliens-interstellar-deterrence-and-its-implications.md
+    - _posts/2013/2013-11-18-space-system-shuttle-part-of-usas-nuclear-attack-arsenal.md
+    - _posts/2014/2014-03-24-modeling-societal-collapse-as-a-result-of-stingy-support-for-phd-students.md
+    - _posts/2017/2017-04-12-huhtikuun-12-on-luonnonsuojelun-merkkipaiva.md
+    - _posts/2017/2017-05-05-a-strong-ai-might-be-impossible-otherwise-wed-seen-one-by-now.md
+    - _posts/2018/2018-02-08-why-i-believe-we-ought-to-build-a-spacefaring-civilisation.md
+    - _posts/2020/2020-02-19-tilannekuva-2020-miten-maailma-makaa.md
+    - _posts/2020/2020-02-21-maailmanlopulla-on-peloteltu-pitkaan-hyvista-syista.md
+    - _posts/2020/2020-03-03-meidan-taytyy-miettia-millainen-olisi-kestava-yhteiskunta.md
+    - _posts/2020/2020-06-09-tilannekatsaus-9-6-2020.md
+    - _posts/2022/2022-05-20-20-5-2022-friday-on-extinction-risk-commons-risk-natural-disasters.md
+    - _posts/2022/2022-07-27-what-is-good-in-life-on-feedback-loops-possibly-leading-to-collapse.md
+    - _posts/2025/2025-10-30-why-sustainable-civilizations-must-be-democratic.md
+
+- id: academia
+  title: "Research life and academia"
+  blurb: "Publishing, conferences, being a \"political\" researcher, note-taking and other notes from academic life."
+  items:
+    - _posts/2010/2010-11-19-the-ten-commandments-for-publishing-in-a-list-journals-by-janne-tienari.md
+    - _posts/2012/2012-02-22-oswc-2012-big-data-is-so-2011-its-broad-data-now.md
+    - _posts/2012/2012-04-17-anarkistisen-kauppatieteilijan-manifesti-the-manifesto-of-an-anarchic-management.md
+    - _posts/2012/2012-06-25-is-it-ok-to-record-conference-presentations-reconsidering-fair-use-and-electroni.md
+    - _posts/2014/2014-03-24-modeling-societal-collapse-as-a-result-of-stingy-support-for-phd-students.md
+    - _posts/2018/2018-10-04-akateemisista-huijauksista.md
+    - _posts/2019/2019-07-01-olenko-poliittinen-tutkija.md
+    - _posts/2020/2020-06-09-tilannekatsaus-9-6-2020.md
+    - _posts/2020/2020-06-17-tilannekatsaus-17-6-2020.md
+    - _posts/2020/2020-11-19-oma-wiki-toisina-aivoina-esittelyssa-zettelkasten-ja-zim.md
+
+- id: books
+  title: "Books and reviews"
+  blurb: "Book reviews and monthly reading notes."
+  items:
+    - _log/2025/2025-11-09.md
+    - _log/2025/2025-12-01.md
+    - _posts/2013/2013-04-16-kirja-arvostelu-x-3-ihmiskunnan-energiakriisi-valomerkki-suomi-oljyn-jalkeen.md
+    - _posts/2013/2013-07-11-mark-lynas-nuclear-2-0-the-case-for-a-grand-alliance-of-low-carbon.md
+    - _posts/2015/2015-05-25-kirja-arvostelu-vihrea-valhe-2015.md
+    - _posts/2017/2017-03-29-kirja-arvostelu-energian-aika.md
+    - _posts/2017/2017-04-19-voisiko-lohkoketjukronikka-ennaltaehkaista-totuuskuution.md
+    - _posts/2018/2018-02-06-kuukauden-kirjat-tammikuu-2018.md
+    - _posts/2018/2018-03-21-kuukauden-kirjat-helmikuu-2018.md
+    - _posts/2019/2019-09-18-ymparistorealistin-kasikirja-vahan-realismia-paljon-kasienheiluttelua.md
+    - _posts/2019/2019-11-15-book-review-mcafee-more-from-less.md
+    - _posts/2019/2019-11-15-kirja-arvostelu-more-from-less-mcafee-2019.md
+    - _posts/2020/2020-11-03-yhteinen-kartta-suomen-tulevaisuuteen-hiski-haukkala-2020-suuren-pelin-paluu.md
+    - _posts/2021/2021-01-05-ultima-ratio-ja-operaatio-punainen-kettu.md
+    - _posts/2022/2022-06-15-book-review-the-invention-of-humanity-stuurman-2017.md
+
+- id: misc
+  title: "Miscellany"
+  blurb: "Odds and ends: gear, clothes, insignia and one-off posts."
+  items:
+    - _posts/2015/2015-05-25-first-blog-post.md
+    - _posts/2016/2016-06-24-dear-scots-vote-again-we-want-toll-free-haggis.md
+    - _posts/2017/2017-09-14-flesh-may-be-weak-savotta-is-strong.md
+    - _posts/2017/2017-12-15-kuinka-selvita-suomessa-ilman-keinokuituja-ja-parantaa-elamanlaatuaan.md
+    - _posts/2018/2018-05-02-omien-merkkien-ja-tunnuksien-kaytosta.md
+    - _posts/2020/2020-03-06-tilannekatsaus-3-3-6-3-2020.md
+    - _posts/2020/2020-04-01-lehdistotiedote-ventilator-crowd-finland-joukkoistaa-hatavarahengityskoneen-rake.md

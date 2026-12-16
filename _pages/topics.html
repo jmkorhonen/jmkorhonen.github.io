@@ -1,0 +1,23 @@
+---
+layout: archive
+permalink: /topics/
+title: "Topics"
+description: "A topical index of the essays, notes and logs on this site, from nuclear power and the energy transition to inequality, war and artificial intelligence."
+author_profile: false
+toc: true
+toc_index: true
+toc_label: "Topics"
+---
+{% comment %}
+  Topical index. The topics and their entries are in _data/topics.yml (file
+  paths); an entry can appear under several topics. Newest first in each topic.
+{% endcomment %}
+<p class="topics__intro">Everything on this site, sorted by subject. Many pieces appear under more than one topic. Hover over a title for a one-line summary.</p>
+{% include lang-filter.html %}
+{% for t in site.data.topics %}
+{% assign t_docs = site.documents | where_exp: "d", "t.items contains d.relative_path" | sort: "date" | reverse %}
+<h2 id="{{ t.id }}" class="archive__subtitle topics__title">{{ t.title }} <span class="topics__count">{{ t_docs.size }}</span></h2>
+<p class="topics__blurb">{{ t.blurb }}</p>
+{% for d in t_docs %}<div class="list__item topics__item"{% if d.lang %} data-lang="{{ d.lang }}"{% endif %}><a href="{{ d.url | relative_url }}"{% if d.description %} title="{{ d.description | escape }}"{% endif %}>{{ d.title }}</a> <span class="topics__meta">{{ d.date | date: "%Y" }}{% if d.lang %} · {{ d.lang | upcase }}{% endif %}{% if d.collection == "notes" %} · note{% elsif d.collection == "log" %} · log{% endif %}</span></div>
+{% endfor %}
+{% endfor %}

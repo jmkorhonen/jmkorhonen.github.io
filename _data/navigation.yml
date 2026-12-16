@@ -32,6 +32,9 @@ main:
   #- title: "Portfolio"
   #  url: /portfolio/
         
+  - title: "Topics"
+    url: /topics/
+
   - title: "ALL"
     url: /year-archive/
 

@@ -366,3 +366,13 @@ html[data-paper]:not([data-theme="dark"]) .page__content table { background: #FF
 .sidebar .toc .toc__list, .sidebar .toc .toc__list li:last-child, .toc__details { margin-bottom: 0; }
 .sidebar .toc { overflow-x: hidden; padding-bottom: 0.3rem; }
 .permalink-share { clear: both; width: 100%; max-width: 70ch; }
+
+/* --- Topics page ------------------------------------------------------------ */
+.topics__intro { font-family: var(--jmk-serif); }
+.archive__subtitle.topics__title { font-family: var(--jmk-sans) !important; font-size: 1.3rem !important; font-weight: 500; letter-spacing: 0 !important; text-transform: none !important; color: var(--jmk-ink); margin-top: 2.4rem; padding-bottom: 0.3rem; scroll-margin-top: 5rem; }
+.topics__count { font-family: var(--jmk-mono); font-size: 0.7em; font-weight: 400; color: var(--jmk-ink-2); margin-left: 0.3em; }
+.topics__blurb { font-family: var(--jmk-serif); font-size: 0.95rem; color: var(--jmk-ink-2); margin: 0.2rem 0 0.6rem; max-width: 70ch; }
+.topics__item { font-family: var(--jmk-serif); font-size: 0.98rem; line-height: 1.4; padding: 0.22rem 0; border: 0 !important; margin: 0 !important; }
+.topics__item a { text-decoration: none; }
+.topics__item a:hover { text-decoration: underline; }
+.topics__meta { font-family: var(--jmk-mono); font-size: 0.72rem; color: var(--jmk-ink-2); white-space: nowrap; margin-left: 0.4em; }

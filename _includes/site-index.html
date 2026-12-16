@@ -2,6 +2,7 @@
 <nav class="site-index" aria-label="Site sections">
   <h4 class="site-index__title">Sections</h4>
   <ul>
+    <li><a href="{{ '/topics/' | relative_url }}"{% if page.url == '/topics/' %} aria-current="page"{% endif %}>Topics</a> <span>by subject</span></li>
     <li><a href="{{ '/essays/' | relative_url }}"{% if page.url == '/essays/' %} aria-current="page"{% endif %}>Essays</a> <span>longer reads</span></li>
     <li><a href="{{ '/notes/' | relative_url }}"{% if page.url == '/notes/' %} aria-current="page"{% endif %}>Notes</a> <span>summaries, notebooks</span></li>
     <li><a href="{{ '/log/' | relative_url }}"{% if page.url == '/log/' %} aria-current="page"{% endif %}>Log</a> <span>work log</span></li>

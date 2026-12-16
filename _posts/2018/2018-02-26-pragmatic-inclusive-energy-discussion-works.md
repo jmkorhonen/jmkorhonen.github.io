@@ -1,7 +1,7 @@
 ---
 title: "Pragmatic, inclusive energy discussion works"
 lang: en
-description: "Ydinvoiman kannatus Suomessa nousi seitsemän prosenttiyksikköä vuodessa maltillisen keskustelun aikana. Maksimalistiset energiasuunnitelmat ovat virhe; kaikkia päästövähennyksiä tulee tukea."
+description: "Support for nuclear power in Finland rose seven percentage points in a year of moderate debate. Maximalist energy plans are a mistake; every emission cut deserves support."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018
