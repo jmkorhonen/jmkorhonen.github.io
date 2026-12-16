@@ -1,6 +1,7 @@
 ---
 title: "The gamble gamblers won’t take"
 lang: en
+description: "At a COP21 debate, a WISE activist who wanted renewables alone to cover demand refused to bet that world energy use will fall, conceding it will rise, which undercuts his scenario."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2015

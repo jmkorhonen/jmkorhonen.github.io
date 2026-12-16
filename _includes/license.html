@@ -19,7 +19,7 @@
         <a href="https://creativecommons.org/licenses/by-nc/4.0/">Creative Commons Attribution-NonCommercial 4.0 International License</a>.</p>
 
       {% when "Copyright" %}
-        <p>© {{ page.copyright_year | default: site.time | date: "%Y" }}
+        <p>© {% if page.copyright_year %}{{ page.copyright_year }}{% else %}{{ page.date | default: site.time | date: "%Y" }}{% endif %}
         {{ page.author | default: site.author.name }}. All rights reserved.</p>
 
       {% else %}

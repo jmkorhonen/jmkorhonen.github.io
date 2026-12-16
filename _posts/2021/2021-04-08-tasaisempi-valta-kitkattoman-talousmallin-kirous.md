@@ -1,6 +1,7 @@
 ---
 title: "Tasaisempi valta: kitkattoman talousmallin kirous"
 lang: fi
+description: "Yhteiskunnalliset ajatusmallit perustuvat vanhoihin yksinkertaistuksiin. Kirjaluonnoksen osio käsittelee kitkattoman talousmallin oletusten ongelmia ja sitä, mitä niillä jää pois."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2021

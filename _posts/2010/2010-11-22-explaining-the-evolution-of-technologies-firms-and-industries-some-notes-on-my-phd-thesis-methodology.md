@@ -1,6 +1,7 @@
 ---
 title: Explaining the evolution of technologies, firms, and industries
 lang: en
+description: "Presents PhD method for studying technology evolution under resource constraints, starting with Outokumpu's flash furnace, developed after 1945 to save electricity."
 date: 2010-11-22 Mon 12:31
 permalink: /posts/2010/2010-11-22-explaining-the-evolution-of-technologies-firms-and-industries-some-notes-on-my-phd-thesis-methodology/
 perma_id: id202512231314

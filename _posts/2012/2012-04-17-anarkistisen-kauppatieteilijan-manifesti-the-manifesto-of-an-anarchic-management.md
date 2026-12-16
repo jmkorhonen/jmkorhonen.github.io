@@ -1,6 +1,7 @@
 ---
 title: "Anarkistisen kauppatieteilijän manifesti (The Manifesto of an Anarchic Management Scholar)"
 lang: en
+description: "Introduces a 2011 essay on doing management research that is useless for commercial interests yet still rewarded, and might collapse capitalism. Finnish; no translation yet."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2012

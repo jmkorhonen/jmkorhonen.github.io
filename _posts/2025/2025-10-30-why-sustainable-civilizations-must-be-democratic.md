@@ -1,6 +1,7 @@
 ---
 title: Why Sustainable Societies Must Be Democratic
 lang: en
+description: "Argues that finite biosphere and growing technological power require limits on human activity, and that only democratic societies can sustain such limits."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2025

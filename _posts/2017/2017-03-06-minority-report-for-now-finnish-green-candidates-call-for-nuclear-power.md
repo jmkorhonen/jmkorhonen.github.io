@@ -1,6 +1,7 @@
 ---
 title: "Minority report - for now? Finnish Green candidates call for nuclear power"
 lang: en
+description: "Translation of a statement by four Finnish Green candidates who want both nuclear power and renewables against climate change; it is their view, not party policy."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

@@ -1,6 +1,7 @@
 ---
 title: "Miten niukkuudet tekivät minusta talousteoriaskeptikon"
 lang: fi
+description: "Väitöskirjatyö niukkuuksien vaikutuksesta keksintöihin paljasti, ettei neoklassinen talousteoria selitä, mitä niukkuudet ovat. Se otaksuu niukkuuden pysyväksi ja luottaa hintamekanismiin."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

@@ -1,6 +1,7 @@
 ---
 title: "Maailma on epälineaarinen. Siksi kaikki aktivismi kannattaa."
 lang: fi
+description: "Maailma on epälineaarinen järjestelmä, jossa pienillä teoilla voi olla suuria vaikutuksia ja joiden kulkua ei voi ennustaa. Lisäksi teot muokkaavat sosiaalisia normeja."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

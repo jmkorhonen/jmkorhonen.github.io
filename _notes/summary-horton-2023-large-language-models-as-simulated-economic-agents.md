@@ -1,6 +1,7 @@
 ---
 title: "Horton (2023): Large Language Models as Simulated Economic Agents"
 lang: en
+description: "Summary of Horton (2023), who proposes LLMs as 'homo silicus' for cheap pre-tests of economic hypotheses, and of how he answers the usual objections."
 author: Janne M. Korhonen
 license: CC-BY-SA
 copyright_year: 2025

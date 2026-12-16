@@ -1,6 +1,7 @@
 ---
 title: "Tasaisempi valta: miksi sukupolvialuksen resurssit täytyy jakaa reilusti"
 lang: fi
+description: "Sukupolvialuksen asuttavan pinta-alan jakamista pohtiva ajatuskoe havainnollistaa, miksi rajallisten resurssien jako ihmisten kesken on ratkaistava reilusti."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2021

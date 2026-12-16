@@ -1,6 +1,7 @@
 ---
 title: "Onko Vastaamo vieläkään turvallinen?"
 lang: fi
+description: "Vastaamo käyttää oletettavasti yhä samaa järjestelmää kuin vuoden 2018 tietomurron aikaan, eikä sen turvallisuutta ole todennettu julkisesti. Avoin tiedottaminen on tarpeen."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

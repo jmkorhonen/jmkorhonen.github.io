@@ -1,6 +1,7 @@
 ---
 title: "\"How Radical is a Radical Innovation?\" Kasmire, Korhonen and Nikolic (2012)"
 lang: en
+description: "Announces a first journal paper arguing that 'radical' innovations arise from ordinary step-by-step development, not conceptual leaps, citing frequent simultaneous discoveries."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2012

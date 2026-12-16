@@ -1,6 +1,7 @@
 ---
 title: "Over 100 Finnish election candidates - Greens included - call for small reactors for district heating"
 lang: en
+description: "Over a hundred Finnish municipal election candidates, many of them Greens, ask cities to study small reactors for district heating; the post translates the statement."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

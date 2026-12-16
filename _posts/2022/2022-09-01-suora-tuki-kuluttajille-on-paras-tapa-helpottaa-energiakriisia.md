@@ -1,6 +1,7 @@
 ---
 title: "Suora tuki kuluttajille on paras tapa helpottaa energiakriisiä"
 lang: fi
+description: "Kotitalouksien ja yritysten suora tuki on tehokkain tapa lieventää sähkön hinnan nousua, ja sen kustannukset voi kattaa verottamalla tuottajien ansiottomia voittoja."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2022

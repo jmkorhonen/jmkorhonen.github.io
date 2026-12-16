@@ -1,6 +1,7 @@
 ---
 title: "Mark Lynas' \"Nuclear 2.0:\" The case for a Grand Alliance of Low Carbon"
 lang: en
+description: "Reviews Mark Lynas's e-book Nuclear 2.0, which argues that limiting warming needs all low-carbon options including nuclear, since even Greenpeace's scenario falls short."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2013

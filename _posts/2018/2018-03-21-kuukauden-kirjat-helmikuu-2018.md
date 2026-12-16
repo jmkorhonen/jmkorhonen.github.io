@@ -1,6 +1,7 @@
 ---
 title: "Kuukauden kirjat: helmikuu 2018"
 lang: fi
+description: "Helmikuun 2018 lukemiston muistiinpanot, muun muassa Cathy O'Neilin Weapons of Math Destruction (algoritmien valta ja syrjivyys) ja Heikki Patomäen Tulevaisuuden politiikkaa."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

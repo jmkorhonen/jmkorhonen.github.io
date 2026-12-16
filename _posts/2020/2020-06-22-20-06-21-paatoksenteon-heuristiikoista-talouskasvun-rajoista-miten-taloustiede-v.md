@@ -1,6 +1,7 @@
 ---
 title: "20-06-21 Päätöksenteon heuristiikoista, talouskasvun rajoista, miten taloustiede vaikeuttaa ongelmanratkaisua"
 lang: fi
+description: "Kolmen säännön heuristiikka päätöksentekoon sekä Otero ym. (2020): talouskasvu lisää biodiversiteettituhoja, ja irtikytkennän tueksi on vain heikkoa näyttöä."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

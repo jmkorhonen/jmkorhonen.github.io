@@ -1,6 +1,7 @@
 ---
 title: "Suoraan Twitteristä: näin eriarvoisuus toimii tuhokehityksen moottorina"
 lang: fi
+description: "Twitter-ketjusta muokattu argumentti Lauri Murasen kanssa kirjoitettavaan kirjaan: eriarvoisuus ajaa ympäristötuhoa. Kirjoittaja kertoo muuttaneensa näkemyksiään."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

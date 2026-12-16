@@ -1,6 +1,7 @@
 ---
 title: Finland is the land of personal freedom, and that's why I love it
 lang: en
+description: "On Finland's centennial the author argues that universal free education and study support gave citizens personal freedom, and that this explains how a small country achieved so much."
 date: 2017-12-05 Tue 14:57
 permalink: /posts/2017/2017-12-05-finland-is-the-land-of-personal-freedom/
 perma_id: id201712051457

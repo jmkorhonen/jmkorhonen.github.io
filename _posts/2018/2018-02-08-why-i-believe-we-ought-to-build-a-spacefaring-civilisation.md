@@ -1,6 +1,7 @@
 ---
 title: "Why I believe we ought to build a spacefaring civilisation"
 lang: en
+description: "Humans may be the only spacefaring intelligence nearby, and cosmic disasters are certain, so space programmes and environmental protection both serve the survival of life."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

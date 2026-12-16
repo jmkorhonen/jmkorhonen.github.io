@@ -1,6 +1,7 @@
 ---
 title: "Väkivallaton vastarinta toimii"
 lang: fi
+description: "Kirjoitus kuvaa jääkäriliikkeen alkua vuonna 1914 laittomana nuorten kansalaisaktivismina, joka tähtäsi Suomen irrottamiseen Venäjästä, ja arvioi sen merkitystä."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

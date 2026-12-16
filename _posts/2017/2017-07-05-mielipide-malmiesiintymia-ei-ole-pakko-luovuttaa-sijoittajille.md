@@ -1,6 +1,7 @@
 ---
 title: "Mielipide: Malmiesiintymiä ei ole pakko luovuttaa sijoittajille"
 lang: fi
+description: "Rautalammin skandiumesiintymän ei tarvitse päätyä yksityisille kaivosyhtiöille: Outokummun valtionyhtiö osoitti, että malmi voi hyödyttää koko kansaa ja teknologiaosaamista."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

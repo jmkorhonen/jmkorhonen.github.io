@@ -1,6 +1,7 @@
 ---
 title: "Finnish version of \"Climate Gamble\" now out!"
 lang: en
+description: "Announcement of the Finnish book Uhkapeli ilmastolla, co-written with Rauli Partanen, arguing that claims nuclear cannot help the climate fight are misleading; English version planned."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2015

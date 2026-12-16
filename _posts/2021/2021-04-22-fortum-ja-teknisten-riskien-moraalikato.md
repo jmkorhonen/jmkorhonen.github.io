@@ -1,6 +1,7 @@
 ---
 title: "Fortum ja teknisten riskien moraalikato"
 lang: fi
+description: "Fortum hakee Hollannilta korvauksia vuonna 2016 valmistuneen hiilivoimalan sulkemisesta. Kirjoittaja pitää tätä moraalikatona, joka uhkaa valtioiden kykyä säännellä teollisuutta."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2021

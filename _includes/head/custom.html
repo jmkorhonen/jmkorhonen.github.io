@@ -4,11 +4,12 @@
 
 <!-- Table of Contents javascript-->
 <script defer src="{{ '/assets/js/toc.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/captions.js' | relative_url }}"></script>
 
 <!-- Support for Academicons -->
 <link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
 
-<!-- favicon from https://commons.wikimedia.org/wiki/File:OOjs_UI_icon_academic-progressive.svg -->
+<!-- favicon: rataspuu symbol, small version (all icon sizes), see images/rataspuu*.svg -->
 <link rel="apple-touch-icon" sizes="180x180" href="{{ base_path }}/images/apple-touch-icon-180x180.png"/>
 <link rel="icon" type="image/svg+xml" href="{{ base_path }}/images/favicon.svg"/>
 <link rel="icon" type="image/png" href="{{ base_path }}/images/favicon-32x32.png" sizes="32x32"/>
@@ -18,3 +19,6 @@
 <meta name="theme-color" content="#ffffff"/>
 
 <!-- end custom head snippets -->
+
+<!-- Paper tint: blue by default (set on <html>). ?paper=warm|blue|white overrides it and is remembered in this browser -->
+<script>(function(){try{var q=new URLSearchParams(location.search).get('paper');if(q){localStorage.setItem('paper',q);}var p=q||localStorage.getItem('paper');if(p==='white'){document.documentElement.removeAttribute('data-paper');}else if(p){document.documentElement.setAttribute('data-paper',p);}}catch(e){}})();</script>

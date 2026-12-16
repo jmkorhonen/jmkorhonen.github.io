@@ -1,6 +1,7 @@
 ---
 title: "Miksi tuen Elokapinaa"
 lang: fi
+description: "Nykykehityksellä lämpeneminen voi nousta yli kahden, jopa 4-5 asteeseen. Kirjoittaja pitää Elokapinan väkivallatonta kansalaistottelemattomuutta kannatettavana."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2019

@@ -1,6 +1,7 @@
 ---
 title: "Jos vaikka haluaisimme pelastaa maailman: PLAN B"
 lang: fi
+description: "Ilmastokriisin torjunta vaatii päästöjen merkittävää laskua: lähes kaikki sähköistetään, polttoaineiden käyttöä rajataan ja metsitystä lisätään. Aikaa on enintään 30 vuotta."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2019

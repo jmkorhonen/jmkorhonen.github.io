@@ -1,0 +1,15 @@
+---
+layout: null
+permalink: /search.json
+sitemap: false
+---
+{%- assign docs = site.posts | concat: site.notes | concat: site.log -%}
+[
+{%- for d in docs -%}{%- unless d.published == false or d.search == false -%}
+{"t":{{ d.title | strip_html | jsonify }},"u":{{ d.url | relative_url | jsonify }},"d":{{ d.date | date: "%Y-%m-%d" | jsonify }},"l":{{ d.lang | default: "" | jsonify }},"c":{{ d.collection | jsonify }},"s":{{ d.description | default: "" | strip_html | jsonify }},"g":{{ d.tags | join: " · " | jsonify }},"x":{{ d.content | strip_html | normalize_whitespace | jsonify }}},
+{%- endunless -%}{%- endfor -%}
+{%- for p in site.pages -%}{%- if p.title and p.search != false and p.sitemap != false and p.url != "/search/" -%}{%- unless p.url contains ".json" or p.url contains "test" or p.url contains "markdown" or p.url contains "guide" or p.url contains "404" -%}
+{"t":{{ p.title | strip_html | jsonify }},"u":{{ p.url | relative_url | jsonify }},"d":"","l":{{ p.lang | default: "" | jsonify }},"c":"pages","s":{{ p.description | default: "" | strip_html | jsonify }},"g":"","x":{{ p.content | strip_html | normalize_whitespace | truncatewords: 400 | jsonify }}},
+{%- endunless -%}{%- endif -%}{%- endfor -%}
+{}
+]

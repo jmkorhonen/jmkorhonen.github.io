@@ -1,6 +1,7 @@
 ---
 title: "On the Kremlin's Imperialism"
 lang: en
+description: "A Finnish leftist argues that the war in Ukraine stems from the Kremlin's imperial ambitions and fear of democracy, not from NATO, whose deployments were minimal before 2014."
 date: 2022-02-23 Wed 11:00
 author: Janne M. Korhonen
 license: Copyright

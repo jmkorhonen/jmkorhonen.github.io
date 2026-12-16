@@ -1,6 +1,7 @@
 ---
 title: "(Descriptive) theories of change"
 lang: en
+description: "Van de Ven and Poole's four theories of change (life cycle, teleology, dialectics, evolution); evolution is the most interesting, and complex systems can change endogenously."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2011

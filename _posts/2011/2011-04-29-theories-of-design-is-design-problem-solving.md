@@ -1,6 +1,7 @@
 ---
 title: "Theories of design - is design problem-solving?"
 lang: en
+description: "Defends Herbert Simon against Schön's followers: design as search in a design space is not naive optimisation, and Simon's 1996 book makes this clear."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2011

@@ -1,6 +1,7 @@
 ---
 title: 'Russian industrial mobilization cannot alter the outcome of the war'
 lang: en
+description: "Russia's industry lacks the capacity and machine tools to produce enough modern weapons, and civilian industry cannot be converted quickly, so mobilization will not change the war's outcome."
 date: 2022-09-21 Wed 14:44
 author: Janne M. Korhonen
 license: Copyright

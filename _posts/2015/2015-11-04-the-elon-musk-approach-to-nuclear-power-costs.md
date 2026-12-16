@@ -1,6 +1,7 @@
 ---
 title: "The Elon Musk approach to nuclear power costs"
 lang: en
+description: "Applying Musk's first-principles reasoning, the post estimates how cheap nuclear power could be from the material inputs listed in the Forsmark plant's Environmental Product Declaration."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2015

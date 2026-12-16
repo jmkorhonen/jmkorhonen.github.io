@@ -1,6 +1,7 @@
 ---
 title: "Graphic of the Week: Having too much and too little renewables - at the same time"
 lang: en
+description: "Scaling German-Austrian wind and solar up eightfold and fourfold yields surpluses and shortfalls at once, threatening firm power's economics; reader input invited."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2014

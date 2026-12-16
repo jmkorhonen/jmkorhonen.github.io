@@ -1,6 +1,7 @@
 ---
 title: "Kirja-arvostelu: Energian aika"
 lang: fi
+description: "Arvio Aki Suokon ja Rauli Partasen kirjasta, joka kuvaa edullisen energian merkitystä taloudelle ja nojaa biofysikaaliseen taloustieteeseen valtavirran sijaan."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

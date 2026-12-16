@@ -1,6 +1,7 @@
 ---
 title: "Donitsitaloustiede, osa 2/8: Mikä on taloustieteen tavoite?"
 lang: fi
+description: "Raworth-sarjan toinen osa: talous on jäänyt BKT:n kasvattamisen palvelijaksi, vaikka mittari on arvovalinta eikä luonnonlaki. Kysymys talouden tarkoituksesta on unohtunut."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

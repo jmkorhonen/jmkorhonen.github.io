@@ -1,6 +1,7 @@
 ---
 title: "Circular Economy: indicators and measurements"
 lang: en
+description: "Overview of EU circular economy indicators from macro to micro level, noting Finland's low circularity rate (2-4.5 %) against the EU average of 11.8 % in 2023."
 date: 2025-11-28 Fri 11:36
 permalink: /notes/CE-circular-economy-indicators-and-measurements/
 perma_id: id202511281136

@@ -1,6 +1,7 @@
 ---
 title: KILL ALL HUMANS...and then what? Artificial intelligences remain dependent on human civilisation for their own survival
 lang: en
+description: "An interactive toy model with human industry, machine industry and compute asks whether AI industry can become self-sustaining before civilisational disruption destroys its compute."
 date: 2026-09-24 Thu 15:12
 permalink: /posts/2026/2026-09-24_kill_all_humans_and_then_what/
 perma_id: id202609241512

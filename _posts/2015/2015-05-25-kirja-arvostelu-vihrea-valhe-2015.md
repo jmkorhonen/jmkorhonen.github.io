@@ -1,6 +1,7 @@
 ---
 title: "Kirja-arvostelu: Vihreä valhe (2015)"
 lang: fi
+description: "Mikko Paunion kirjassa jätehuoltoa ja hygieniaa koskeva kritiikki on terävää, mutta vihreiden mustamaalaus ja natsisyytökset hukuttavat sen alleen."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2015

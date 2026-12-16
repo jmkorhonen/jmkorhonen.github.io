@@ -1,6 +1,7 @@
 ---
 title: "Ympäristörealistin käsikirja: vähän realismia, paljon käsienheiluttelua"
 lang: fi
+description: "Kirjoittaja käy läpi Suomen Perustan kirjan luvut ja arvioi sen poliittiseksi retoriikaksi, joka sekoittaa tunnettuja faktoja harhaanjohtaviin puolitotuuksiin."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2019

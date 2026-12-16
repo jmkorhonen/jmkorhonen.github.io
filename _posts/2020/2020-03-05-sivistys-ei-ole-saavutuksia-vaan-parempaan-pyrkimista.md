@@ -1,6 +1,7 @@
 ---
 title: "Sivistys ei ole saavutuksia, vaan parempaan pyrkimistä"
 lang: fi
+description: "Hyvät aikomukset eivät tee vääryydestä oikeutta. Sekä yksilöt että Eurooppa selittelevät tekojaan, kuten siirtomaiden riistoa, vetoamalla omaan hyvyyteensä."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

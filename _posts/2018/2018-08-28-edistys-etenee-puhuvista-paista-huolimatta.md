@@ -1,6 +1,7 @@
 ---
 title: "Edistys etenee puhuvista päistä huolimatta"
 lang: fi
+description: "Edistyksen puolustajat omivat menneen moraalisen edistyksen mutta vastustavat oman aikansa edistystä. Esimerkkinä Aino Pennasen kansalaistottelemattomuus pakkopalautusta vastaan."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

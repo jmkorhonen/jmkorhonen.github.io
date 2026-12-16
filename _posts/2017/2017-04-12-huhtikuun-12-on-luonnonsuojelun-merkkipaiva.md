@@ -1,6 +1,7 @@
 ---
 title: "Huhtikuun 12. on luonnonsuojelun merkkipäivä"
 lang: fi
+description: "Syvävihreä näkemys ihmisestä luonnon viholliselta on lyhytnäköinen: Auringon kirkastuessa elämä Maassa päättyy ilman korkeaenergistä, avaruuteen yltävää sivilisaatiota."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

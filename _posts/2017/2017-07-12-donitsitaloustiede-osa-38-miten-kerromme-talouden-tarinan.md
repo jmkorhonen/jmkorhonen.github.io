@@ -1,6 +1,7 @@
 ---
 title: "Donitsitaloustiede, osa 3/8: Miten kerromme talouden tarinan?"
 lang: fi
+description: "Raworth-sarjan kolmas osa: talouden tarinassa markkinat, yritykset ja valtio saavat valmiit roolit, ja neoliberaali käsikirjoitus jättää kotitaloudet ja yhteiskunnan sivuun."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

@@ -6,10 +6,13 @@
     {% if page.author_profile or layout.author_profile %}
       {% include author-profile.html %}
     {% elsif page.toc %}
-      <nav class="toc">
-        <header><h4 class="nav__title">{{ page.toc_label | default: "Contents" }}</h4></header>
-        <ul id="toc-list" class="toc__list"></ul>
+      <nav class="toc{% if page.toc_index %} toc--index{% endif %}{% if page.toc_years %} toc--years{% endif %}" aria-label="{{ page.toc_label | default: 'Contents' }}">
+        <details class="toc__details" open>
+          <summary class="nav__title">{{ page.toc_label | default: "Contents" }}</summary>
+          <ul id="toc-list" class="toc__list"></ul>
+        </details>
       </nav>
+      {% if page.toc_index %}{% include site-index.html %}{% endif %}
     {% endif %}
 
     {% if page.sidebar %}

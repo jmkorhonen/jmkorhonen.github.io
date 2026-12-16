@@ -1,6 +1,7 @@
 ---
 title: "Mitä tapahtui Three Mile Islandissa (kirjasta Musta Hevonen)"
 lang: fi
+description: "Kuvaus vuoden 1979 Three Mile Islandin onnettomuudesta: ydin suli osittain, mutta kukaan ei kuollut. Syinä olivat laitevika, koulutuspuutteet ja viestinnän epäonnistuminen."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

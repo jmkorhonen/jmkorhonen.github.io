@@ -5,6 +5,7 @@ date: 2025-11-14
 layout: single
 author_profile: false
 toc: true
+toc_index: true
 collection: notes
 permalink: /notes/
 published: true

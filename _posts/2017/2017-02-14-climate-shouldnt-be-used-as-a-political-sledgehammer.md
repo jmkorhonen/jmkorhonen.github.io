@@ -1,6 +1,7 @@
 ---
 title: "Climate shouldn't be used as a political sledgehammer"
 lang: en
+description: "Many use climate change to push policies they already favoured, which damages credibility; environmental groups should accept that all solutions are now needed."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

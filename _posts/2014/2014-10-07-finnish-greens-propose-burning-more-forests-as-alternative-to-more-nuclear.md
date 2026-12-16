@@ -1,6 +1,7 @@
 ---
 title: "Finnish Greens propose burning more forests as alternative to more nuclear"
 lang: en
+description: "The Greens' plan to replace Fennovoima's 9-10 TWh with wind, wood cogeneration, solar, pellets and efficiency is feasible on paper but skips costs and has deeper problems."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2014

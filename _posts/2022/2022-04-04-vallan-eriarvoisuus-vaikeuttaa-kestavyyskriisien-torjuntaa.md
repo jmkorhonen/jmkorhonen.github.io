@@ -1,6 +1,7 @@
 ---
 title: "Vallan eriarvoisuus vaikeuttaa kestävyyskriisien torjuntaa"
 lang: fi
+description: "Epätasaisesti jakautunut taloudellinen ja poliittinen valta hidastaa ilmasto- ja muiden kestävyyskriisien torjuntaa. Ratkaisuksi esitetään vallan radikaalia demokratisointia."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2022

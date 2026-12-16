@@ -1,6 +1,7 @@
 ---
 title: "Kommentti raporttiin Lohkoketjuteknologia - Luottamuksen koodi hajautuneessa yhteiskunnassa"
 lang: fi
+description: "Kommentti Petri Honkasen raporttiin: lohkoketju voi olla yleiskäyttöinen teknologia, mutta ennusteet ovat ennenaikaisia, ja sen libertaristiset juuret vaativat kriittistä tarkastelua."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

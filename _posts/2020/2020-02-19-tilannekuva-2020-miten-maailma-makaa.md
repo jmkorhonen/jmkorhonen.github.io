@@ -1,6 +1,7 @@
 ---
 title: "Tilannekuva 2020: miten maailma makaa?"
 lang: fi
+description: "Kirjoittajan tilannekuva ympäristön, talouden ja politiikan trendeistä: kapitalismi voittaa elossapitojärjestelmämme vastaisen sodan, kunnes systeeminen romahdus koittaa."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

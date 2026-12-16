@@ -1,6 +1,7 @@
 ---
 title: "Is Finland's prime minister going to abandon Ukraine to win the elections?"
 lang: en
+description: "Orpo's economic troubles before the 2027 election may tempt him to push Ukraine toward peace with Russia. Evidence of reduced aid is lacking, but his incentives raise concern."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2025

@@ -1,6 +1,7 @@
 ---
 title: "Justifying liberalism and socialism without God (a commentary to Yuval Harari's \"Sapiens\")"
 lang: en
+description: "Against Harari's claim in Sapiens, the post argues that equal human worth needs no belief in God, and that Rawls's veil of ignorance justifies equal treatment on its own."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2016

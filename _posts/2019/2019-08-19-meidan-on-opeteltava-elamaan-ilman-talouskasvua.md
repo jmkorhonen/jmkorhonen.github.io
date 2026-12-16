@@ -1,6 +1,7 @@
 ---
 title: "Meidän on opeteltava elämään ilman talouskasvua"
 lang: fi
+description: "Kirjoittaja on kasvuagnostikko: talouskasvu ei nykyisin onnistu ilman ympäristövahinkojen lisääntymistä, joten yhteiskunnat tarvitsevat suunnitelman, joka kestää kasvun hyytymisen."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2019

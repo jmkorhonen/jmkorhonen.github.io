@@ -1,6 +1,7 @@
 ---
 title: "Post-scarcity: a research review (in progress!)"
 lang: en
+description: "Niukkuuden jälkeinen talous on tutkimuskirjallisuuden mukaan odotettua toteutettavampi, mutta vaatii uusia instituutioita yhteisresursseille ja eriarvoisuuden torjuntaa."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

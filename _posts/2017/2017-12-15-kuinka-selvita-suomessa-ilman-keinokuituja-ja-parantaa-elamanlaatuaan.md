@@ -1,6 +1,7 @@
 ---
 title: "Kuinka selvitä Suomessa ilman keinokuituja (ja parantaa elämänlaatuaan!)"
 lang: fi
+description: "Kokemuksia seitsemän vuoden pärjäämisestä ilman keinokuituvaatteita villalla ja sarkalla kaikissa sääoloissa ja matkoilla, jotka mahtuvat yhteen käsimatkatavararepun."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

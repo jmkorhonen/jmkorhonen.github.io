@@ -1,6 +1,7 @@
 ---
 title: "Toivomukseni tolkun ihmisille 6.12.2017"
 lang: fi
+description: "Natsien marssien vastustajia moittivat 'tolkun ihmiset' muistuttavat 1930-luvun sivusta katsojia; kirjoittaja pyytää heitä olemaan ylistämättä Orwellia tai Sophie Schollia."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

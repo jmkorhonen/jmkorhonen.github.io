@@ -1,6 +1,7 @@
 ---
 title: "Mitä bitcoineihin (ja muihin kryptovaluuttoihin) sijoittavan kannattaa tietää"
 lang: fi
+description: "Bitcoinin ja muiden kryptovaluuttojen arvostus perustuu spekulatiiviseen kuplaan, ja sijoitusten menettämisen riski on merkittävä. Kirjoitus kokoaa sijoittajan tärkeimmät varoitukset."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

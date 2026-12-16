@@ -1,6 +1,7 @@
 ---
 title: "Mitä yhteistä on ihmisuhreilla, flunssarohdoilla ja työllisyyspolitiikalla?"
 lang: fi
+description: "Korrelaation sekoittaminen kausaliteettiin selittää niin ihmisuhrien uskottavuuden kuin flunssarohtojen ja hallituksen työllisyyspolitiikan väitetyt vaikutukset."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2021

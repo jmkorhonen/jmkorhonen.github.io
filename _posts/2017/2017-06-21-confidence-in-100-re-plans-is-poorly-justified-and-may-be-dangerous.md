@@ -1,6 +1,7 @@
 ---
 title: "Confidence in 100% RE plans is poorly justified and may be dangerous"
 lang: en
+description: "No country has decarbonized as fast as nuclear expansion once did, so the burden of proof lies with 100% renewable plans that rule out nuclear and carbon capture."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

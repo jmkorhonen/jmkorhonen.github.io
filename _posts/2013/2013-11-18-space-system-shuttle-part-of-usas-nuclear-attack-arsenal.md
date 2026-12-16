@@ -1,6 +1,7 @@
 ---
 title: Space system “Shuttle,” part of USA’s nuclear attack arsenal?
 lang: en
+description: "The Shuttle's unrealistic launch schedule puzzled Soviet analysts, who saw its one customer willing to bear the cost and complexity in the US Air Force."
 date: 2013-11-18 Mon 17:49
 author: Janne M. Korhonen
 license: Copyright

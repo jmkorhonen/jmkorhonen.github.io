@@ -1,6 +1,7 @@
 ---
 title: "Janne M. Korhosen kirjoituksia"
 lang: fi
+description: "Tämä blogi on alusta pidemmille suomenkielisille kirjoituksille energiapolitiikasta, ympäristöstä sekä tekniikan ja keksintöjen historiasta, tutkimustietoon perustuen."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2015

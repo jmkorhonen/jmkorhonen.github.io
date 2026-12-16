@@ -1,6 +1,7 @@
 ---
 title: "Turvallisuusviranomaisten valtuuksista ja niiden laajentamisesta Aarnio-jupakan valossa"
 lang: fi
+description: "Keisari Aarnio -kirjan perusteella turvallisuusviranomaisten valtuuksia ei pidä laajentaa ennen kuin toimintakulttuuri ja valtuuksien käyttö on selvitetty ulkopuolisin selvityksin."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

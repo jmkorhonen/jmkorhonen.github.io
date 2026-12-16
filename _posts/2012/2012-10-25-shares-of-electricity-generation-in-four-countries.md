@@ -1,6 +1,7 @@
 ---
 title: "Shares of electricity generation in four countries"
 lang: en
+description: "Graph of fossil and clean (renewables and nuclear) shares of electricity generation in four countries, from World Bank and IEA data, with links to related graphs."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2012

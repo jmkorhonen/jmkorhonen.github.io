@@ -1,6 +1,7 @@
 ---
 title: "Bitcoinin ja lohkoketjubisneksen tilanne, 22.12.17"
 lang: fi
+description: "Bitcoinin kurssinousu on pääosin spekulaatiota, ja valuuttana se toimii huonosti; lisäksi yksityisyyden suoja voi hidastaa lohkoketjujen yleistymistä, kertovat ReCon-projektin havainnot."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

@@ -1,6 +1,7 @@
 ---
 title: "Kuukauden kirjat: Tammikuu 2018"
 lang: fi
+description: "Minikatsaus tammikuussa 2018 luettuihin kirjoihin, mm. Hemingwayn novellit, Hararin Homo Deus ja Botsmanin Who can you trust? luottamuksesta."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

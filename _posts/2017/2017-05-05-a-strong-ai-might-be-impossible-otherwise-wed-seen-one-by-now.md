@@ -1,6 +1,7 @@
 ---
 title: "A \"strong\" AI might be impossible - otherwise we'd seen one by now"
 lang: en
+description: "Building on Kevin Kelly's critique, the post turns the Fermi Paradox on AI: if strong AI were inevitable, an alien one should have shown up, so it may be very hard or impossible."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

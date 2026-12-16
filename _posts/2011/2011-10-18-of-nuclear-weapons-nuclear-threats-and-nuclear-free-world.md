@@ -1,6 +1,7 @@
 ---
 title: "Of nuclear weapons, nuclear threats, and nuclear-free world"
 lang: en
+description: "Argues that nuclear war risk, estimated at up to 1 in 100 per year, deserves more study, and that cutting arsenals and hair-trigger alert is worth pursuing; lists sources."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2011

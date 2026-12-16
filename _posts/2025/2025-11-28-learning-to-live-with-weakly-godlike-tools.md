@@ -1,6 +1,7 @@
 ---
 title: "Learning to live with weakly godlike tools"
 lang: en
+description: "Powerful technologies call for restraint rather than invention, but wealth concentration and outdated institutions leave a few decision-makers insulated from consequences."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2025

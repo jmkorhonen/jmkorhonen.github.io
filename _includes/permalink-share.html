@@ -1,0 +1,38 @@
+{% comment %}
+  Permanent short link and plain share links (no third-party scripts).
+  The short link /idYYYYMMDDHHMM/ comes from perma_id and survives changes to the
+  title or folder structure; it stays valid on another host as long as the
+  redirect pages are generated (jekyll-redirect-from) and the domain moves too.
+{% endcomment %}
+{% if page.perma_id %}{% assign plink = site.url | append: site.baseurl | append: "/" | append: page.perma_id | append: "/" %}{% else %}{% assign plink = page.url | absolute_url %}{% endif %}
+{% assign ptitle = page.title | strip_html | strip %}
+{% assign l_perma = "Permalink" %}{% assign l_copy = "Copy" %}{% assign l_copied = "Copied" %}{% assign l_share = "Share" %}{% assign l_email = "Email" %}
+<section class="permalink-share" aria-label="{{ l_perma }} / {{ l_share }}">
+  <p class="permalink-share__row">
+    <span class="permalink-share__label">{{ l_perma }}</span>
+    <a class="permalink-share__url" href="{{ plink }}" rel="bookmark">{{ plink | remove: "https://" | remove: "http://" }}</a>
+    <button type="button" class="permalink-share__btn" data-copy="{{ plink }}" data-done="{{ l_copied }}">{{ l_copy }}</button>
+  </p>
+  <p class="permalink-share__row">
+    <span class="permalink-share__label">{{ l_share }}</span>
+    <button type="button" class="permalink-share__btn permalink-share__native" data-url="{{ plink }}" data-title="{{ ptitle | escape }}" hidden>{{ l_share }}…</button>
+    <a href="https://bsky.app/intent/compose?text={{ ptitle | append: ' ' | append: plink | url_encode }}" rel="noopener" target="_blank">Bluesky</a>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ plink | url_encode }}" rel="noopener" target="_blank">LinkedIn</a>
+    <a href="mailto:?subject={{ ptitle | url_encode | replace: '+', '%20' }}&amp;body={{ plink | url_encode }}">{{ l_email }}</a>
+  </p>
+</section>
+<script>
+(function () {
+  var s = document.currentScript.previousElementSibling;
+  var c = s.querySelector('[data-copy]');
+  c.addEventListener('click', function () {
+    var done = function () { var t = c.textContent; c.textContent = c.dataset.done; setTimeout(function () { c.textContent = t; }, 1500); };
+    if (navigator.clipboard) { navigator.clipboard.writeText(c.dataset.copy).then(done); }
+  });
+  var n = s.querySelector('.permalink-share__native');
+  if (navigator.share) {
+    n.hidden = false;
+    n.addEventListener('click', function () { navigator.share({ title: n.dataset.title, url: n.dataset.url }).catch(function () {}); });
+  }
+})();
+</script>

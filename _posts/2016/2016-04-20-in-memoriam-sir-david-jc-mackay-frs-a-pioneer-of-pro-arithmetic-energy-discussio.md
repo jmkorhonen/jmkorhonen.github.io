@@ -1,6 +1,7 @@
 ---
 title: "In Memoriam: Sir David JC MacKay FRS, a pioneer of pro-arithmetic energy discussion"
 lang: en
+description: "An obituary of David MacKay, whose free book Sustainable Energy: Without Hot Air inspired Climate Gamble; the author recalls asking him to write a foreword for the COP21 edition."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2016

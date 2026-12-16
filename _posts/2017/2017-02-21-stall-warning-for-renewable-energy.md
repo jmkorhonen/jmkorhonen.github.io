@@ -1,6 +1,7 @@
 ---
 title: "Stall warning for renewable energy?"
 lang: en
+description: "Hansen et al.'s logistic fits predicted nuclear and hydropower plateaus within 20 percent; applied to wind and solar they level off near 2030 at about 1.8 TW, a small share of energy."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017

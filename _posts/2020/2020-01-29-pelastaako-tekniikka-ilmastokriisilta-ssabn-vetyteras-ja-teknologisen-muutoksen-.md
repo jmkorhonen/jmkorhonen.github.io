@@ -1,6 +1,7 @@
 ---
 title: "Pelastaako tekniikka ilmastokriisiltä? SSAB:n vetyteräs ja teknologisen muutoksen logiikka"
 lang: fi
+description: "SSAB:n vetypelkistys on vanha, jo 1930-luvulta patentoitu tekniikka, jonka käyttöönotto riippuu politiikasta. Kestävyyskriisi vaatii sekä tekniikkaa että politiikkaa."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

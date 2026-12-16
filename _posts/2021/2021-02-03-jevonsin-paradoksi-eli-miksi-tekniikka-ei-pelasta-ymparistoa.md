@@ -1,6 +1,7 @@
 ---
 title: "Jevonsin paradoksi, eli miksi tekniikka ei pelasta ympäristöä"
 lang: fi
+description: "Tehostuminen lisää resurssien kokonaiskäyttöä: Englannissa poltettiin hiiltä satakertaisesti, ja hopean louhinta jatkoi kasvuaan, vaikka digikamerat poistivat filmin tarpeen."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2021

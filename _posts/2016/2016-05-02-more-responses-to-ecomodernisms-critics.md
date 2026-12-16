@@ -1,6 +1,7 @@
 ---
 title: "More responses to ecomodernism's critics"
 lang: en
+description: "Replies to recurring strawmen about ecomodernism, starting with Ted Trainer's critique of Leigh Phillips: that it is 'tech-fix faith' and relies on magic bullets and technocracy."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2016

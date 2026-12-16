@@ -1,6 +1,7 @@
 ---
 title: 'Book review: McAfee (2019), More from Less'
 lang: en
+description: "McAfee's claim that technology and capitalism will decouple growth from resource use in time is unsupported: the decoupling literature, e.g. Wiedmann et al. (2015), shows otherwise."
 date: 2019-11-15 Fri 11:44
 author: Janne M. Korhonen
 license: Copyright

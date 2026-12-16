@@ -1,6 +1,7 @@
 ---
 title: "Energiaitsenäisyyden saavuttaminen: mitä se vaatisi?"
 lang: fi
+description: "Sarjan avaus tarkastelee GTK:n ja BIOS-tutkimusryhmän katsauksen pohjalta, mitä fossiilisista polttoaineista luopuminen vaatisi Suomen sähkön, lämmön ja liikenteen osalta."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2022

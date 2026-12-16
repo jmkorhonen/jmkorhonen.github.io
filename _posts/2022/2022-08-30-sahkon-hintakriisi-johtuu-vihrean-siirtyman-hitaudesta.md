@@ -1,6 +1,7 @@
 ---
 title: "Sähkön hintakriisi johtuu vihreän siirtymän hitaudesta"
 lang: fi
+description: "Energiakriisi iskee kovimmin kaasusta riippuviin ja energiatehottomiin maihin kuten Britanniaan, jossa energiatehokkuushankkeet lopetettiin 2013. Syynä on vihreän siirtymän hitaus."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2022

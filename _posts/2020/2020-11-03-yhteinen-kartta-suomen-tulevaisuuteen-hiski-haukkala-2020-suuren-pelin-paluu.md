@@ -1,6 +1,7 @@
 ---
 title: "Yhteinen kartta Suomen tulevaisuuteen? Hiski Haukkala (2020), Suuren pelin paluu"
 lang: fi
+description: "Yhteistyö vaatii yhteisen tilannekuvan eli kartan. Epävarmassa maailmassa tärkeämpää on mallin hyödyllisyys kuin ehdoton oikeellisuus; pohjana Haukkalan Suuren pelin paluu."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2020

@@ -1,6 +1,7 @@
 ---
 title: The Ten Commandments for publishing in A-list journals, by Janne Tienari
 lang: en
+description: "Ten pointers for getting into top journals from Janne Tienari's seminar talk, such as choosing the journal carefully, stating the contribution and documenting methods."
 date: 2010-11-19 Fri 18:38
 permalink: /posts/2010/2010-11-19-the-ten-commandments-for-publishing-in-a-list-journals-by-janne-tienari/
 perma_id: id202512231311

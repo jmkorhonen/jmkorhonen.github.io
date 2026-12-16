@@ -1,6 +1,7 @@
 ---
 title: "The possible anatomy of coming climate change trials"
 lang: en
+description: "Ajatuskoe tulevasta kansainvälisestä tribunaalista, joka tuomitsisi ilmastotoimien estäjät ekosidista, ja otteita siitä, miten syyttäjä voisi vastata taannehtivuusongelmaan."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

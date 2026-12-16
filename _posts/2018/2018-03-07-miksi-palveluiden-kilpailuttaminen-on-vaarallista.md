@@ -1,6 +1,7 @@
 ---
 title: "Miksi palveluiden kilpailuttaminen on vaarallista"
 lang: fi
+description: "Kilpailutus toimii sorassa ja pyyhekumeissa, mutta monimutkaisten palvelujen laatua ei voi kirjata sopimukseen. Siksi se on pahimmillaan rahansiirtoa veronmaksajilta yrityksille."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

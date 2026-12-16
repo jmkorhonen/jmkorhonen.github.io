@@ -1,6 +1,7 @@
 ---
 title: "100% renewables and 100% nuclear are both practically impossible"
 lang: en
+description: "Variable renewables cannibalise their own profitability as their share nears their capacity factor, yet nuclear-only is also impractical, so all low-carbon options are needed."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2016

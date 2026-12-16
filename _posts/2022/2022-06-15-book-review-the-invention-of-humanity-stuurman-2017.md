@@ -1,6 +1,7 @@
 ---
 title: "Book review: The Invention of Humanity (Stuurman 2017)"
 lang: en
+description: "Review of Siep Stuurman's The Invention of Humanity, which traces how the notion of common humanity and equality emerged in world history. Recommended to anyone interested in equality."
 date: 2022-06-15 Wed 13:08
 author: Janne M. Korhonen
 license: Copyright

@@ -1,6 +1,7 @@
 ---
 title: "Ehdotukset uskonnollisesta tapaoikeudesta havainnollistavat, miksi valtasuhteista täytyy puhua"
 lang: fi
+description: "Shariaan perustuvan sovittelun laajentaminen on torjuttava, koska yhdenvertaisuus lain edessä on demokratian keskeinen mittari. Ehdotus paljastaa uusliberalismin sokeuden valtasuhteille."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2018

@@ -1,6 +1,7 @@
 ---
 title: "English version of Climate Gamble now out!"
 lang: en
+description: "The 108-page English edition of Climate Gamble is out on Amazon. It argues that renewables alone fall short of IPCC energy needs and that excluding nuclear is a reckless gamble."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2015

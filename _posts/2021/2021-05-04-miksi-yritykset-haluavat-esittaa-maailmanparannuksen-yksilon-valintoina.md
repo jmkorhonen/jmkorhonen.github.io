@@ -1,6 +1,7 @@
 ---
 title: "Miksi yritykset haluavat esittää maailmanparannuksen yksilön valintoina?"
 lang: fi
+description: "Yritykset esittävät maailmanparannuksen yksilön valintoina hidastaakseen sääntelyä, kuten BP:n hiilijalanjälki-käsite osoittaa. Vangin dilemma selittää, milloin ne näin tekevät."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2021

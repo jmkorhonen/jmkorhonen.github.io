@@ -1,6 +1,7 @@
 ---
 title: "Miksi yksilöiden rikastuminen on aina jollain tavalla joltain pois?"
 lang: fi
+description: "Äärellisessä maailmassa yhden toimijan taloudellisen vallan kasvu tarkoittaa jonkin toisen vallan vähenemistä, vaikka talous ei olisikaan puhdas nollasummapeli."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2022

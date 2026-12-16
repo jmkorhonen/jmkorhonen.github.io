@@ -1,6 +1,7 @@
 ---
 title: "Miksi Saksa luopui ydinvoimasta?"
 lang: fi
+description: "Vaikka kirjoittaja pitää Saksan ydinvoimapäätöstä virheenä, hän selvittää Saksan ydinenergian historiaa ymmärtääkseen, miksi päätöksellä oli vankka kansan tuki."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2022

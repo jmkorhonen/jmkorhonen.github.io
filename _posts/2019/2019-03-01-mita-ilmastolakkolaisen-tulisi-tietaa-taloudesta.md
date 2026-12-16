@@ -1,6 +1,7 @@
 ---
 title: "Mitä ilmastolakkolaisen tulisi tietää taloudesta"
 lang: fi
+description: "Ilmastotoimet ovat jääneet tekemättä, koska fossiiliseen energiaan nojaava talousjärjestelmä hyödyttää pientä, vallan keskittäneitä eliittiä. Kirjoitus selittää tämän ilmastolakkolaisille."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2019

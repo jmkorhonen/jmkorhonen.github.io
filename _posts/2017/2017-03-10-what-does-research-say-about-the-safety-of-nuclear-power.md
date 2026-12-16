@@ -1,6 +1,7 @@
 ---
 title: "What does research say about the safety of nuclear power?"
 lang: en
+description: "A living collection of research on nuclear safety across the whole lifecycle: overall studies such as ExternE, mining, operation and accidents, and waste."
 author: Janne M. Korhonen
 license: Copyright
 copyright_year: 2017
