@@ -22,3 +22,7 @@ package-lock.json
 # Windows folder metadata
 desktop.ini
 Thumbs.db
+
+# Obsidian per-device window layout
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
