@@ -36,27 +36,7 @@ layout: default
 			{% if page.title %}
 				<h1 class="page__title" itemprop="headline">{{ page.title | markdownify | remove: "<p>" | remove: "</p>" }}</h1>
 			{% endif %}
-			{% if page.read_time %}
-				<p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> {% include read-time.html %}</p>
-			{% endif %}
-			{% if page.date %}
-				<p class="page__date">
-					<strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i>
-						{{ site.data.ui-text[site.locale].date_label | default: "Published:" }}
-					</strong>
-					<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d.%m.%Y" }}</time>
-				</p>
-			{% endif %}
-
-			{% assign updated = page.last_modified_at | default: page.modified %}
-			{% if updated and updated != page.date %}
-				<p class="page__date">
-					<strong><i class="fa fa-fw fa-refresh" aria-hidden="true"></i>
-						{{ site.data.ui-text[site.locale].updated_label | default: "Updated:" }}
-					</strong>
-					<time datetime="{{ updated | date_to_xmlschema }}">{{ updated | date: "%d.%m.%Y %H:%M" }}</time>
-				</p>
-			{% endif %}
+			{% include meta-line.html item=page %}
 
         
         {% if page.collection == 'teaching' %}
