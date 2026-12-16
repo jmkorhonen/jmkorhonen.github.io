@@ -12,7 +12,7 @@
   {% assign title = post.title %}
 {% endif %}
 
-<div class="{{ include.type | default: "list" }}__item"{% if post.lang %} data-lang="{{ post.lang }}"{% endif %}>
+<div class="{{ include.type | default: "list" }}__item"{% if post.lang %} data-lang="{{ post.lang }}"{% endif %}{% if post.collection == "notes" or post.collection == "log" %} data-kind="{{ post.collection }}"{% endif %}>
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork"{% if post.lang %} lang="{{ post.lang }}"{% endif %}>
     {% if include.type == "grid" and teaser %}
       <div class="archive__item-teaser">

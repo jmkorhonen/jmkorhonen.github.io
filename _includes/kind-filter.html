@@ -1,0 +1,46 @@
+<nav class="lang-filter kind-filter" aria-label="Kind" hidden>
+  <span class="lang-filter__label">Show:</span>
+  <button type="button" data-filter="all" aria-pressed="true">All <span class="lang-filter__count"></span></button>
+  <button type="button" data-filter="notes" aria-pressed="false">Notes <span class="lang-filter__count"></span></button>
+  <button type="button" data-filter="log" aria-pressed="false">Log <span class="lang-filter__count"></span></button>
+</nav>
+<script>
+(function () {
+  var nav = document.currentScript.previousElementSibling;
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', function () { init(nav); }); } else { init(nav); }
+  function init(nav) {
+  var root = nav.parentNode;
+  var items = Array.prototype.slice.call(root.querySelectorAll('.list__item[data-kind], .grid__item[data-kind]'));
+  if (!items.length) return;
+  var buttons = Array.prototype.slice.call(nav.querySelectorAll('button'));
+  var headings = Array.prototype.slice.call(root.querySelectorAll('.archive__subtitle'));
+  buttons.forEach(function (b) {
+    var f = b.getAttribute('data-filter');
+    var n = f === 'all' ? items.length : items.filter(function (i) { return i.getAttribute('data-kind') === f; }).length;
+    b.querySelector('.lang-filter__count').textContent = '(' + n + ')';
+  });
+  function apply(f, push) {
+    items.forEach(function (i) { i.hidden = !(f === 'all' || i.getAttribute('data-kind') === f); });
+    /* Hide year headings with nothing visible under them */
+    headings.forEach(function (h) {
+      var el = h.nextElementSibling, any = false;
+      while (el && !el.classList.contains('archive__subtitle')) {
+        if (el.hasAttribute('data-kind') && !el.hidden) { any = true; break; }
+        el = el.nextElementSibling;
+      }
+      h.hidden = !any;
+    });
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-filter') === f)); });
+    if (push && window.history && history.replaceState) {
+      var u = new URL(window.location.href);
+      if (f === 'all') u.searchParams.delete('kind'); else u.searchParams.set('kind', f);
+      history.replaceState(null, '', u);
+    }
+  }
+  buttons.forEach(function (b) { b.addEventListener('click', function () { apply(b.getAttribute('data-filter'), true); }); });
+  var start = new URLSearchParams(window.location.search).get('kind');
+  apply(start === 'notes' || start === 'log' ? start : 'all', false);
+  nav.hidden = false;
+  }
+})();
+</script>

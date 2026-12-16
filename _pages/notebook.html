@@ -1,0 +1,26 @@
+---
+layout: archive
+permalink: /notebook/
+title: "Notebook"
+description: "Notes and log entries, newest first: research summaries, working notes, and links I found worth keeping, with a comment."
+author_profile: false
+toc: true
+toc_index: true
+toc_years: true
+toc_label: "Years"
+redirect_from:
+  - /log/
+  - /notes/
+---
+<p class="topics__intro">Shorter pieces, newest first. <strong>Notes</strong> are summaries and working notes meant to last; <strong>log</strong> entries are dated links and reactions. For longer reads, see <a href="{{ '/essays/' | relative_url }}">Essays</a>. Follow with the <a href="{{ '/notebook.xml' | relative_url }}">feed</a>.</p>
+{% include kind-filter.html %}
+{% assign nb = site.notes | concat: site.log | sort: "date" | reverse %}
+{% assign written_year = 'None' %}
+{% for post in nb %}
+{% assign year = post.date | date: '%Y' %}
+{% if year != written_year %}
+<h2 id="{{ year | slugify }}" class="archive__subtitle">{{ year }}</h2>
+{% assign written_year = year %}
+{% endif %}
+{% include archive-single.html %}
+{% endfor %}
