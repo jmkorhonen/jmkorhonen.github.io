@@ -20,5 +20,5 @@
 
 <!-- end custom head snippets -->
 
-<!-- Trial: tinted paper. ?paper=warm|blue|white sets it and remembers it in this browser -->
-<script>(function(){try{var q=new URLSearchParams(location.search).get('paper');if(q){localStorage.setItem('paper',q);}var p=q||localStorage.getItem('paper');if(p&&p!=='white'){document.documentElement.setAttribute('data-paper',p);}}catch(e){}})();</script>
+<!-- Paper tint: blue by default (set on <html>). ?paper=warm|blue|white overrides it and is remembered in this browser -->
+<script>(function(){try{var q=new URLSearchParams(location.search).get('paper');if(q){localStorage.setItem('paper',q);}var p=q||localStorage.getItem('paper');if(p==='white'){document.documentElement.removeAttribute('data-paper');}else if(p){document.documentElement.setAttribute('data-paper',p);}}catch(e){}})();</script>

@@ -349,7 +349,7 @@ html[data-theme="dark"] .author__urls .fa-github, html[data-theme="dark"] .autho
 .site-search__snip mark { background: #E3ECF5; color: var(--jmk-ink); padding: 0 0.1em; }
 html[data-theme="dark"] .site-search__snip mark { background: #2A3F55; }
 
-/* --- Trial: tinted paper (light mode only) ---------------------------------
+/* --- Tinted paper (light mode only), blue by default -----------------------
    Picked with ?paper=warm or ?paper=blue; ?paper=white returns to white.
    Pictures get a white mount so white-background charts sit on the paper. */
 html[data-paper="warm"]:not([data-theme="dark"]) { --global-bg-color: #F3EFE4; --global-base-color: #F3EFE4; --global-footer-bg-color: #F3EFE4; --jmk-rule: #DDD8CB; --jmk-tint: #ECE8DD; }
