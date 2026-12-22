@@ -1,11 +1,9 @@
 name: Build and deploy the Quartz site
 
-# Manual only until cutover. At cutover: set Settings > Pages > Source to "GitHub Actions",
-# then uncomment the push trigger below.
 on:
   workflow_dispatch:
-  # push:
-  #   branches: [quartz]
+  push:
+    branches: [quartz]
 
 permissions:
   contents: read
