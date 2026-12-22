@@ -40,7 +40,8 @@ jobs:
       - run: npm ci
       # the lockfile records the local plugin's absolute path on the machine that last installed it
       - name: Point the local plugin at this checkout
-        run: sed -i "s#\"resolved\": \"[^\"]*jmk-folder-page\"#\"resolved\": \"$GITHUB_WORKSPACE/plugins/jmk-folder-page\"#" quartz.lock.json
+        run: |
+          sed -i "s#\"resolved\": \"[^\"]*jmk-folder-page\"#\"resolved\": \"$GITHUB_WORKSPACE/plugins/jmk-folder-page\"#" quartz.lock.json
       - run: npx quartz plugin install
       - run: npx quartz build
       - run: pip install pyyaml
