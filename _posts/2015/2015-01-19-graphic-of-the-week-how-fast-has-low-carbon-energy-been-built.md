@@ -20,7 +20,7 @@ tags:
   - "Economy and the Environment"
   - "Energy"
   - "Infographics"
-  - "Nuclear energy &amp; weapons"
+  - "Nuclear energy & weapons"
   - "What they aren't telling you about nuclear power"
   - "Belgium"
   - "Denmark"

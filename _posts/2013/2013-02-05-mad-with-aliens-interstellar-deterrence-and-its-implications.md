@@ -18,7 +18,7 @@ categories:
   - Archives
 tags:
   - "My publications"
-  - "SETI, Aliens &amp; Space"
+  - "SETI, Aliens & Space"
   - "Aliens"
   - "Deterrence"
   - "ETIs"

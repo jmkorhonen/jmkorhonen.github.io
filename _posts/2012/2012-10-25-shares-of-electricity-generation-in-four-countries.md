@@ -16,7 +16,7 @@ redirect_from:
 categories:
   - Archives
 tags:
-  - "Nuclear energy &amp; weapons"
+  - "Nuclear energy & weapons"
   - "Ecomodernism"
   - "Statistics"
 original_url: https://jmkorhonen.wpcomstaging.com/2012/10/25/shares-of-electricity-generation-in-four-countries/

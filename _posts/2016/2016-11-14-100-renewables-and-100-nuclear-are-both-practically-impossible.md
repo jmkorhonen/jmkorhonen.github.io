@@ -21,7 +21,7 @@ tags:
   - "Economy and the Environment"
   - "Energy"
   - "Innovation"
-  - "Nuclear energy &amp; weapons"
+  - "Nuclear energy & weapons"
   - "Scarcities and constraints"
   - "2050"
   - "CO2 emissions"

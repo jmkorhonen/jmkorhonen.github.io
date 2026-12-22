@@ -18,7 +18,7 @@ categories:
   - Archives
 tags:
   - "Finland Explainer"
-  - "Nuclear energy &amp; weapons"
+  - "Nuclear energy & weapons"
   - "Politics"
   - "Defence"
   - "Denmark"

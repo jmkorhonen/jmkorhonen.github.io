@@ -18,7 +18,7 @@ categories:
   - Archives
 tags:
   - "Ecomodernism"
-  - "Nuclear energy &amp; weapons"
+  - "Nuclear energy & weapons"
   - "What they aren't telling you about nuclear power"
   - "Climate change"
   - "COP21"

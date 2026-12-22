@@ -18,7 +18,7 @@ categories:
   - Archives
 tags:
   - "History of technology"
-  - "Nuclear energy &amp; weapons"
+  - "Nuclear energy & weapons"
 original_url: https://jmkorhonen.wpcomstaging.com/2011/10/18/of-nuclear-weapons-nuclear-threats-and-nuclear-free-world/
 original_status: publish
 published: true

@@ -19,7 +19,7 @@ categories:
 tags:
   - "Ecomodernism"
   - "Energy"
-  - "Nuclear energy &amp; weapons"
+  - "Nuclear energy & weapons"
   - "What they aren't telling you about nuclear power"
   - "Environment"
   - "Nuclear"

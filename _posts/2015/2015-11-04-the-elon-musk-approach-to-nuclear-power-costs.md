@@ -18,7 +18,7 @@ categories:
   - Archives
 tags:
   - "Energy"
-  - "Nuclear energy &amp; weapons"
+  - "Nuclear energy & weapons"
   - "Economics"
   - "Nuclear"
 original_url: https://jmkorhonen.wpcomstaging.com/2015/11/04/the-elon-musk-approach-to-nuclear-power-costs/

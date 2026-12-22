@@ -19,7 +19,7 @@ categories:
 tags:
   - "Ecomodernism"
   - "Energy"
-  - "Nuclear energy &amp; weapons"
+  - "Nuclear energy & weapons"
   - "Climate change"
   - "Finland"
   - "Nuclear"

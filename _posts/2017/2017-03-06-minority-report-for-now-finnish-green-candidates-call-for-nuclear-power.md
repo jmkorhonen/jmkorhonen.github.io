@@ -19,7 +19,7 @@ categories:
 tags:
   - "Ecomodernism"
   - "Finland Explainer"
-  - "Nuclear energy &amp; weapons"
+  - "Nuclear energy & weapons"
   - "Climate change"
   - "Finland"
   - "Green party"

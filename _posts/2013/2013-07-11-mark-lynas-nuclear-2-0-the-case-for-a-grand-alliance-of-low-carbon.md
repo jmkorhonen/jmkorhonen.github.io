@@ -18,7 +18,7 @@ categories:
   - Archives
 tags:
   - "Ecomodernism"
-  - "Nuclear energy &amp; weapons"
+  - "Nuclear energy & weapons"
   - "Book review"
   - "Economy and the Environment"
   - "Energy"

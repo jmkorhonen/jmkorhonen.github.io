@@ -17,7 +17,7 @@ categories:
   - Articles
   - Archives
 tags:
-  - "SETI, Aliens &amp; Space"
+  - "SETI, Aliens & Space"
   - "Artificial Intelligence"
   - "Fermi Paradox"
 original_url: https://jmkorhonen.wpcomstaging.com/2017/05/05/a-strong-ai-might-be-impossible-otherwise-wed-seen-one-by-now/

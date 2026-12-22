@@ -17,7 +17,7 @@ categories:
   - Articles
   - Archives
 tags:
-  - "Nuclear energy &amp; weapons"
+  - "Nuclear energy & weapons"
   - "Climate change"
   - "Climate policy"
   - "Finland"

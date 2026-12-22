@@ -19,7 +19,7 @@ categories:
 tags:
   - "Ecomodernism"
   - "History of technology"
-  - "Nuclear energy &amp; weapons"
+  - "Nuclear energy & weapons"
   - "Forecasting"
   - "Future"
   - "Innovation"

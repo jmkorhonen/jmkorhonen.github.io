@@ -16,7 +16,7 @@ redirect_from:
 categories:
   - Archives
 tags:
-  - "Nuclear energy &amp; weapons"
+  - "Nuclear energy & weapons"
   - "Funny"
   - "Nuclear"
 original_url: https://jmkorhonen.wpcomstaging.com/2013/05/22/akme-nuclear-reactor-coming-soon-to-a-city-near-you/

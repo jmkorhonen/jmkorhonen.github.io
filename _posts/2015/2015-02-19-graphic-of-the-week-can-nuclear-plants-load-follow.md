@@ -19,7 +19,7 @@ categories:
 tags:
   - "Economy and the Environment"
   - "Infographics"
-  - "Nuclear energy &amp; weapons"
+  - "Nuclear energy & weapons"
   - "Germany"
   - "Load-following"
   - "Nuclear"

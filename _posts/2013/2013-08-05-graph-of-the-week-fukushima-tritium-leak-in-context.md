@@ -18,7 +18,7 @@ categories:
 tags:
   - "Ecomodernism"
   - "Infographics"
-  - "Nuclear energy &amp; weapons"
+  - "Nuclear energy & weapons"
   - "Fukushima"
   - "Graphic of the week"
   - "Nuclear"

@@ -19,7 +19,7 @@ categories:
 tags:
   - "Ecomodernism"
   - "Infographics"
-  - "Nuclear energy &amp; weapons"
+  - "Nuclear energy & weapons"
   - "Economy and the Environment"
   - "Energy"
   - "Graphic of the week"

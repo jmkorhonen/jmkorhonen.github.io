@@ -19,7 +19,7 @@ categories:
 tags:
   - "Economy and the Environment"
   - "My publications"
-  - "Nuclear energy &amp; weapons"
+  - "Nuclear energy & weapons"
   - "Energy"
   - "Nuclear"
 original_url: https://jmkorhonen.wpcomstaging.com/2015/02/25/finnish-version-of-climate-gamble-now-out/

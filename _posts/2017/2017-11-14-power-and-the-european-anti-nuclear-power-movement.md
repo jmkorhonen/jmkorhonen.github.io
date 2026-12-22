@@ -20,7 +20,7 @@ tags:
   - "Ecomodernism"
   - "Energy"
   - "History of technology"
-  - "Nuclear energy &amp; weapons"
+  - "Nuclear energy & weapons"
   - "Politics"
   - "Europe"
   - "Germany"

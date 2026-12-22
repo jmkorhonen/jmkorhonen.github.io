@@ -19,7 +19,7 @@ categories:
 tags:
   - "Ecomodernism"
   - "Finland Explainer"
-  - "Nuclear energy &amp; weapons"
+  - "Nuclear energy & weapons"
   - "Finland"
   - "Politics"
 original_url: https://jmkorhonen.wpcomstaging.com/2017/04/12/pro-nuclear-environmentalists-gain-in-finnish-elections/

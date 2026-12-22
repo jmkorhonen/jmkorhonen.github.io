@@ -20,7 +20,7 @@ tags:
   - "Ecomodernism"
   - "Energy"
   - "Infographics"
-  - "Nuclear energy &amp; weapons"
+  - "Nuclear energy & weapons"
   - "What they aren't telling you about nuclear power"
   - "Climate change"
   - "Climate policy"

@@ -17,7 +17,7 @@ categories:
   - Archives
 tags:
   - "Energy"
-  - "Nuclear energy &amp; weapons"
+  - "Nuclear energy & weapons"
   - "CO2 emissions"
   - "Denmark"
   - "Finland"

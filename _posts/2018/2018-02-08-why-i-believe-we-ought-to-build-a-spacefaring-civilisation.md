@@ -17,7 +17,7 @@ categories:
   - Articles
   - Archives
 tags:
-  - "SETI, Aliens &amp; Space"
+  - "SETI, Aliens & Space"
   - "Environment"
   - "Space"
   - "Space travel"

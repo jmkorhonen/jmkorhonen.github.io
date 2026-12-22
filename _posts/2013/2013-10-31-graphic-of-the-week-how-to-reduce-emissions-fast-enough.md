@@ -19,7 +19,7 @@ categories:
 tags:
   - "Ecomodernism"
   - "Infographics"
-  - "Nuclear energy &amp; weapons"
+  - "Nuclear energy & weapons"
   - "Belgium"
   - "Climate policy"
   - "CO2 emissions"

@@ -18,7 +18,7 @@ categories:
   - Archives
 tags:
   - "Notebooks"
-  - "SETI, Aliens &amp; Space"
+  - "SETI, Aliens & Space"
   - "Deterrence"
   - "Research"
   - "SciFi"

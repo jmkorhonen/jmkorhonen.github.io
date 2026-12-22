@@ -20,7 +20,7 @@ tags:
   - "Ecomodernism"
   - "Energy"
   - "Finland Explainer"
-  - "Nuclear energy &amp; weapons"
+  - "Nuclear energy & weapons"
   - "District heat"
   - "Finland"
   - "Green party"
