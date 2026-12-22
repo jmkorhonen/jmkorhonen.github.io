@@ -1,0 +1,31 @@
+---
+title: Why I support almost all measures to reduce CO2 emissions - in one graph
+date: '2017-04-10'
+description: 'Why I support almost all measures to cut CO2 emissions, in one graph: the fastest emission cuts so far came from countries that built nuclear power.'
+lang: en
+original_url: https://jmkorhonen.wpcomstaging.com/2017/04/10/why-i-support-almost-all-measures-to-reduce-co2-emissions-in-one-graph/
+license: Copyright
+tags:
+- Ecomodernism
+- Energy
+- Infographics
+- Nuclear energy & weapons
+- What they aren't telling you about nuclear power
+- Climate change
+- Climate policy
+- France
+- Germany
+- Nuclear
+- Sweden
+redirect_from:
+- /posts/2017/2017-04-10-why-i-support-almost-all-measures-to-reduce-co2-emissions-in-one-graph
+- /id201704101337
+source: _posts/2017/2017-04-10-why-i-support-almost-all-measures-to-reduce-co2-emissions-in-one-graph.md
+---
+![temperature rise and its effects](/images/archive/2017/04/temperature-rise-and-its-effects.png)
+
+*([Click here](/images/archive/2017/04/temperature-rise-and-its-effects.png) for a larger version of the image. Feel free to re-use as well.)*
+
+Climate change is not the only environmental problem we're facing, but it's the most critical. Many people agree, but as we've tried to explain in our book, *[Climate Gamble, ](https://climategamble.net)*not many countries are taking the danger seriously. After all, the best successes in the fight against climate change have been achieved entirely accidentally - by countries that didn't even think about reducing CO2 emissions. These countries achieved the feat already in the 1980s by building nuclear power. Even more remarkably, unlike plans that require drastic decreases in energy use, multiple countries (France and Sweden foremost among them) were able to significantly cut CO2 emissions by building nuclear power, *despite not even trying to reduce CO2 emissions and while energy use increased.*
+
+It's too early to say with any certainty what a future low-carbon energy system will look like. However, given what's at stake, it would be far too early to dismiss the most scalable source of low-carbon energy humanity has ever tried.

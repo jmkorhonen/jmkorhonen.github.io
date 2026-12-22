@@ -1,0 +1,212 @@
+@use "./variables.scss" as *;
+
+/* J. M. Korhonen restyle, ported from the Jekyll site (_sass/custom/_restyle.scss).
+   Blue paper, Jost for interface and headings, Source Serif 4 for reading text,
+   IBM Plex Mono for metadata. Fonts are self-hosted in quartz/static/fonts (SIL OFL). */
+
+@font-face { font-family: "Jost"; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url("static/fonts/Jost-Variable.woff2") format("woff2"); }
+@font-face { font-family: "Source Serif 4"; font-style: normal; font-weight: 300 700; font-display: swap;
+  src: url("static/fonts/SourceSerif4-Variable.woff2") format("woff2"); }
+@font-face { font-family: "Source Serif 4"; font-style: italic; font-weight: 300 700; font-display: swap;
+  src: url("static/fonts/SourceSerif4-Italic-Variable.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("static/fonts/IBMPlexMono-Regular.woff2") format("woff2"); }
+
+:root {
+  /* quoted: an unquoted family name with a digit ("Source Serif 4") is invalid CSS */
+  --bodyFont: "Source Serif 4", "Source Serif Pro", Georgia, serif;
+  --headerFont: "Jost", "Futura", "Century Gothic", "Segoe UI", sans-serif;
+  --titleFont: "Jost", "Futura", "Century Gothic", "Segoe UI", sans-serif;
+  --codeFont: "IBM Plex Mono", Consolas, monospace;
+  --jmk-ink: #20252B;
+  --jmk-ink-2: #53606B;
+  --jmk-blue: #244E75;
+  --jmk-rule: #C9D6E2;
+  --jmk-tint: #DDE7F0;
+}
+:root[saved-theme="dark"] {
+  --jmk-ink: #E3E6E9;
+  --jmk-ink-2: #A3AEB8;
+  --jmk-blue: #8FB3D6;
+  --jmk-rule: #2F3842;
+  --jmk-tint: #1C2229;
+}
+
+/* --- Interface in Jost ---------------------------------------------------- */
+.sidebar, .page-header, .breadcrumb-container, .content-meta, .tags,
+.page-footer, .search, .explorer, .toc, .backlinks, .graph, h1, h2, h3, h4, h5, h6 {
+  font-family: var(--headerFont);
+}
+h1, h2, h3, h4, h5, h6 { font-weight: 500; color: var(--jmk-ink); }
+
+/* --- Site title with the rataspuu logo ----------------------------------- */
+.page-title {
+  font-size: 1.15rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  margin: 0 0 0.6rem;
+  & a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55em;
+    color: var(--jmk-ink);
+  }
+  & a::before {
+    content: "";
+    width: 2em;
+    height: 2em;
+    flex: none;
+    background: url("static/rataspuu.svg") center / contain no-repeat;
+  }
+}
+:root[saved-theme="dark"] .page-title a::before { filter: invert(1); }
+
+/* --- Left column: quiet file tree --------------------------------------- */
+.left.sidebar {
+  border-right: 1px solid var(--jmk-rule);
+}
+.explorer {
+  font-size: 0.88rem;
+  & .folder-title, & .folder-button { font-weight: 500; color: var(--jmk-ink); }
+  & li > a {
+    color: var(--jmk-ink-2);
+    opacity: 1;
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  & li > a:hover { color: var(--jmk-blue); }
+  & li > a.active { color: var(--jmk-blue); font-weight: 500; opacity: 1; }
+}
+.explorer > .title-button h2, .explorer .explorer-toggle h2 {
+  font-size: 0.72rem;
+  font-family: var(--codeFont);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--jmk-ink-2);
+}
+.search > .search-button {
+  background: transparent;
+  border: 1px solid var(--jmk-rule);
+  border-radius: 4px;
+  font-family: var(--headerFont);
+}
+
+/* --- Reading column ------------------------------------------------------ */
+article {
+  font-family: var(--bodyFont);
+  font-size: 1.2rem;
+  line-height: 1.6;
+  color: var(--jmk-ink);
+  & p, & li, & blockquote { max-width: 70ch; }
+  & h2 { border-bottom: 1px solid var(--jmk-rule); padding-bottom: 0.25em; }
+  & blockquote {
+    border-left: 2px solid var(--jmk-blue);
+    margin-left: 0;
+    padding-left: 1rem;
+    color: var(--jmk-ink-2);
+  }
+  & figcaption, & .footnotes { font-family: var(--headerFont); font-size: 0.85em; color: var(--jmk-ink-2); }
+}
+.article-title {
+  font-size: 2.1rem;
+  line-height: 1.2;
+  font-weight: 500;
+  margin-top: 0.5rem;
+}
+
+a.external, a.internal {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+  background: none;
+  padding: 0;
+  color: var(--jmk-blue);
+}
+article a.external, article a.internal { font-weight: inherit; }
+a.internal.tag-link { text-decoration: none; }
+.external-icon { display: none; }
+
+/* --- Metadata in monospace, as on the current site ---------------------- */
+.content-meta, .breadcrumb-container {
+  font-family: var(--codeFont);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--jmk-ink-2);
+}
+.breadcrumb-container a { color: var(--jmk-ink-2); }
+.tags .tag-link {
+  font-family: var(--codeFont);
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: var(--jmk-tint);
+  border-radius: 3px;
+  padding: 0.1rem 0.4rem;
+  color: var(--jmk-ink-2);
+}
+
+/* --- Right column: outline and backlinks, small and calm ---------------- */
+.right.sidebar {
+  font-size: 0.85rem;
+  & h3 {
+    font-family: var(--codeFont);
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--jmk-ink-2);
+    font-weight: 400;
+  }
+  & a { color: var(--jmk-ink-2); }
+  & a:hover { color: var(--jmk-blue); }
+}
+.graph > .graph-outer { border-color: var(--jmk-rule); }
+
+.page-footer {
+  font-size: 0.8rem;
+  color: var(--jmk-ink-2);
+  & a { color: var(--jmk-ink-2); }
+}
+
+/* the last breadcrumb repeats the page title */
+.breadcrumb-container .breadcrumb-element:last-child { display: none; }
+
+/* --- Explorer: "Contents" closes all folders (see static/jmk-explorer.js) --- */
+.explorer .title-button.desktop-explorer > svg { display: none; }
+.explorer .title-button.desktop-explorer::after {
+  content: "\229F";            /* squared minus: close all */
+  margin-left: 0.4rem;
+  font-size: 0.95rem;
+  line-height: 1;
+  color: var(--jmk-ink-2);
+}
+.explorer .title-button.desktop-explorer:hover::after,
+.explorer .title-button.desktop-explorer:hover h2 { color: var(--jmk-blue); }
+
+/* --- Folder and tag listings: date | title, description, tags on one line --- */
+.section-li > .section {
+  grid-template-columns: fit-content(7em) 1fr;
+  align-items: baseline;
+  & .meta { font-family: var(--codeFont); font-size: 0.72rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--jmk-ink-2); }
+  & h2 { font-size: 1.1rem; font-weight: 500; }
+  & .page-desc {
+    font-family: var(--bodyFont);
+    font-size: 0.98rem;
+    line-height: 1.45;
+    color: var(--jmk-ink-2);
+    max-width: 70ch;
+  }
+  & .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    justify-content: flex-start;
+    padding: 0;
+    margin: 0.15rem 0 0;
+  }
+  & .tags li { margin: 0; }
+}
+.section-li { margin-bottom: 0.9rem; }
