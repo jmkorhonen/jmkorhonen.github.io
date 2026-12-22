@@ -1,5 +1,5 @@
 ---
-title: Zotero plugins and extensions
+title: "Zotero plugins and extensions\r"
 description: "Plugins and extensions for the Zotero reference manager: a Helsingin Sanomat translator, DOI to URL, and Zotero File Exporter."
 date: 2026-12-09 Wed 15:18
 layout: archive
@@ -23,7 +23,7 @@ tags:
   - Tools
   - JavaScript
   - Projects
-last_update: 2026-12-16 Wed 10:17
+last_update: 2026-12-18 Fri 15:06
 modified:
 ---
 This page contains plugins and extensions for [Zotero reference manager](https://www.zotero.org/). All are developed for Zotero 10 and are CC-BY-SA 4.0 unless otherwise noted.
