@@ -6,11 +6,10 @@ lang: fi
 original_url: https://jmkorhonen.fi/2020/07/06/20-07-06-keinotekoisista-niukkuuksista-narratiiveista/
 license: Copyright
 tags:
-- Tilannekatsauksia
-- Kapitalismi
-- Narratiivit
-- Niukkuudet
-- Tarinat
+- economics/capitalism
+- technology/scarcity
+- politics/propaganda
+- format/situation-report
 redirect_from:
 - /posts/2020/2020-07-06-20-07-06-keinotekoisista-niukkuuksista-narratiiveista
 - /id202007061621

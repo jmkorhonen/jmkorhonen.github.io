@@ -6,12 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2020/10/06/vakivallaton-vastarinta-toimii/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Aktivismi
-- Elokapina
-- Suomi
-- Väkivallaton vastarinta
+- climate/activism
+- history
+- place/finland
 redirect_from:
 - /posts/2020/2020-10-06-vakivallaton-vastarinta-toimii
 - /id202010061605

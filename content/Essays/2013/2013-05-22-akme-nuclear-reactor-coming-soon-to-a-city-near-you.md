@@ -6,9 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2013/05/22/akme-nuclear-reactor-coming-soon-to-a-city-near-you/
 license: Copyright
 tags:
-- Nuclear energy & weapons
-- Funny
-- Nuclear
+- energy/nuclear
+- format/humour
 redirect_from:
 - /posts/2013/2013-05-22-akme-nuclear-reactor-coming-soon-to-a-city-near-you
 - /id201305221820

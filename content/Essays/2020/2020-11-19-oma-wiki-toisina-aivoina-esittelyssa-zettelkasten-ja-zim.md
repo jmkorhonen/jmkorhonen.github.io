@@ -6,12 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2020/11/19/oma-wiki-toisina-aivoina-esittelyssa-zettelkasten-ja-zim/
 license: Copyright
 tags:
-- Kirjoituksia kirjoittamisesta
-- Tutkimusta
-- Hyväksi havaittua
-- Tutkimusmenetelmät
-- Zettelkasten
-- Zim
+- technology/tools
+- academia
+- modelling/methods
 redirect_from:
 - /posts/2020/2020-11-19-oma-wiki-toisina-aivoina-esittelyssa-zettelkasten-ja-zim
 - /id202011191258

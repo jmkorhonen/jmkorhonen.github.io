@@ -6,9 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2018/03/12/practical-policies-for-transition-towards-post-capitalist-post-scarcity-society/
 license: Copyright
 tags:
-- Notebooks
-- Post-scarcity
-- Research
+- economics/post-scarcity
+- economics/capitalism
 redirect_from:
 - /posts/2018/2018-03-12-practical-policies-for-transition-towards-post-capitalist-post-scarcity-society
 - /id201803121605

@@ -6,10 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2019/09/12/ymparistokriisia-ei-voi-ratkaista-jos-mikaan-ei-muutu/
 license: Copyright
 tags:
-- Ympäristöajatuksia
-- Eriarvoisuus
-- Ilmastonmuutos
-- Ympäristö
+- environment
+- society/inequality
+- economics/growth
 redirect_from:
 - /posts/2019/2019-09-12-ymparistokriisia-ei-voi-ratkaista-jos-mikaan-ei-muutu
 - /id201909121159

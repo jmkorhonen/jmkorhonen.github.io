@@ -6,15 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2019/03/25/aarioikeisto-harjoittaa-stokastista-terrorismia/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Äärioikeisto
-- fasismi
-- Natsit
-- Politiikka
-- Stokastinen terrorismi
-- Suomi
-- terrorismi
-- väkivalta
+- politics/far-right
+- security
 redirect_from:
 - /posts/2019/2019-03-25-aarioikeisto-harjoittaa-stokastista-terrorismia
 - /id201903251146

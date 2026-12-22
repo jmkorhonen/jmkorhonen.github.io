@@ -6,12 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2020/06/24/20-06-24-mobilisaatiosta-miksi-taloudellinen-eriarvoisuus-on-ongelma-markkinataloudessa-linkkeja/
 license: Copyright
 tags:
-- Tilannekatsauksia
-- Eriarvoisuus
-- Locke
-- Permakulttuuri
-- Plan B
-- Syrjintä
+- format/situation-report
+- society/inequality
+- security/defence
 redirect_from:
 - /posts/2020/2020-06-24-20-06-24-mobilisaatiosta-miksi-taloudellinen-eriarvoisuus-on-ongelma-markkinatal
 - /id202006241442

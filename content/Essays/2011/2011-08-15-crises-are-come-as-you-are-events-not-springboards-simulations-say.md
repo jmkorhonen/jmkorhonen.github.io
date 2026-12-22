@@ -6,12 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2011/08/15/crises-are-come-as-you-are-events-not-springboards-simulations-say/
 license: Copyright
 tags:
-- Notebooks
-- Scarcities and constraints
-- Simulations
-- Constraints
-- Innovation
-- Research
+- technology/scarcity
+- technology/innovation
+- modelling/agent-based
 redirect_from:
 - /posts/2011/2011-08-15-crises-are-come-as-you-are-events-not-springboards-simulations-say
 - /id201108151636

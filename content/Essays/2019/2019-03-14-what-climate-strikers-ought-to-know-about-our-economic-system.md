@@ -6,11 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2019/03/14/what-climate-strikers-ought-to-know-about-our-economic-system/
 license: Copyright
 tags:
-- Economy and the Environment
-- Politics
-- Climate change
-- Climate strike
-- Environment
+- climate/activism
+- economics
 redirect_from:
 - /posts/2019/2019-03-14-what-climate-strikers-ought-to-know-about-our-economic-system
 - /id201903142000

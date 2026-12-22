@@ -6,13 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2021/04/22/fortum-ja-teknisten-riskien-moraalikato/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Fortum
-- Kestävä sivilisaatio
-- Suomi
-- Tekniset riskit
-- Teknologian kesyttäminen
+- climate/policy
+- society/power
+- place/finland
 redirect_from:
 - /posts/2021/2021-04-22-fortum-ja-teknisten-riskien-moraalikato
 - /id202104221059

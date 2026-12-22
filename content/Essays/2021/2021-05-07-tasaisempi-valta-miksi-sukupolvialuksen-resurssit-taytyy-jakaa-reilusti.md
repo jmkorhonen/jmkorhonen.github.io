@@ -6,12 +6,10 @@ lang: fi
 original_url: https://jmkorhonen.fi/2021/05/07/tasaisempi-valta-miksi-sukupolvialuksen-resurssit-taytyy-jakaa-reilusti/
 license: Copyright
 tags:
-- Kirjoja
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Omaisuusraja
-- Tasaisempi valta
-- Ympäristö
+- society/inequality
+- society/power
+- environment/resources
+- future/space
 redirect_from:
 - /posts/2021/2021-05-07-tasaisempi-valta-miksi-sukupolvialuksen-resurssit-taytyy-jakaa-reilusti
 - /id202105071616

@@ -6,13 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2019/03/11/miksi-osaamme-ennustaa-ilmaston-mutta-emme-saata-tai-talouskriiseja/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Ekonomismi
-- Ilmastonmuutos
-- Mallinnus
-- Talousajattelu
-- Taloustiede
+- modelling
+- economics/critique
+- climate
 redirect_from:
 - /posts/2019/2019-03-11-miksi-osaamme-ennustaa-ilmaston-mutta-emme-saata-tai-talouskriiseja
 - /id201903111522

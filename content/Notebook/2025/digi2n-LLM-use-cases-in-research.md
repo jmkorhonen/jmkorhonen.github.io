@@ -5,9 +5,8 @@ lang: en
 kind: note
 license: Copyright
 tags:
-- AI
-- LLMs
-- Projects/DYNAMO/Digi2n
+- academia/dynamo
+- technology/ai
 redirect_from:
 - /notes/digi2n-LLM-use-cases-in-research
 - /id202511211206

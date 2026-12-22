@@ -6,15 +6,10 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/07/04/tein-vain-tyotani-pakkopalautuksia-toteuttavien-vastuusta/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Afganistan
-- Etiikka
-- Historia
-- Irak
-- Pakolaiset
-- Politiikka
-- Suomi
-- Yhteiskunta
+- society/migration
+- philosophy
+- history
+- place/finland
 redirect_from:
 - /posts/2018/2018-07-04-tein-vain-tyotani-pakkopalautuksia-toteuttavien-vastuusta
 - /id201807041046

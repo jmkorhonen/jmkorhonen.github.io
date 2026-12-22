@@ -6,14 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2017/03/28/mita-tapahtui-three-mile-islandissa-kirjasta-musta-hevonen/
 license: Copyright
 tags:
-- Historiaa
-- Energia
-- Esseitä
-- Otteita kirjoituksistani
-- Tekniikan historiaa
-- Three Mile Island
-- Ydinvoima
-- Ympäristö
+- energy/nuclear
+- history
+- academia/publications
 redirect_from:
 - /posts/2017/2017-03-28-mita-tapahtui-three-mile-islandissa-kirjasta-musta-hevonen
 - /id201703280935

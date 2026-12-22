@@ -6,9 +6,9 @@ lang: en
 kind: note
 license: Copyright
 tags:
-- Theory
-- Complexity
-- Projects/PhD
+- technology/evolution
+- philosophy
+- academia/phd
 redirect_from:
 - /notes/theory-descriptive-theories-of-change
 - /id202512231322

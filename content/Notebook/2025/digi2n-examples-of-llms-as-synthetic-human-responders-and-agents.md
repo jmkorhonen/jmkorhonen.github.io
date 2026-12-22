@@ -6,11 +6,9 @@ lang: en
 kind: note
 license: CC-BY-SA
 tags:
-- LLMs
-- AI
-- Projects/DYNAMO/Digi2n
-- Modelling/ABMs
-- Articles
+- academia/dynamo
+- technology/ai
+- modelling/agent-based
 redirect_from:
 - /notes/digi2n-examples-of-llms-as-synthetic-human-responders-and-agents
 - /posts/2025/2025-10-29-notes-examples-of-llms-as-synthetic-human-responders-and-agents

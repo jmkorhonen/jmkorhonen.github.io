@@ -6,13 +6,10 @@ lang: fi
 original_url: https://jmkorhonen.fi/2021/06/09/tasaisempi-valta-unilateralismin-kirous-eli-miksi-tekno-optimismi-voi-olla-vaarallista/
 license: Copyright
 tags:
-- Kirjoja
-- Tutkimusta
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Eriarvoisuus
-- Kestävä sivilisaatio
-- Tasaisempi valta
+- society/power
+- society/inequality
+- technology
+- future/collapse
 redirect_from:
 - /posts/2021/2021-06-09-tasaisempi-valta-unilateralismin-kirous-eli-miksi-tekno-optimismi-voi-olla-vaara
 - /id202106091607

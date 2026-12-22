@@ -6,14 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2013/10/03/graphic-of-the-week-the-great-80-of-worlds-energy-could-be-generated-from-renewables-fallacy/
 license: Copyright
 tags:
-- Ecomodernism
-- Infographics
-- Nuclear energy & weapons
-- Graphic of the week
-- Greenpeace
-- Nuclear
-- Renewables
-- SRREN
+- series/graphic-of-the-week
+- energy/renewables
+- energy/nuclear
+- environment/movement
 redirect_from:
 - /posts/2013/2013-10-03-graphic-of-the-week-the-great-80-of-worlds-energy-could-be-generated-from-renewa
 - /id201310030948

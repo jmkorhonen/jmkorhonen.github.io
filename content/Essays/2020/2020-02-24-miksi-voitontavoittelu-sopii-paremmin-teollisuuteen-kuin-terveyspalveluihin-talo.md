@@ -6,10 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2020/02/24/miksi-voitontavoittelu-sopii-paremmin-teollisuuteen-kuin-terveyspalveluihin-talousteoreettinen-vastine-juhana-vartiaiselle/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Ideologiat
-- Terveydenhoito
-- Yksityistäminen
+- economics/capitalism
+- society/welfare-state
 redirect_from:
 - /posts/2020/2020-02-24-miksi-voitontavoittelu-sopii-paremmin-teollisuuteen-kuin-terveyspalveluihin-talo
 - /id202002241134

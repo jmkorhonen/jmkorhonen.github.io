@@ -6,11 +6,10 @@ lang: fi
 original_url: https://jmkorhonen.fi/2020/07/02/20-07-02-neoklassiset-mallit-ilmastonmuutoksesta-ovat-alyllinen-itsemurha/
 license: Copyright
 tags:
-- Tilannekatsauksia
-- Ilmastonmuutos
-- Talousajattelu
-- talouskasvu
-- Taloustiede
+- climate
+- economics/critique
+- economics/growth
+- format/situation-report
 redirect_from:
 - /posts/2020/2020-07-02-20-07-02-neoklassiset-mallit-ilmastonmuutoksesta-ovat-alyllinen-itsemurha
 - /id202007021618

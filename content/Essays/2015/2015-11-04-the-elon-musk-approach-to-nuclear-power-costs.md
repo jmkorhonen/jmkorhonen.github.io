@@ -6,10 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2015/11/04/the-elon-musk-approach-to-nuclear-power-costs/
 license: Copyright
 tags:
-- Energy
-- Nuclear energy & weapons
-- Economics
-- Nuclear
+- energy/nuclear
+- economics
 redirect_from:
 - /posts/2015/2015-11-04-the-elon-musk-approach-to-nuclear-power-costs
 - /id201511041614

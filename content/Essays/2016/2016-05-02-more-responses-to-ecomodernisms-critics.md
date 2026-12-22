@@ -6,7 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2016/05/02/more-responses-to-ecomodernisms-critics/
 license: Copyright
 tags:
-- Ecomodernism
+- environment/ecomodernism
+- politics/propaganda
 redirect_from:
 - /posts/2016/2016-05-02-more-responses-to-ecomodernisms-critics
 - /id201605021704

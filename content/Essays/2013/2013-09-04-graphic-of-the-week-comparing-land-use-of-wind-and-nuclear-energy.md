@@ -6,14 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2013/09/04/graphic-of-the-week-comparing-land-use-of-wind-and-nuclear-energy/
 license: Copyright
 tags:
-- Ecomodernism
-- Infographics
-- Nuclear energy & weapons
-- Economy and the Environment
-- Energy
-- Graphic of the week
-- Nuclear
-- Wind
+- series/graphic-of-the-week
+- energy/nuclear
+- energy/renewables
+- environment
 redirect_from:
 - /posts/2013/2013-09-04-graphic-of-the-week-comparing-land-use-of-wind-and-nuclear-energy
 - /id201309041211

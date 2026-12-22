@@ -5,12 +5,10 @@ description: 'Case study of flash smelting suggests necessity breeds inventors b
 lang: en
 license: Copyright
 tags:
-- Energy
-- History of Technology
-- Scarcities
-- Finland
-- Technology
-- Innovations
+- technology/innovation
+- technology/history
+- technology/scarcity
+- energy
 redirect_from:
 - /posts/2013/2013-05-20-what-the-necessity-mothers-energy-shortage-and-the-development-of-copper-smelting-furnaces-1900-1980
 - /id201305202213

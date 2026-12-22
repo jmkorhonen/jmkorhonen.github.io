@@ -6,14 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2021/09/29/elokapinasta-ja-aktivismista-mita-tutkimus-sanoo/
 license: Copyright
 tags:
-- Tutkimusta
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Aktivismi
-- Elokapina
-- Ilmastokriisi
-- Suomi
-- tutkimus
+- climate/activism
+- academia
+- place/finland
 redirect_from:
 - /posts/2021/2021-09-29-elokapinasta-ja-aktivismista-mita-tutkimus-sanoo
 - /id202109291338

@@ -6,12 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2019/04/15/talouspolitiikan-rautahakki-kasvattaa-fasismia/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- fasismi
-- Politiikka
-- Suomi
-- Talous
-- Talousajattelu
+- politics/far-right
+- economics/critique
 redirect_from:
 - /posts/2019/2019-04-15-talouspolitiikan-rautahakki-kasvattaa-fasismia
 - /id201904151111

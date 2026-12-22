@@ -5,11 +5,10 @@ description: Presents PhD method for studying technology evolution under resourc
 lang: en
 license: Copyright
 tags:
-- Projects/PhD
-- Innovations
-- Modelling
-- Methodology
-- Complexity
+- academia/phd
+- technology/innovation
+- technology/evolution
+- modelling/methods
 redirect_from:
 - /posts/2010/2010-11-22-explaining-the-evolution-of-technologies-firms-and-industries-some-notes-on-my-phd-thesis-methodology
 - /id202512231314

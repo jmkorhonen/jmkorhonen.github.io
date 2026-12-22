@@ -6,15 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2022/08/30/sahkon-hintakriisi-johtuu-vihrean-siirtyman-hitaudesta/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Energia
-- Ilmastonmuutos
-- Kestävyyssiirtymä
-- Kriisi
-- Politiikka
-- Sähkön hinta
-- Suomi
-- Yhteiskunta
+- energy/power-systems
+- energy/transition
+- energy/security
 redirect_from:
 - /posts/2022/2022-08-30-sahkon-hintakriisi-johtuu-vihrean-siirtyman-hitaudesta
 - /id202208300954

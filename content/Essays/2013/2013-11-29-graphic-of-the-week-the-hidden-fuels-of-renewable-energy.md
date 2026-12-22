@@ -6,14 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2013/11/29/graphic-of-the-week-the-hidden-fuels-of-renewable-energy/
 license: Copyright
 tags:
-- Ecomodernism
-- Infographics
-- Scarcities and constraints
-- Constraints
-- Energy
-- Graphic of the week
-- Nuclear
-- Renewables
+- series/graphic-of-the-week
+- technology/scarcity
+- energy/renewables
+- energy/nuclear
 redirect_from:
 - /posts/2013/2013-11-29-graphic-of-the-week-the-hidden-fuels-of-renewable-energy
 - /id201311291450

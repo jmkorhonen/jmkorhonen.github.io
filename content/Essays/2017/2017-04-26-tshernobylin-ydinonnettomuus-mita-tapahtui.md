@@ -6,9 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2017/04/26/tshernobylin-ydinonnettomuus-mita-tapahtui/
 license: Copyright
 tags:
-- Historiaa
-- Tshernobyl
-- Ydinvoima
+- energy/nuclear
+- history
 redirect_from:
 - /posts/2017/2017-04-26-tshernobylin-ydinonnettomuus-mita-tapahtui
 - /id201704261010

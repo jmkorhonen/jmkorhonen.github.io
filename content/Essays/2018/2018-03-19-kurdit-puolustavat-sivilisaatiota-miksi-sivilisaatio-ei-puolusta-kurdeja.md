@@ -6,10 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/03/19/kurdit-puolustavat-sivilisaatiota-miksi-sivilisaatio-ei-puolusta-kurdeja/
 license: Copyright
 tags:
-- Sekalaista
-- Kurdistan
-- Maanpuolustus
-- Politiikka
+- security/war
+- politics
 redirect_from:
 - /posts/2018/2018-03-19-kurdit-puolustavat-sivilisaatiota-miksi-sivilisaatio-ei-puolusta-kurdeja
 - /id201803191214

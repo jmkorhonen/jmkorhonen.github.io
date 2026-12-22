@@ -6,14 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2011/04/29/theories-of-design-is-design-problem-solving/
 license: Copyright
 tags:
-- Notebooks
-- Algorithms
-- Design
-- Design Theory
-- Donald Schön
-- Herbert Simon
-- Notes
-- Sciences of the Artificial
+- technology/design
+- philosophy
 redirect_from:
 - /posts/2011/2011-04-29-theories-of-design-is-design-problem-solving
 - /id201104292016

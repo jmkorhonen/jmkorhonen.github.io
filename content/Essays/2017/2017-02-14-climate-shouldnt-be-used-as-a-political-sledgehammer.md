@@ -6,12 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2017/02/14/climate-shouldnt-be-used-as-a-political-sledgehammer/
 license: Copyright
 tags:
-- Ecomodernism
-- Climate change
-- Denialism
-- Environment
-- Politics
-- Rhetoric
+- climate
+- politics/propaganda
+- environment/movement
 redirect_from:
 - /posts/2017/2017-02-14-climate-shouldnt-be-used-as-a-political-sledgehammer
 - /id201702141449

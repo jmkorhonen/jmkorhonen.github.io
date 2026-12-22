@@ -6,14 +6,10 @@ lang: fi
 original_url: https://jmkorhonen.fi/2020/02/19/tilannekuva-2020-miten-maailma-makaa/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Maailma
-- Romahdus
-- Suomi
-- Tilannekuva
-- Yhteiskunta
-- Ympäristö
+- future/collapse
+- environment
+- format/situation-report
+- place/finland
 redirect_from:
 - /posts/2020/2020-02-19-tilannekuva-2020-miten-maailma-makaa
 - /id202002191630

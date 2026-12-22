@@ -6,11 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2018/01/12/my-professional-opinion-as-a-blockchain-researcher-i-dont-see-the-point/
 license: Copyright
 tags:
-- Innovation
-- Notebooks
-- Bitcoin
-- Blockchain
-- Research
+- technology/blockchain
+- academia
 redirect_from:
 - /posts/2018/2018-01-12-my-professional-opinion-as-a-blockchain-researcher-i-dont-see-the-point
 - /id201801121358

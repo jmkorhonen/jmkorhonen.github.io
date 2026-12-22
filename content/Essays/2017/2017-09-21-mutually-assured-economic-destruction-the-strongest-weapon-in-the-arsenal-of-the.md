@@ -6,10 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2017/09/21/mutually-assured-economic-destruction-the-strongest-weapon-in-the-arsenal-of-the-masses/
 license: Copyright
 tags:
-- Politics
-- Brexit
-- Socialism
-- Strategy
+- politics
+- economics/capitalism
+- place/europe
 redirect_from:
 - /posts/2017/2017-09-21-mutually-assured-economic-destruction-the-strongest-weapon-in-the-arsenal-of-the
 - /id201709210931

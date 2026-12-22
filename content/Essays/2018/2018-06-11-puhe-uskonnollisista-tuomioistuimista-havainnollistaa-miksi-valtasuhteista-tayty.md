@@ -6,10 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/06/11/puhe-uskonnollisista-tuomioistuimista-havainnollistaa-miksi-valtasuhteista-taytyy-puhua/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Sharia
-- Sosialismi
-- Valtasuhteet
+- politics/democracy
+- society/power
 redirect_from:
 - /posts/2018/2018-06-11-puhe-uskonnollisista-tuomioistuimista-havainnollistaa-miksi-valtasuhteista-tayty
 - /id201806111032

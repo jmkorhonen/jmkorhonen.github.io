@@ -6,16 +6,11 @@ lang: fi
 original_url: https://jmkorhonen.fi/2020/11/03/yhteinen-kartta-suomen-tulevaisuuteen-hiski-haukkala-2020-suuren-pelin-paluu/
 license: Copyright
 tags:
-- Historiaa
-- Kirja-arvosteluja
-- Tilannekatsauksia
-- Yhteiskunnallisia asioita
-- Haukkala Hiski
-- Nationalismi
-- Suomi
-- Turvallisuuspolitiikka
-- Ulkopolitiikka
-- Utopia
+- security/defence
+- future
+- place/finland
+- format/book-review
+- format/situation-report
 redirect_from:
 - /posts/2020/2020-11-03-yhteinen-kartta-suomen-tulevaisuuteen-hiski-haukkala-2020-suuren-pelin-paluu
 - /id202011031601

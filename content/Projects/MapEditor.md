@@ -4,10 +4,7 @@ date: '2025-11-04'
 description: 'MapEditor: a simple browser-based tool for entering location-based data on a map and exporting it to Excel or GeoJSON. Easy to customise.'
 license: CC-BY-SA
 tags:
-- Tools
-- GIS
-- JavaScript
-- Projects
+- technology/tools
 redirect_from:
 - /projects/MapEditor
 source: _pages/projects/MapEditor.md

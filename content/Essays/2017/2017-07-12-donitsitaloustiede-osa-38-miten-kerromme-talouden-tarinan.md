@@ -6,9 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2017/07/12/donitsitaloustiede-osa-38-miten-kerromme-talouden-tarinan/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Politiikka
-- Talous
+- economics/critique
+- politics/propaganda
+- format/book-review
 redirect_from:
 - /posts/2017/2017-07-12-donitsitaloustiede-osa-38-miten-kerromme-talouden-tarinan
 - /id201707121358

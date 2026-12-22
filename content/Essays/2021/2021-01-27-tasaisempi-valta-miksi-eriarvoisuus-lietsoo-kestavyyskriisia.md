@@ -6,13 +6,10 @@ lang: fi
 original_url: https://jmkorhonen.fi/2021/01/27/tasaisempi-valta-miksi-eriarvoisuus-lietsoo-kestavyyskriisia/
 license: Copyright
 tags:
-- Kirjoja
-- Tutkimusta
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Eriarvoisuus
-- Kestävä sivilisaatio
-- Tasaisempi valta
+- society/power
+- society/inequality
+- future/collapse
+- politics/far-right
 redirect_from:
 - /posts/2021/2021-01-27-tasaisempi-valta-miksi-eriarvoisuus-lietsoo-kestavyyskriisia
 - /id202101271142

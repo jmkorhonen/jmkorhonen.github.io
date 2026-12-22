@@ -6,14 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2019/03/18/teknologia-ei-ratkaise-ymparistokriiseja/
 license: Copyright
 tags:
-- Tutkimusta
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Ilmastolakko
-- Ilmastonmuutos
-- Suomi
-- Teknologia
-- Ympäristö
+- environment
+- climate/activism
+- technology
 redirect_from:
 - /posts/2019/2019-03-18-teknologia-ei-ratkaise-ymparistokriiseja
 - /id201903181303

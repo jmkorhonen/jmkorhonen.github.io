@@ -6,12 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2022/03/11/viisi-huomiota-suomen-nato-jasenyydesta/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- NATO
-- Politiikka
-- Suomi
-- Turvallisuuspolitiikka
-- Venäjä
+- security/defence
+- place/finland
+- place/russia
 redirect_from:
 - /posts/2022/2022-03-11-viisi-huomiota-suomen-nato-jasenyydesta
 - /id202203111252

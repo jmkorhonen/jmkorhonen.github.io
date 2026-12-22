@@ -6,8 +6,9 @@ lang: en
 kind: note
 license: Copyright
 tags:
-- Circular Economy
-- Statistics
+- environment/resources
+- modelling/methods
+- place/europe
 redirect_from:
 - /notes/CE-circular-economy-indicators-and-measurements
 - /id202511281136

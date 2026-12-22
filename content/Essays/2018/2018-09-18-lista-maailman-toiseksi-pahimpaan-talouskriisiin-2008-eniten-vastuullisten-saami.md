@@ -6,10 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/09/18/lista-maailman-toiseksi-pahimpaan-talouskriisiin-2008-eniten-vastuullisten-saamista-rangaistuksista/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- '2008'
-- Eriarvoisuus
-- Historia
+- economics
+- format/humour
 redirect_from:
 - /posts/2018/2018-09-18-lista-maailman-toiseksi-pahimpaan-talouskriisiin-2008-eniten-vastuullisten-saami
 - /id201809180957

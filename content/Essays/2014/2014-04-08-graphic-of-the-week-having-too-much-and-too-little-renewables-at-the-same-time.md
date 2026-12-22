@@ -6,18 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2014/04/08/graphic-of-the-week-having-too-much-and-too-little-renewables-at-the-same-time/
 license: Copyright
 tags:
-- Ecomodernism
-- Infographics
-- Bad arguments
-- Climate change
-- Decarbonization
-- Economics
-- Energy
-- Energy storage
-- Germany
-- Graphic of the week
-- Madness
-- Renewables
+- series/graphic-of-the-week
+- energy/renewables
+- energy/power-systems
+- place/germany
 redirect_from:
 - /posts/2014/2014-04-08-graphic-of-the-week-having-too-much-and-too-little-renewables-at-the-same-time
 - /id201404081430

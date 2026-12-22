@@ -6,7 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2017/04/18/what-the-finnish-municipal-elections-tell-and-dont-tell-about-nuclear-power/
 license: Copyright
 tags:
-- Finland Explainer
+- series/finland-explainer
+- energy/nuclear
+- place/finland
 redirect_from:
 - /posts/2017/2017-04-18-what-the-finnish-municipal-elections-tell-and-dont-tell-about-nuclear-power
 - /id201704181632

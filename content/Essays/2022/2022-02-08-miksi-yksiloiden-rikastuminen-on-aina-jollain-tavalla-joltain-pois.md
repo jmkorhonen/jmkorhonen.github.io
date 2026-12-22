@@ -6,14 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2022/02/08/miksi-yksiloiden-rikastuminen-on-aina-jollain-tavalla-joltain-pois/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Energia
-- Eriarvoisuus
-- Politiikka
-- Talous
-- Talousajattelu
-- Yhteiskunta
+- society/inequality
+- economics/critique
+- society/power
 redirect_from:
 - /posts/2022/2022-02-08-miksi-yksiloiden-rikastuminen-on-aina-jollain-tavalla-joltain-pois
 - /id202202081748

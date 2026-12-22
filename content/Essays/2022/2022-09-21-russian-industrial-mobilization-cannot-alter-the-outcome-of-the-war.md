@@ -5,12 +5,10 @@ description: Russia's industry lacks the capacity and machine tools to produce e
 lang: en
 license: Copyright
 tags:
-- History
-- War
-- Russia
-- Ukraine
-- Defence
-- Mobilization - Industrial
+- security/war
+- security/defence
+- place/russia
+- place/ukraine
 redirect_from:
 - /posts/2022/2022-09-21-russian-industrial-mobilization-cannot-alter-the-outcome-of-the-war
 - /id202209211444

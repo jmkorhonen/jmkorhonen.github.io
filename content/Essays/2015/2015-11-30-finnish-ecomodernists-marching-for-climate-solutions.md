@@ -6,10 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2015/11/30/finnish-ecomodernists-marching-for-climate-solutions/
 license: Copyright
 tags:
-- Ecomodernism
-- Finland Explainer
-- Finland
-- Nuclear
+- series/finland-explainer
+- environment/ecomodernism
+- energy/nuclear
+- place/finland
 redirect_from:
 - /posts/2015/2015-11-30-finnish-ecomodernists-marching-for-climate-solutions
 - /id201511301053

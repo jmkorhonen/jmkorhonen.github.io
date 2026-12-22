@@ -6,11 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2015/10/01/the-environmental-policy-of-finnish-ecomodernists-in-brief/
 license: Copyright
 tags:
-- Economy and the Environment
-- Finland Explainer
-- Ecomodernism
-- Environmental policy
-- Finland
+- series/finland-explainer
+- environment/ecomodernism
+- place/finland
 redirect_from:
 - /posts/2015/2015-10-01-the-environmental-policy-of-finnish-ecomodernists-in-brief
 - /id201510011204

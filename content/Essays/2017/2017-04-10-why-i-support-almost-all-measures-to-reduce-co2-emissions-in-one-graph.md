@@ -6,17 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2017/04/10/why-i-support-almost-all-measures-to-reduce-co2-emissions-in-one-graph/
 license: Copyright
 tags:
-- Ecomodernism
-- Energy
-- Infographics
-- Nuclear energy & weapons
-- What they aren't telling you about nuclear power
-- Climate change
-- Climate policy
-- France
-- Germany
-- Nuclear
-- Sweden
+- series/graphic-of-the-week
+- energy/nuclear
+- energy/transition
+- climate/policy
 redirect_from:
 - /posts/2017/2017-04-10-why-i-support-almost-all-measures-to-reduce-co2-emissions-in-one-graph
 - /id201704101337

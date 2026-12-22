@@ -6,11 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2017/05/08/never-use-the-word-consumer-heres-why/
 license: Copyright
 tags:
-- Ecomodernism
-- Activism
-- Economics
-- Economy and the Environment
-- Semantics
+- politics/propaganda
+- economics
+- environment/ecomodernism
 redirect_from:
 - /posts/2017/2017-05-08-never-use-the-word-consumer-heres-why
 - /id201705081323

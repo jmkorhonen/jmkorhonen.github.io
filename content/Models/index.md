@@ -3,8 +3,8 @@ title: Models
 description: Simulation models on this site, including KILL ALL HUMANS...and then what?, a model of how AI depends on human civilisation for its own survival.
 license: Copyright
 tags:
-- Tools
-- Modelling
+- modelling
+- technology/ai
 redirect_from:
 - /models
 source: _pages/models.md

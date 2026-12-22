@@ -6,14 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2017/06/21/confidence-in-100-re-plans-is-poorly-justified-and-may-be-dangerous/
 license: Copyright
 tags:
-- Ecomodernism
-- Energy
-- History of technology
-- Nuclear energy & weapons
-- Climate policy
-- Environment
-- Nuclear
-- Renewables
+- energy/renewables
+- energy/nuclear
+- energy/transition
 redirect_from:
 - /posts/2017/2017-06-21-confidence-in-100-re-plans-is-poorly-justified-and-may-be-dangerous
 - /id201706211141

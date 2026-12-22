@@ -5,13 +5,9 @@ description: A personal reflection on why long-term survival of caring intellige
 lang: en
 license: Copyright
 tags:
-- Collapse
-- Philosophy
-- Sustainability
-- Risks - Existential
-- Environment
-- Polycrisis
-- Limits
+- future/collapse
+- future/existential-risk
+- philosophy
 redirect_from:
 - /posts/2022/2022-07-27-what-is-good-in-life-on-feedback-loops-possibly-leading-to-collapse
 - /id202207271155

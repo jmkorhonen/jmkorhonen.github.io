@@ -6,16 +6,10 @@ lang: fi
 original_url: https://jmkorhonen.fi/2021/04/16/tasaisempi-valta-atomipommi-ja-teknisen-vallan-keskittyminen/
 license: Copyright
 tags:
-- Historiaa
-- Kirjoja
-- Tutkimusta
-- Yhteiskunnallisia asioita
-- Historia
-- Japani
-- Tasaisempi valta
-- Tekniikan historiaa
-- Toinen maailmansota
-- Ydinaseet
+- society/power
+- technology/history
+- security/nuclear-weapons
+- security/war
 redirect_from:
 - /posts/2021/2021-04-16-tasaisempi-valta-atomipommi-ja-teknisen-vallan-keskittyminen
 - /id202104162223

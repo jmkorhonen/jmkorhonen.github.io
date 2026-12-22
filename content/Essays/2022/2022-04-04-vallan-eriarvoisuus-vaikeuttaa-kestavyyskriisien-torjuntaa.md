@@ -6,15 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2022/04/04/vallan-eriarvoisuus-vaikeuttaa-kestavyyskriisien-torjuntaa/
 license: Copyright
 tags:
-- Tutkimusta
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Aktivismi
-- Eriarvoisuus
-- Politiikka
-- Suomi
-- Yhteiskunta
-- Ympäristö
+- society/power
+- society/inequality
+- climate
 redirect_from:
 - /posts/2022/2022-04-04-vallan-eriarvoisuus-vaikeuttaa-kestavyyskriisien-torjuntaa
 - /id202204041620

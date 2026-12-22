@@ -6,12 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2012/06/25/is-it-ok-to-record-conference-presentations-reconsidering-fair-use-and-electronic-note-taking/
 license: Copyright
 tags:
-- Wisdom of the Elders
-- Academic conferences
-- Academic Ethics
-- Copyright
-- Note-taking
-- Recording
+- series/wisdom-of-the-elders
+- academia
 redirect_from:
 - /posts/2012/2012-06-25-is-it-ok-to-record-conference-presentations-reconsidering-fair-use-and-electroni
 - /id201206251258

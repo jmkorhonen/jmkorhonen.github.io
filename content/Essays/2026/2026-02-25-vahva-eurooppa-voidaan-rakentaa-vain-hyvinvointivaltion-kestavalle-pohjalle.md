@@ -6,17 +6,10 @@ lang: fi
 original_url: https://jmkorhonen.fi/2026/02/25/vahva-eurooppa-voidaan-rakentaa-vain-hyvinvointivaltion-kestavalle-pohjalle/
 license: Copyright
 tags:
-- Historiaa
-- Yhteiskunnallisia asioita
-- EU
-- geopolitiikka
-- Hyvinvointivaltio
-- Maanpuolustus
-- Oikeudenmukaisuus
-- Politiikka
-- Suomi
-- Verotus
-- Yhteiskunta
+- society/welfare-state
+- security/defence
+- place/europe
+- society/inequality
 redirect_from:
 - /posts/2026/2026-02-25-vahva-eurooppa-voidaan-rakentaa-vain-hyvinvointivaltion-kestavalle-pohjalle
 - /id202602251208

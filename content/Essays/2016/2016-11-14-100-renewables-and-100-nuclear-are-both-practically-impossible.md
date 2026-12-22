@@ -6,21 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2016/11/14/100-renewables-and-100-nuclear-are-both-practically-impossible/
 license: Copyright
 tags:
-- Ecomodernism
-- Economy and the Environment
-- Energy
-- Innovation
-- Nuclear energy & weapons
-- Scarcities and constraints
-- '2050'
-- CO2 emissions
-- Decarbonization
-- Demand management
-- Electricity
-- Energy storage
-- Environment
-- Nuclear
-- Renewables
+- energy/transition
+- energy/power-systems
+- energy/nuclear
+- energy/renewables
 redirect_from:
 - /posts/2016/2016-11-14-100-renewables-and-100-nuclear-are-both-practically-impossible
 - /id201611141543

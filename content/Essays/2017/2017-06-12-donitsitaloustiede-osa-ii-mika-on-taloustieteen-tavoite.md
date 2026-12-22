@@ -6,9 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2017/06/12/donitsitaloustiede-osa-ii-mika-on-taloustieteen-tavoite/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Politiikka
-- Talous
+- economics/critique
+- economics/growth
 redirect_from:
 - /posts/2017/2017-06-12-donitsitaloustiede-osa-ii-mika-on-taloustieteen-tavoite
 - /id201706121544

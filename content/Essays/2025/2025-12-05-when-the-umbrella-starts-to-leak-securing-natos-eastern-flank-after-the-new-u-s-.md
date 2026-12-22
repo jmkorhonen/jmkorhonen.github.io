@@ -6,22 +6,11 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2025/12/05/when-the-umbrella-starts-to-leak-securing-natos-eastern-flank-after-the-new-u-s-security-strategy/
 license: Copyright
 tags:
-- Finland Explainer
-- Nuclear energy & weapons
-- Politics
-- Defence
-- Denmark
-- Estonia
-- Far right
-- Finland
-- Latvia
-- Lithuania
-- NATO
-- Norway
-- Nuclear
-- Poland
-- Strategy
-- Sweden
+- series/finland-explainer
+- security/defence
+- place/nordics
+- place/europe
+- place/usa
 redirect_from:
 - /posts/2025/2025-12-05-when-the-umbrella-starts-to-leak-securing-natos-eastern-flank-after-the-new-u-s-
 - /id202512051314

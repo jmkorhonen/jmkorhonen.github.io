@@ -6,14 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2012/02/22/oswc-2012-big-data-is-so-2011-its-broad-data-now/
 license: Copyright
 tags:
-- Wisdom of the Elders
-- Academic conferences
-- Big Data
-- organization science
-- OSWC2012
-- Presentations
-- Research Ideas
-- Working Papers
+- series/wisdom-of-the-elders
+- academia
+- technology/scarcity
 redirect_from:
 - /posts/2012/2012-02-22-oswc-2012-big-data-is-so-2011-its-broad-data-now
 - /id201202221311

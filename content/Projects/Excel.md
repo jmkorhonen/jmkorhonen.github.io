@@ -3,8 +3,8 @@ title: Excel stuff
 description: 'Excel calculators in English and Finnish: an LCOE and learning curve calculator, a transport cost calculator for electric cars, and an LCOE calculator.'
 license: Copyright
 tags:
-- Tools
-- Excel
+- technology/tools
+- energy
 redirect_from:
 - /Excel
 source: _pages/Excel.md

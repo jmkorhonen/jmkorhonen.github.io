@@ -6,13 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2013/08/21/on-the-relationship-between-regulation-technological-change-and-competitiveness/
 license: Copyright
 tags:
-- History of technology
-- Innovation
-- Scarcities and constraints
-- Change
-- Constraints
-- Incremental innovation
-- Technology evolution
+- technology/innovation
+- technology/scarcity
+- economics
 redirect_from:
 - /posts/2013/2013-08-21-on-the-relationship-between-regulation-technological-change-and-competitiveness
 - /id201308211426

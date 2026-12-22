@@ -6,9 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2016/05/17/what-is-ecomodernism-a-lecture/
 license: Copyright
 tags:
-- Ecomodernism
-- Lecture
-- Video
+- environment/ecomodernism
+- format/talk
 redirect_from:
 - /posts/2016/2016-05-17-what-is-ecomodernism-a-lecture
 - /id201605170831

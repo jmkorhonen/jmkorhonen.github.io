@@ -6,11 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2025/12/23/is-finlands-prime-minister-going-to-abandon-ukraine-to-win-the-elections/
 license: Copyright
 tags:
-- Finland Explainer
-- Analysis
-- Politics
-- Ukraine
-- War
+- series/finland-explainer
+- politics
+- place/finland
+- place/ukraine
 redirect_from:
 - /posts/2025/2025-12-23-is-finlands-prime-minister-going-to-abandon-ukraine-to-win-the-elections
 - /id202512231732

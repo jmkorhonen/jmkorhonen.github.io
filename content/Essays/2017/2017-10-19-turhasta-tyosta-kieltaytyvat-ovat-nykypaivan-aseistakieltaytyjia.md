@@ -6,11 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2017/10/19/turhasta-tyosta-kieltaytyvat-ovat-nykypaivan-aseistakieltaytyjia/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Politiikka
-- Työttömyys
-- Yhteiskunta
-- Ympäristö
+- economics/work
+- climate/activism
+- economics/capitalism
 redirect_from:
 - /posts/2017/2017-10-19-turhasta-tyosta-kieltaytyvat-ovat-nykypaivan-aseistakieltaytyjia
 - /id201710191041

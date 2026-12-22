@@ -2,7 +2,7 @@
 
 1. Copies legacy/ (old images, files, models) into public/ unchanged, so old file links keep working.
 2. Writes redirect pages for every old address listed in a page's `redirect_from`, and for the
-   extra addresses in legacy/redirects.yml. Each old address gets both forms, x.html and x/index.html,
+   extra addresses in legacy/redirects.yml and legacy/tag-redirects.yml (old tag pages). Each old address gets both forms, x.html and x/index.html,
    because GitHub Pages does not add or drop trailing slashes.
 3. Writes static/jmk-lang.json (page slug -> en/fi) for the language switch in jmk-explorer.js.
 4. Copies the RSS feed to the old feed addresses (feed.xml, notebook.xml).
@@ -21,7 +21,7 @@ if not PUB.exists():
 # 1. legacy files
 copied = 0
 for p in LEGACY.rglob('*'):
-    if p.is_file() and p.name != 'redirects.yml':
+    if p.is_file() and not (p.parent == LEGACY and p.suffix == '.yml'):
         t = PUB / p.relative_to(LEGACY)
         if not t.exists():
             t.parent.mkdir(parents=True, exist_ok=True)
@@ -92,10 +92,11 @@ for md in CONTENT.rglob('*.md'):
     for old in fm.get('redirect_from') or []:
         redirect(str(old), url_of(slug))
 
-extra = LEGACY / 'redirects.yml'
-if extra.exists():
-    for old, target in (yaml.safe_load(extra.read_text(encoding='utf-8')) or {}).items():
-        redirect(str(old), str(target))
+for name in ('redirects.yml', 'tag-redirects.yml'):
+    extra = LEGACY / name
+    if extra.exists():
+        for old, target in (yaml.safe_load(extra.read_text(encoding='utf-8')) or {}).items():
+            redirect(str(old), str(target))
 
 # 3. (no trailing-slash twins for new pages: a folder next to x.html makes servers bounce
 #    between /x and /x/. New addresses are slash-less; old addresses have their own redirects.)

@@ -6,9 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2014/02/21/design-against-climate-change-suggestions-for-a-project/
 license: Copyright
 tags:
-- Climate change
-- Design
-- Energy efficiency
+- climate
+- technology/design
 redirect_from:
 - /posts/2014/2014-02-21-design-against-climate-change-suggestions-for-a-project
 - /id201402210753

@@ -6,11 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2017/04/26/juhlaraha-kontekstilla-on-valia/
 license: Copyright
 tags:
-- Historiaa
-- Sekalaista
-- Politiikka
-- Selityksiäni
-- Yhteiskunta
+- history
+- politics
+- place/finland
 redirect_from:
 - /posts/2017/2017-04-26-juhlaraha-kontekstilla-on-valia
 - /id201704260943

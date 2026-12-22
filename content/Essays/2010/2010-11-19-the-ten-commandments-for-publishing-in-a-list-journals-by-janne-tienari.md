@@ -5,8 +5,8 @@ description: Ten pointers for getting into top journals from Janne Tienari's sem
 lang: en
 license: Copyright
 tags:
-- Methodology
-- Projects/PhD
+- academia
+- modelling/methods
 redirect_from:
 - /posts/2010/2010-11-19-the-ten-commandments-for-publishing-in-a-list-journals-by-janne-tienari
 - /id202512231311

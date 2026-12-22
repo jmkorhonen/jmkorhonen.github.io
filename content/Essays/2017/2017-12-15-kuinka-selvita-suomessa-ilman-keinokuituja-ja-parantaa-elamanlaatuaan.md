@@ -6,10 +6,7 @@ lang: fi
 original_url: https://jmkorhonen.fi/2017/12/15/kuinka-selvita-suomessa-ilman-keinokuituja-ja-parantaa-elamanlaatuaan/
 license: Copyright
 tags:
-- Sekalaista
-- Ympäristöajatuksia
-- materiaalit
-- pukeutuminen
+- environment/resources
 redirect_from:
 - /posts/2017/2017-12-15-kuinka-selvita-suomessa-ilman-keinokuituja-ja-parantaa-elamanlaatuaan
 - /id201712151009

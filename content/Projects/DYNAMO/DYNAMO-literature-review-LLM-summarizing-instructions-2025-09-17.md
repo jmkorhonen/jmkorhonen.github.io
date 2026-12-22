@@ -4,11 +4,9 @@ date: '2025-09-17'
 description: 'The format for LLM summaries of research articles in the DYNAMO literature review: output structure, ODD 2020 headings and standardised terminology.'
 license: CC-BY-SA
 tags:
-- LLMs
-- AI
-- Modelling/ABMs
-- Projects/DYNAMO
-- Reviews
+- academia/dynamo
+- technology/ai
+- modelling/agent-based
 redirect_from:
 - /projects/DYNAMO/DYNAMO-literature-review-LLM-summarizing-instructions-2025-09-17
 source: _pages/projects/DYNAMO/DYNAMO-literature-review-LLM-summarizing-instructions-2025-09-17.md

@@ -6,13 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2019/08/19/meidan-on-opeteltava-elamaan-ilman-talouskasvua/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- degrowth
-- Talous
-- Talousajattelu
-- talouskasvu
-- Ympäristö
+- economics/growth
+- environment
+- economics/critique
 redirect_from:
 - /posts/2019/2019-08-19-meidan-on-opeteltava-elamaan-ilman-talouskasvua
 - /id201908191447

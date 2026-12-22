@@ -6,17 +6,10 @@ lang: fi
 original_url: https://jmkorhonen.fi/2022/01/13/energiaomavaraisuuslainasta-ratkaisu-maaseudun-autoiluun/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Energia
-- Energiaomavaraisuuslaina
-- Ilmastonmuutos
-- Liikenne
-- Politiikka
-- Rahoitus
-- Suomi
-- Yhteiskunta
-- Ympäristö
+- energy/security
+- energy/transition
+- society/inequality
+- place/finland
 redirect_from:
 - /posts/2022/2022-01-13-energiaomavaraisuuslainasta-ratkaisu-maaseudun-autoiluun
 - /id202201131314

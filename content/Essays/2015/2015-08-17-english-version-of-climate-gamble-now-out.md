@@ -5,6 +5,11 @@ description: The 108-page English edition of Climate Gamble is out on Amazon. It
 lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2015/08/17/english-version-of-climate-gamble-now-out/
 license: Copyright
+tags:
+- series/climate-gamble
+- academia/publications
+- energy/nuclear
+- energy/renewables
 redirect_from:
 - /posts/2015/2015-08-17-english-version-of-climate-gamble-now-out
 - /id201508171200

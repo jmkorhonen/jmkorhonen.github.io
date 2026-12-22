@@ -6,12 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/05/22/mita-taysi-ikaisen-pitaisi-tietaa-liberalismista/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Liberalismi
-- Oikeudenmukaisuus
-- Rawls
-- Tasa-arvo
-- Yhteiskunta
+- politics/democracy
+- philosophy
 redirect_from:
 - /posts/2018/2018-05-22-mita-taysi-ikaisen-pitaisi-tietaa-liberalismista
 - /id201805221404

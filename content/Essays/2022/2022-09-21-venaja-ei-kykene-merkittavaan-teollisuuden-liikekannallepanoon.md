@@ -6,13 +6,11 @@ lang: fi
 original_url: https://jmkorhonen.fi/2022/09/21/venaja-ei-kykene-merkittavaan-teollisuuden-liikekannallepanoon/
 license: Copyright
 tags:
-- Historiaa
-- Tilannekatsauksia
-- Yhteiskunnallisia asioita
-- Mobilisaatio
-- Tekniikan historiaa
-- Ukrainan sota
-- Venäjä
+- security/war
+- security/defence
+- place/russia
+- place/ukraine
+- format/situation-report
 redirect_from:
 - /posts/2022/2022-09-21-venaja-ei-kykene-merkittavaan-teollisuuden-liikekannallepanoon
 - /id202209211133

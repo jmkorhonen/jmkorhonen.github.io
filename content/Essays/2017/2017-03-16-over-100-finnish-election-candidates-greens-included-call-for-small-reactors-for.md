@@ -6,14 +6,11 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2017/03/16/over-100-finnish-election-candidates-greens-included-call-for-small-reactors-for-district-heating/
 license: Copyright
 tags:
-- Ecomodernism
-- Energy
-- Finland Explainer
-- Nuclear energy & weapons
-- District heat
-- Finland
-- Green party
-- Nuclear
+- series/finland-explainer
+- energy/nuclear
+- energy/power-systems
+- place/finland
+- environment/movement
 redirect_from:
 - /posts/2017/2017-03-16-over-100-finnish-election-candidates-greens-included-call-for-small-reactors-for
 - /id201703160940

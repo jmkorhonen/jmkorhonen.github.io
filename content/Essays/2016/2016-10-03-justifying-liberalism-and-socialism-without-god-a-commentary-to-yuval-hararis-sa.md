@@ -6,10 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2016/10/03/justifying-liberalism-and-socialism-without-god-a-commentary-to-yuval-hararis-sapiens/
 license: Copyright
 tags:
-- John Rawls
-- Liberalism
-- Philosophy
-- Society
+- philosophy
+- politics/democracy
 redirect_from:
 - /posts/2016/2016-10-03-justifying-liberalism-and-socialism-without-god-a-commentary-to-yuval-hararis-sa
 - /id201610030911

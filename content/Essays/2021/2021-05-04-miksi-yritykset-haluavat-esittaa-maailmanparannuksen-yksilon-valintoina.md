@@ -6,13 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2021/05/04/miksi-yritykset-haluavat-esittaa-maailmanparannuksen-yksilon-valintoina/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Aktivismi
-- Lobbaus
-- Peliteoria
-- Sääntely
-- Strategia
+- climate/activism
+- society/power
+- economics
 redirect_from:
 - /posts/2021/2021-05-04-miksi-yritykset-haluavat-esittaa-maailmanparannuksen-yksilon-valintoina
 - /id202105041713

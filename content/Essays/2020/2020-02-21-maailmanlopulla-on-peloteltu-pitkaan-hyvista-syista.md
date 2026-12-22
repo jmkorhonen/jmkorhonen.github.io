@@ -6,12 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2020/02/21/maailmanlopulla-on-peloteltu-pitkaan-hyvista-syista/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Ennusteet
-- Romahdus
-- Ydinaseet
-- Ympäristö
+- future/collapse
+- security/nuclear-weapons
+- environment
 redirect_from:
 - /posts/2020/2020-02-21-maailmanlopulla-on-peloteltu-pitkaan-hyvista-syista
 - /id202002211409

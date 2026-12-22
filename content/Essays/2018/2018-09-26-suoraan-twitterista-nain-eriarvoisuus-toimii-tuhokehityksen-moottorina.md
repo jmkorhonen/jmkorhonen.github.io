@@ -6,13 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/09/26/suoraan-twitterista-nain-eriarvoisuus-toimii-tuhokehityksen-moottorina/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Epäreiluus
-- Eriarvoisuus
-- Kapitalismi
-- Köyhyys
-- Ympäristö
+- society/inequality
+- environment
+- economics/capitalism
 redirect_from:
 - /posts/2018/2018-09-26-suoraan-twitterista-nain-eriarvoisuus-toimii-tuhokehityksen-moottorina
 - /id201809261040

@@ -6,7 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2016/11/09/after-the-u-s-elections/
 license: Copyright
 tags:
-- not even funny
+- politics
+- place/usa
 redirect_from:
 - /posts/2016/2016-11-09-after-the-u-s-elections
 - /id201611090744

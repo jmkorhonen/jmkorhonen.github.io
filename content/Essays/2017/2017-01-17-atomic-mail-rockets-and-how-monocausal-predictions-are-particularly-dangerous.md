@@ -6,15 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2017/01/17/atomic-mail-rockets-and-how-monocausal-predictions-are-particularly-dangerous/
 license: Copyright
 tags:
-- Ecomodernism
-- History of technology
-- Nuclear energy & weapons
-- Forecasting
-- Future
-- Innovation
-- Predictions
-- Rocket mail
-- Space Age
+- technology/history
+- modelling/methods
+- future
 redirect_from:
 - /posts/2017/2017-01-17-atomic-mail-rockets-and-how-monocausal-predictions-are-particularly-dangerous
 - /id201701171412

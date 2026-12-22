@@ -6,12 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2013/08/05/graph-of-the-week-fukushima-tritium-leak-in-context/
 license: Copyright
 tags:
-- Ecomodernism
-- Infographics
-- Nuclear energy & weapons
-- Fukushima
-- Graphic of the week
-- Nuclear
+- series/graphic-of-the-week
+- energy/nuclear
 redirect_from:
 - /posts/2013/2013-08-05-graph-of-the-week-fukushima-tritium-leak-in-context
 - /id201308051334

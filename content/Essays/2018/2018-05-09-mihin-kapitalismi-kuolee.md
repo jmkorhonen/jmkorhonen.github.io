@@ -6,11 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/05/09/mihin-kapitalismi-kuolee/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- AY-liike
-- Kapitalismi
-- Köyhyys
-- Yhteiskunta
+- economics/work
+- economics/capitalism
+- society/inequality
 redirect_from:
 - /posts/2018/2018-05-09-mihin-kapitalismi-kuolee
 - /id201805091316

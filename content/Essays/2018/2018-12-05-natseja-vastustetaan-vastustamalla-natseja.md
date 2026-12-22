@@ -6,13 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/12/05/natseja-vastustetaan-vastustamalla-natseja/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- fasismi
-- Natsit
-- Suomi
-- Valtteri Lindholm
-- Varusteleka
-- Väinö Linna
+- politics/far-right
+- place/finland
+- security/war
 redirect_from:
 - /posts/2018/2018-12-05-natseja-vastustetaan-vastustamalla-natseja
 - /id201812051300

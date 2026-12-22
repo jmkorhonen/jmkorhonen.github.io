@@ -6,10 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2014/03/24/modeling-societal-collapse-as-a-result-of-stingy-support-for-phd-students/
 license: Copyright
 tags:
-- Simulations
-- Collapse
-- Funny
-- Modelling
+- future/collapse
+- format/humour
+- academia
 redirect_from:
 - /posts/2014/2014-03-24-modeling-societal-collapse-as-a-result-of-stingy-support-for-phd-students
 - /id201403241702

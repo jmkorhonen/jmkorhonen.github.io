@@ -6,11 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2014/10/07/finnish-greens-propose-burning-more-forests-as-alternative-to-more-nuclear/
 license: Copyright
 tags:
-- Nuclear energy & weapons
-- Climate change
-- Climate policy
-- Finland
-- Renewables
+- energy/nuclear
+- energy/renewables
+- place/finland
+- environment/movement
 redirect_from:
 - /posts/2014/2014-10-07-finnish-greens-propose-burning-more-forests-as-alternative-to-more-nuclear
 - /id201410071647

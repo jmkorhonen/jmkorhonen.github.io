@@ -6,10 +6,8 @@ lang: en
 kind: log
 license: CC-BY-SA
 tags:
-- Technology
-- Bitcoin
-- Cryptocurrencies
-- Energy
+- technology/blockchain
+- energy
 redirect_from:
 - /log/2022/2022-05-19
 - /posts/2022/2022-05-19-bitcoin-tether-beanstalk

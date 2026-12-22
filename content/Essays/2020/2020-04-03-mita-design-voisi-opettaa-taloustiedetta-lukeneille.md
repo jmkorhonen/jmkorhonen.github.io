@@ -6,10 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2020/04/03/mita-design-voisi-opettaa-taloustiedetta-lukeneille/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Design
-- Kompleksisuus
-- Taloustiede
+- technology/design
+- economics/critique
 redirect_from:
 - /posts/2020/2020-04-03-mita-design-voisi-opettaa-taloustiedetta-lukeneille
 - /id202004031039

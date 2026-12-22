@@ -6,8 +6,9 @@ lang: en
 kind: note
 license: Copyright
 tags:
-- LLM
-- AI
+- technology/ai
+- modelling/agent-based
+- academia/dynamo
 redirect_from:
 - /notes/digi2n-GABM-Claude_Opus_example_analysis
 - /id202603061750

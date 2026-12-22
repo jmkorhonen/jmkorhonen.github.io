@@ -6,10 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2018/02/08/why-i-believe-we-ought-to-build-a-spacefaring-civilisation/
 license: Copyright
 tags:
-- SETI, Aliens & Space
-- Environment
-- Space
-- Space travel
+- future/space
+- future/existential-risk
 redirect_from:
 - /posts/2018/2018-02-08-why-i-believe-we-ought-to-build-a-spacefaring-civilisation
 - /id201802080720

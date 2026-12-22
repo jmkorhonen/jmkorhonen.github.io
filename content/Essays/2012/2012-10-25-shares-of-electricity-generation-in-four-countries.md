@@ -6,9 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2012/10/25/shares-of-electricity-generation-in-four-countries/
 license: Copyright
 tags:
-- Nuclear energy & weapons
-- Ecomodernism
-- Statistics
+- energy/nuclear
+- energy/renewables
+- modelling/methods
 redirect_from:
 - /posts/2012/2012-10-25-shares-of-electricity-generation-in-four-countries
 - /id201210251505

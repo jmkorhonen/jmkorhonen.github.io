@@ -4,9 +4,8 @@ date: '2026-12-09'
 description: 'Plugins and extensions for the Zotero reference manager: a Helsingin Sanomat translator, DOI to URL, and Zotero File Exporter.'
 license: CC-BY-SA
 tags:
-- Tools
-- JavaScript
-- Projects
+- technology/tools
+- academia
 redirect_from:
 - /zotero
 - /id202612091518

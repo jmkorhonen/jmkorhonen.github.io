@@ -6,11 +6,7 @@ lang: fi
 original_url: https://jmkorhonen.fi/2017/05/15/donitsitalousajattelu-osa-18-nykyinen-talousajattelu-on-osa-ongelmaa/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Donitsitaloustiede
-- Politiikka
-- Talousajattelu
-- Yhteiskunta
+- economics/critique
 redirect_from:
 - /posts/2017/2017-05-15-donitsitalousajattelu-osa-18-nykyinen-talousajattelu-on-osa-ongelmaa
 - /id201705151412

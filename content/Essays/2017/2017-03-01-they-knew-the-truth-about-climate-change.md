@@ -6,12 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2017/03/01/they-knew-the-truth-about-climate-change/
 license: Copyright
 tags:
-- Energy
-- What they aren't telling you about nuclear power
-- Climate change
-- Environment
-- Greenpeace
-- WWF
+- series/nuclear-myths
+- environment/movement
+- energy/nuclear
+- format/humour
 redirect_from:
 - /posts/2017/2017-03-01-they-knew-the-truth-about-climate-change
 - /id201703011318

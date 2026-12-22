@@ -6,10 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2017/04/12/huhtikuun-12-on-luonnonsuojelun-merkkipaiva/
 license: Copyright
 tags:
-- Ympäristöajatuksia
-- Avaruus
-- Luonnonsuojelu
-- Ympäristö
+- future/space
+- environment/nature
+- philosophy
 redirect_from:
 - /posts/2017/2017-04-12-huhtikuun-12-on-luonnonsuojelun-merkkipaiva
 - /id201704121401

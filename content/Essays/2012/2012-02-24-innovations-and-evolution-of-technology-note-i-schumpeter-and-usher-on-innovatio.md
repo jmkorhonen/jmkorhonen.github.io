@@ -6,14 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2012/02/24/innovations-and-evolution-of-technology-note-i-schumpeter-and-usher-on-innovations/
 license: Copyright
 tags:
-- Innovation
-- Notebooks
-- Notes
-- Ruttan
-- Schumpeter
-- Technology evolution
-- Theory of Invention
-- Usher
+- technology/innovation
+- technology/evolution
+- technology/history
 redirect_from:
 - /posts/2012/2012-02-24-innovations-and-evolution-of-technology-note-i-schumpeter-and-usher-on-innovatio
 - /id201202241136

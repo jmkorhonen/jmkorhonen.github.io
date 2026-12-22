@@ -5,10 +5,10 @@ description: An interactive toy model with human industry, machine industry and 
 lang: en
 license: Copyright
 tags:
-- Modelling
-- AI
-- Future
-- Regulation
+- modelling
+- technology/ai
+- future/existential-risk
+- future/collapse
 redirect_from:
 - /posts/2026/2026-09-24_kill_all_humans_and_then_what
 - /id202609241512

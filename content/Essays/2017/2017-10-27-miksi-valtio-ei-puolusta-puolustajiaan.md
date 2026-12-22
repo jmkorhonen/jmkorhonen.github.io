@@ -6,11 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2017/10/27/miksi-valtio-ei-puolusta-puolustajiaan/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Maanpuolustus
-- Politiikka
-- Suomi
-- Yhteiskunta
+- security/defence
+- place/finland
 redirect_from:
 - /posts/2017/2017-10-27-miksi-valtio-ei-puolusta-puolustajiaan
 - /id201710271006

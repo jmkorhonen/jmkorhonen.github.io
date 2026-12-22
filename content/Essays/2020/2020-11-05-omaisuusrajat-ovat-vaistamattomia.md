@@ -6,16 +6,10 @@ lang: fi
 original_url: https://jmkorhonen.fi/2020/11/05/omaisuusrajat-ovat-vaistamattomia/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Luonnonvarat
-- Omaisuusraja
-- Politiikka
-- Suomi
-- Talous
-- Työllisyys
-- Työpaikat
-- Työttömyys
-- vasemmisto
+- society/inequality
+- environment/resources
+- politics/left
+- economics/work
 redirect_from:
 - /posts/2020/2020-11-05-omaisuusrajat-ovat-vaistamattomia
 - /id202011051202

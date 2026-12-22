@@ -6,10 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/05/28/poliittinen-ekonomismi-ja-taloustieteen-kritiikki/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Ekonomismi
-- Politiikka
-- Talousajattelu
+- economics/critique
+- politics
 redirect_from:
 - /posts/2018/2018-05-28-poliittinen-ekonomismi-ja-taloustieteen-kritiikki
 - /id201805280914

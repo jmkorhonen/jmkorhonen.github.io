@@ -6,14 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2013/08/15/graph-of-the-week-what-happens-if-nuclear-waste-repository-leaks/
 license: Copyright
 tags:
-- Ecomodernism
-- Infographics
-- Nuclear energy & weapons
-- Economy and the Environment
-- Energy
-- Graphic of the week
-- Nuclear
-- Nuclear waste
+- series/graphic-of-the-week
+- energy/nuclear
 redirect_from:
 - /posts/2013/2013-08-15-graph-of-the-week-what-happens-if-nuclear-waste-repository-leaks
 - /id201308151419

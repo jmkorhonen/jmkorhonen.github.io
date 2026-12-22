@@ -6,15 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2014/01/23/graphic-of-the-week-whats-the-required-build-rate-for-a-sustainable-energy-system/
 license: Copyright
 tags:
-- Ecomodernism
-- Infographics
-- Simulations
-- Constraints
-- Energy
-- Germany
-- Graphic of the week
-- Nuclear
-- Renewables
+- series/graphic-of-the-week
+- energy/transition
+- technology/scarcity
+- modelling
 redirect_from:
 - /posts/2014/2014-01-23-graphic-of-the-week-whats-the-required-build-rate-for-a-sustainable-energy-syste
 - /id201401231323

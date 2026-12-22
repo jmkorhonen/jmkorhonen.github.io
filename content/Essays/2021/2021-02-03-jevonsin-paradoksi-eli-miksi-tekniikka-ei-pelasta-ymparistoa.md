@@ -6,13 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2021/02/03/jevonsin-paradoksi-eli-miksi-tekniikka-ei-pelasta-ymparistoa/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Aktivismi
-- Jevonsin paradoksi
-- Raaka-aineet
-- Rebound
-- Ympäristö
+- economics/growth
+- environment/resources
 redirect_from:
 - /posts/2021/2021-02-03-jevonsin-paradoksi-eli-miksi-tekniikka-ei-pelasta-ymparistoa
 - /id202102031416

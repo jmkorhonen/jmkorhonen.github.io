@@ -6,11 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2016/10/04/lohkoketjun-palikkaselitys-luottamuksen-siirtoa-viestintakanavien-yli/
 license: Copyright
 tags:
-- Tutkimusta
-- Blockchain
-- Lohkoketju
-- ReCon
-- Selityksiäni
+- technology/blockchain
+- technology/innovation
 redirect_from:
 - /posts/2016/2016-10-04-lohkoketjun-palikkaselitys-luottamuksen-siirtoa-viestintakanavien-yli
 - /id201610041004

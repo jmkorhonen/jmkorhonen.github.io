@@ -6,11 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/03/07/miksi-palveluiden-kilpailuttaminen-on-vaarallista/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Kilpailuttaminen
-- Politiikka
-- Suomi
-- Yhteiskunta
+- economics/capitalism
+- society/welfare-state
+- politics
 redirect_from:
 - /posts/2018/2018-03-07-miksi-palveluiden-kilpailuttaminen-on-vaarallista
 - /id201803071120

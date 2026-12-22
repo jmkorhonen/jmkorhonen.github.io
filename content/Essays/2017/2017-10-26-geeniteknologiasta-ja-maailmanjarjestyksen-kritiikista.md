@@ -6,15 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2017/10/26/geeniteknologiasta-ja-maailmanjarjestyksen-kritiikista/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Aktivismi
-- GMO
-- Innovaatiot
-- Talous
-- Talousajattelu
-- Teknologia
-- Ympäristö
+- environment/ecomodernism
+- technology/innovation
+- economics/critique
 redirect_from:
 - /posts/2017/2017-10-26-geeniteknologiasta-ja-maailmanjarjestyksen-kritiikista
 - /id201710261105

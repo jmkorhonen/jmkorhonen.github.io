@@ -6,14 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2017/03/14/two-fallacies-that-explain-a-lot-about-energy-discussions/
 license: Copyright
 tags:
-- Ecomodernism
-- Energy
-- History of technology
-- Climate change
-- Essays
-- Nuclear
-- Renewables
-- Rhetoric
+- energy/transition
+- politics/propaganda
+- energy/nuclear
+- energy/renewables
 redirect_from:
 - /posts/2017/2017-03-14-two-fallacies-that-explain-a-lot-about-energy-discussions
 - /id201703141917

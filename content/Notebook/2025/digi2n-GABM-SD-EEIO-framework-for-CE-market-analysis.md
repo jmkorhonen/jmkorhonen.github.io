@@ -5,13 +5,11 @@ lang: en
 kind: note
 license: Copyright
 tags:
-- Modelling/ABMs
-- Markets
-- Analysis
-- LLMs
-- AI
-- Tools
-- Projects/DYNAMO/Digi2n
+- academia/dynamo
+- modelling/agent-based
+- modelling/system-dynamics
+- modelling/input-output
+- environment/resources
 redirect_from:
 - /notes/digi2n-GABM-SD-EEIO-framework-for-CE-market-analysis
 - /id202512081318

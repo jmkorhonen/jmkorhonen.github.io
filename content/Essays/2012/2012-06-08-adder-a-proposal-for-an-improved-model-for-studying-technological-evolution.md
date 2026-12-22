@@ -6,19 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2012/06/08/adder-a-proposal-for-an-improved-model-for-studying-technological-evolution/
 license: Copyright
 tags:
-- Innovation
-- My publications
-- Simulations
-- ADDER
-- Brian Arthur
-- Coding
-- ECMS 2012
-- Kasmire J
-- Koen Frenken
-- NK models
-- Percolation models
-- Stuart Kauffman
-- Technological evolution
+- technology/innovation
+- technology/evolution
+- modelling/agent-based
+- academia/publications
 redirect_from:
 - /posts/2012/2012-06-08-adder-a-proposal-for-an-improved-model-for-studying-technological-evolution
 - /id201206081925

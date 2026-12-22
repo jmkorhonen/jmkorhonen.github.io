@@ -6,15 +6,10 @@ lang: fi
 original_url: https://jmkorhonen.fi/2015/05/25/kirja-arvostelu-vihrea-valhe-2015/
 license: Copyright
 tags:
-- Kirja-arvosteluja
-- Energia
-- Ilmastonmuutos
-- Jätteet
-- Köyhät maat
-- Köyhyys
-- Vesi
-- Vihreät
-- Ympäristö
+- format/book-review
+- environment/resources
+- environment/movement
+- place/finland
 redirect_from:
 - /posts/2015/2015-05-25-kirja-arvostelu-vihrea-valhe-2015
 - /id201505252049

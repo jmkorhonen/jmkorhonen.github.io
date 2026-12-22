@@ -6,13 +6,11 @@ lang: fi
 original_url: https://jmkorhonen.fi/2021/01/05/ultima-ratio-ja-operaatio-punainen-kettu/
 license: Copyright
 tags:
-- Kirja-arvosteluja
-- Yhteiskunnallisia asioita
-- Informaatiosota
-- Maanpuolustus
-- Politiikka
-- Suomi
-- Turvallisuuspolitiikka
+- security/defence
+- security/war
+- politics/propaganda
+- place/finland
+- format/book-review
 redirect_from:
 - /posts/2021/2021-01-05-ultima-ratio-ja-operaatio-punainen-kettu
 - /id202101051349

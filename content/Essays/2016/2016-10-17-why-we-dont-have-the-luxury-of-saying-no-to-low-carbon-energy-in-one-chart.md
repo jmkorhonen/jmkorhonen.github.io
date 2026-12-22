@@ -6,20 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2016/10/17/why-we-dont-have-the-luxury-of-saying-no-to-low-carbon-energy-in-one-chart/
 license: Copyright
 tags:
-- Ecomodernism
-- Economy and the Environment
-- Energy
-- BECCS
-- CO2 emissions
-- Degrowth
-- Downshifting
-- Energy cults
-- Energy transitions
-- Glen Peters
-- Kevin Anderson
-- Negative emissions
-- Nuclear
-- Renewables
+- energy/transition
+- climate/policy
+- energy/nuclear
+- energy/renewables
 redirect_from:
 - /posts/2016/2016-10-17-why-we-dont-have-the-luxury-of-saying-no-to-low-carbon-energy-in-one-chart
 - /id201610170847

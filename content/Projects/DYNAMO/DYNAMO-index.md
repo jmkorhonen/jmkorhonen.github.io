@@ -3,9 +3,8 @@ title: DYNAMO Link Index
 description: 'Up-to-date links to DYNAMO project pages: LLMs as digital twins, the agent-based circular economy literature review, ODD 2020 instructions and summaries.'
 license: CC-BY-SA
 tags:
-- Modelling/ABMs
-- Projects/DYNAMO
-- Index
+- academia/dynamo
+- modelling/agent-based
 redirect_from:
 - /projects/DYNAMO/DYNAMO-index
 source: _pages/projects/DYNAMO/DYNAMO-index.md

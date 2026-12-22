@@ -6,12 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2015/02/19/graphic-of-the-week-can-nuclear-plants-load-follow/
 license: Copyright
 tags:
-- Economy and the Environment
-- Infographics
-- Nuclear energy & weapons
-- Germany
-- Load-following
-- Nuclear
+- series/graphic-of-the-week
+- energy/nuclear
+- energy/power-systems
+- place/germany
 redirect_from:
 - /posts/2015/2015-02-19-graphic-of-the-week-can-nuclear-plants-load-follow
 - /id201502191648

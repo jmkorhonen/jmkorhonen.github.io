@@ -6,14 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/06/26/ei-palvelua-fasisteille/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- fasismi
-- Keskustelu
-- Politiikka
-- Rasismi
-- Suomi
-- Tasa-arvo
-- Yhteiskunta
+- politics/far-right
+- philosophy
+- place/finland
 redirect_from:
 - /posts/2018/2018-06-26-ei-palvelua-fasisteille
 - /id201806261054

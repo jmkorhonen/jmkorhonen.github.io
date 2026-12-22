@@ -6,14 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/11/29/talousviisaus-ei-ole-neutraalia/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Ahdistus
-- Köyhyys
-- Suomi
-- Talousajattelu
-- Taloustiede
-- Työttömyys
-- Yhteiskunta
+- economics/critique
+- society/inequality
+- society/welfare-state
 redirect_from:
 - /posts/2018/2018-11-29-talousviisaus-ei-ole-neutraalia
 - /id201811291311

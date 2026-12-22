@@ -6,12 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/04/30/syrjinnan-vastustaminen-on-kiusaamisen-vastustamista/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Keskustelu
-- Kiusaaminen
-- Rasismi
-- Suomi
-- Syrjintä
+- society
+- politics/far-right
 redirect_from:
 - /posts/2018/2018-04-30-syrjinnan-vastustaminen-on-kiusaamisen-vastustamista
 - /id201804301238

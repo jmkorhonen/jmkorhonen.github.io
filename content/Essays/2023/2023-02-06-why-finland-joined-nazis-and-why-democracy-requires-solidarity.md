@@ -4,14 +4,11 @@ date: '2023-02-06'
 lang: en
 license: Copyright
 tags:
-- Finland
-- History
-- War - World War II
-- Politics
-- Democracy
-- Ukraine
-- Defence
-- Imperialism
+- history
+- security/war
+- place/finland
+- politics/democracy
+- place/ukraine
 redirect_from:
 - /posts/2023/2023-02-06-why-finland-joined-nazis-and-why-democracy-requires-solidarity
 - /id202302061251

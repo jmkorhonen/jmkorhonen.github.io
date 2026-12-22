@@ -6,13 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2022/05/20/20-5-2022-friday-on-extinction-risk-commons-risk-natural-disasters/
 license: Copyright
 tags:
-- Notebooks
-- Accidents
-- Cotton-Barratt O.
-- Disasters
-- Environment
-- Existential risk
-- Research
+- future/existential-risk
+- future/collapse
 redirect_from:
 - /posts/2022/2022-05-20-20-5-2022-friday-on-extinction-risk-commons-risk-natural-disasters
 - /id202205201153

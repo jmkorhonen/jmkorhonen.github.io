@@ -6,15 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2017/03/06/minority-report-for-now-finnish-green-candidates-call-for-nuclear-power/
 license: Copyright
 tags:
-- Ecomodernism
-- Finland Explainer
-- Nuclear energy & weapons
-- Climate change
-- Finland
-- Green party
-- Nuclear
-- Politics
-- Renewables
+- series/finland-explainer
+- energy/nuclear
+- environment/movement
+- place/finland
 redirect_from:
 - /posts/2017/2017-03-06-minority-report-for-now-finnish-green-candidates-call-for-nuclear-power
 - /id201703061515

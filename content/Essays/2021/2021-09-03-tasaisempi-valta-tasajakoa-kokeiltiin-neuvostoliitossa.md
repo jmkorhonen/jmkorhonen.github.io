@@ -6,14 +6,10 @@ lang: fi
 original_url: https://jmkorhonen.fi/2021/09/03/tasaisempi-valta-tasajakoa-kokeiltiin-neuvostoliitossa/
 license: Copyright
 tags:
-- Historiaa
-- Yhteiskunnallisia asioita
-- Epäreiluus
-- Eriarvoisuus
-- Innovaatiot
-- Talous
-- Tasaisempi valta
-- Yhteiskunta
+- society/inequality
+- society/power
+- history
+- technology/innovation
 redirect_from:
 - /posts/2021/2021-09-03-tasaisempi-valta-tasajakoa-kokeiltiin-neuvostoliitossa
 - /id202109031507

@@ -6,11 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2015/02/25/finnish-version-of-climate-gamble-now-out/
 license: Copyright
 tags:
-- Economy and the Environment
-- My publications
-- Nuclear energy & weapons
-- Energy
-- Nuclear
+- series/climate-gamble
+- academia/publications
+- energy/nuclear
+- place/finland
 redirect_from:
 - /posts/2015/2015-02-25-finnish-version-of-climate-gamble-now-out
 - /id201502251208

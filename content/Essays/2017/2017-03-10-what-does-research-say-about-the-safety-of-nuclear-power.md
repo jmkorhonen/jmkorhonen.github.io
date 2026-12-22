@@ -6,14 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2017/03/10/what-does-research-say-about-the-safety-of-nuclear-power/
 license: Copyright
 tags:
-- Ecomodernism
-- Energy
-- Nuclear energy & weapons
-- What they aren't telling you about nuclear power
-- Environment
-- Nuclear
-- Nuclear waste
-- Research
+- series/nuclear-myths
+- energy/nuclear
+- academia
 redirect_from:
 - /posts/2017/2017-03-10-what-does-research-say-about-the-safety-of-nuclear-power
 - /id201703101239

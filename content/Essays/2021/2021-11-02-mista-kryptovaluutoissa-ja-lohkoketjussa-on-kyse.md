@@ -6,10 +6,7 @@ lang: fi
 original_url: https://jmkorhonen.fi/2021/11/02/mista-kryptovaluutoissa-ja-lohkoketjussa-on-kyse/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Bitcoin
-- Lohkoketju
-- Selostus
+- technology/blockchain
 redirect_from:
 - /posts/2021/2021-11-02-mista-kryptovaluutoissa-ja-lohkoketjussa-on-kyse
 - /id202111020717

@@ -6,17 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2019/07/01/olenko-poliittinen-tutkija/
 license: Copyright
 tags:
-- Tutkimusta
-- Yhteiskunnallisia asioita
-- älykkyys
-- ihmiskunta
-- poliittisuus
-- Politiikka
-- Tekoäly
-- tulevaisuus
-- tutkimus
-- vasemmisto
-- Ympäristö
+- academia
+- politics
 redirect_from:
 - /posts/2019/2019-07-01-olenko-poliittinen-tutkija
 - /id201907011430

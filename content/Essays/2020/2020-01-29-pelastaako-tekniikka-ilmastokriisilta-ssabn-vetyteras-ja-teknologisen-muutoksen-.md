@@ -6,14 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2020/01/29/pelastaako-tekniikka-ilmastokriisilta-ssabn-vetyteras-ja-teknologisen-muutoksen-logiikka/
 license: Copyright
 tags:
-- Historiaa
-- Tutkimusta
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Ilmastolakko
-- Ilmastonmuutos
-- SSAB
-- Teräs
+- environment/resources
+- energy/transition
+- technology/history
 redirect_from:
 - /posts/2020/2020-01-29-pelastaako-tekniikka-ilmastokriisilta-ssabn-vetyteras-ja-teknologisen-muutoksen-
 - /id202001291203

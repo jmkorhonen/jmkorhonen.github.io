@@ -6,10 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2017/01/30/ill-also-ban-travel-to-united-states/
 license: Copyright
 tags:
-- Academic Ethics
-- Politics
-- Trump
-- United States
+- academia
+- place/usa
+- politics
 redirect_from:
 - /posts/2017/2017-01-30-ill-also-ban-travel-to-united-states
 - /id201701300940

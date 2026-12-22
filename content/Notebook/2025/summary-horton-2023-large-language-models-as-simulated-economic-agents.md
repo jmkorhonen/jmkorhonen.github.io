@@ -6,15 +6,10 @@ lang: en
 kind: note
 license: CC-BY-SA
 tags:
-- Methodology
-- Summaries
-- AI
-- LLMs
-- Technology
-- Modelling
-- Economics
-- Modelling/ABMs
-- Projects/DYNAMO/Digi2n
+- technology/ai
+- modelling/agent-based
+- economics
+- academia/dynamo
 redirect_from:
 - /notes/summary-horton-2023-large-language-models-as-simulated-economic-agents
 - /posts/2025/2025-11-12-summary-large-language-models-as-simulated-economic-agents-horton-2023

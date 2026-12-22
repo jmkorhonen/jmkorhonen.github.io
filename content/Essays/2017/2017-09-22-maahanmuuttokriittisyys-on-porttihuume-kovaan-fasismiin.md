@@ -6,13 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2017/09/22/maahanmuuttokriittisyys-on-porttihuume-kovaan-fasismiin/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- altlight
-- altright
-- fasismi
-- maahanmuuttokriittisyys
-- Natsit
-- Politiikka
+- politics/far-right
+- society/migration
 redirect_from:
 - /posts/2017/2017-09-22-maahanmuuttokriittisyys-on-porttihuume-kovaan-fasismiin
 - /id201709221051

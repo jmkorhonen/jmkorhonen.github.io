@@ -6,8 +6,8 @@ lang: en
 kind: note
 license: CC-BY-SA
 tags:
-- Risks/Existential
-- Collapse
+- future/existential-risk
+- future/collapse
 redirect_from:
 - /notes/risk-classifying-commons-natural-disasters-existential
 - /posts/2022/2022-05-22-on-extinction-risk-commons-risk-natural-disasters

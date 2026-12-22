@@ -6,15 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2013/07/12/the-stagnation-of-clean-energy-with-more-detail/
 license: Copyright
 tags:
-- Ecomodernism
-- Infographics
-- Economy and the Environment
-- Energy
-- Graphic of the week
-- Hydropower
-- Nuclear
-- Renewables
-- Statistics
+- series/graphic-of-the-week
+- energy/transition
+- energy/nuclear
+- energy/renewables
 redirect_from:
 - /posts/2013/2013-07-12-the-stagnation-of-clean-energy-with-more-detail
 - /id201307121120

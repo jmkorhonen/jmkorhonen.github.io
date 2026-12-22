@@ -6,15 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2020/03/25/avoin-kirje-luontojarjestoille-ja-luonnossa-liikkuville-mihin-ohjaisitte-elvytysrahaa/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Elvytys
-- Koronavirus
-- Mobilisaatio
-- Plan B
-- Retkeily
-- Suomi
-- Ympäristö
+- environment
+- series/plan-b
+- place/finland
 redirect_from:
 - /posts/2020/2020-03-25-avoin-kirje-luontojarjestoille-ja-luonnossa-liikkuville-mihin-ohjaisitte-elvytys
 - /id202003251432

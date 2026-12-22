@@ -6,14 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/07/12/turvallisuusviranomaisten-valtuuksista-ja-niiden-laajentamisesta-aarnio-jupakan-valossa/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Organisaatiot
-- Poliisi
-- Politiikka
-- Suomi
-- Supo
-- Tiedustelu
-- Viranomaiset
+- society/power
+- security/defence
+- place/finland
 redirect_from:
 - /posts/2018/2018-07-12-turvallisuusviranomaisten-valtuuksista-ja-niiden-laajentamisesta-aarnio-jupakan-
 - /id201807121313

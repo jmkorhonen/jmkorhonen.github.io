@@ -6,12 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2021/05/12/suomen-taytyy-tukea-palestiinalaisia-ja-asettaa-israel-kauppasaartoon/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Israel
-- Palestiina
-- rikokset ihmisyyttä vastaan
-- Sorto
-- väkivalta
+- politics/democracy
+- society/power
+- history
 redirect_from:
 - /posts/2021/2021-05-12-suomen-taytyy-tukea-palestiinalaisia-ja-asettaa-israel-kauppasaartoon
 - /id202105121125

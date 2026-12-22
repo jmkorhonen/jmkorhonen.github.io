@@ -6,26 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2020/03/03/meidan-taytyy-miettia-millainen-olisi-kestava-yhteiskunta/
 license: Copyright
 tags:
-- Historiaa
-- Tutkimusta
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- '!Kung'
-- Amishit
-- Edistys
-- Keskustelu
-- Kuuba
-- Maya
-- Mesopotamia
-- Metsästäjä-keräilijät
-- Papua-Uusi Guinea
-- Politiikka
-- Romahdus
-- Tasa-arvo
-- Teknologia
-- Viikingit
-- Yhteiskunta
-- Ympäristö
+- future/collapse
+- society
+- history
 redirect_from:
 - /posts/2020/2020-03-03-meidan-taytyy-miettia-millainen-olisi-kestava-yhteiskunta
 - /id202003031023

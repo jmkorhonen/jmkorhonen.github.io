@@ -6,16 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2016/10/12/a-response-to-lawrence-sovacool-and-stirling/
 license: Copyright
 tags:
-- Energy
-- Nuclear energy & weapons
-- CO2 emissions
-- Denmark
-- Finland
-- France
-- Germany
-- Nuclear
-- Rebuttals
-- Research
+- energy/nuclear
+- energy/transition
+- politics/propaganda
 redirect_from:
 - /posts/2016/2016-10-12-a-response-to-lawrence-sovacool-and-stirling
 - /id201610120927

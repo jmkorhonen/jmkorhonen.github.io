@@ -6,18 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2022/08/31/miksi-saksa-luopui-ydinvoimasta/
 license: Copyright
 tags:
-- Historiaa
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Energia
-- Ilmastonmuutos
-- Politiikka
-- Saksa
-- Talous
-- Tekniikan historiaa
-- Ydinaseet
-- Ydinvoima
-- Ympäristö
+- energy/nuclear
+- place/germany
+- history
 redirect_from:
 - /posts/2022/2022-08-31-miksi-saksa-luopui-ydinvoimasta
 - /id202208311630

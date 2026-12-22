@@ -6,17 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2025/10/29/notes-examples-of-llms-as-synthetic-human-responders-and-agents/
 license: Copyright
 tags:
-- Notebooks
-- Simulations
-- AI
-- Artificial Intelligence
-- ChatGPT
-- LLM
-- LLMs
-- Notes
-- Research
-- Technology
-- WIP
+- technology/ai
+- modelling/agent-based
+- academia/dynamo
 redirect_from:
 - /posts/2025/2025-10-29-notes-examples-of-llms-as-synthetic-human-responders-and-agents
 - /id202510291756

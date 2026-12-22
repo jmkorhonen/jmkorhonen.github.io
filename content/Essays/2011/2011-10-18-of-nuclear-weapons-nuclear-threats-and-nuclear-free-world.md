@@ -6,8 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2011/10/18/of-nuclear-weapons-nuclear-threats-and-nuclear-free-world/
 license: Copyright
 tags:
-- History of technology
-- Nuclear energy & weapons
+- security/nuclear-weapons
+- security/war
 redirect_from:
 - /posts/2011/2011-10-18-of-nuclear-weapons-nuclear-threats-and-nuclear-free-world
 - /id201110181954

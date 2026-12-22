@@ -6,12 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2016/06/23/energy-transitions-is-everything-different-this-time/
 license: Copyright
 tags:
-- Ecomodernism
-- Energy
-- History of technology
-- Energy transitions
-- Nuclear
-- Renewables
+- energy/transition
+- technology/history
+- energy/renewables
+- energy/nuclear
 redirect_from:
 - /posts/2016/2016-06-23-energy-transitions-is-everything-different-this-time
 - /id201606231227

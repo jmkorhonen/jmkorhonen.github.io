@@ -6,12 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2017/05/22/critique-of-econometric-models-in-thinking-in-systems-a-primer/
 license: Copyright
 tags:
-- Economy and the Environment
-- Notebooks
-- Econometrics
-- Economics
-- Modelling
-- Research
+- economics/critique
+- modelling/methods
+- modelling/system-dynamics
 redirect_from:
 - /posts/2017/2017-05-22-critique-of-econometric-models-in-thinking-in-systems-a-primer
 - /id201705221436

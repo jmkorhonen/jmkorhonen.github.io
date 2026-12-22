@@ -6,9 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2015/12/08/environmentalists-need-to-focus-on-what-we-can-agree-with/
 license: Copyright
 tags:
-- Ecomodernism
-- Environmental policy
-- Greenpeace
+- environment/ecomodernism
+- environment/movement
+- series/climate-gamble
 redirect_from:
 - /posts/2015/2015-12-08-environmentalists-need-to-focus-on-what-we-can-agree-with
 - /id201512081009

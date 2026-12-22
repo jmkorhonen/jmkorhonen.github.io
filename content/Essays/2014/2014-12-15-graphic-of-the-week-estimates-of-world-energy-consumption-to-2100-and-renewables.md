@@ -6,15 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2014/12/15/graphic-of-the-week-estimates-of-world-energy-consumption-to-2100-and-renewables-generation-to-2050/
 license: Copyright
 tags:
-- Economy and the Environment
-- Energy
-- Infographics
-- Nuclear energy & weapons
-- Graphic of the week
-- IPCC
-- Nuclear
-- Renewables
-- SRREN
+- series/graphic-of-the-week
+- energy/renewables
+- energy/nuclear
+- climate/policy
 redirect_from:
 - /posts/2014/2014-12-15-graphic-of-the-week-estimates-of-world-energy-consumption-to-2100-and-renewables
 - /id201412151430

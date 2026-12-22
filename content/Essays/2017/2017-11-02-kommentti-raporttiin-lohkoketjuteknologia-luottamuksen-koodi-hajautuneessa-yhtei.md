@@ -6,13 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2017/11/02/kommentti-raporttiin-lohkoketjuteknologia-luottamuksen-koodi-hajautuneessa-yhteiskunnassa/
 license: Copyright
 tags:
-- Tutkimusta
-- Yhteiskunnallisia asioita
-- Innovaatiot
-- Keskustelu
-- Kommentaari
-- Lohkoketju
-- Politiikka
+- technology/blockchain
+- politics
 redirect_from:
 - /posts/2017/2017-11-02-kommentti-raporttiin-lohkoketjuteknologia-luottamuksen-koodi-hajautuneessa-yhtei
 - /id201711021621

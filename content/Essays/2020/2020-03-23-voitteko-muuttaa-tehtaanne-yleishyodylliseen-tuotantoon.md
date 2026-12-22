@@ -6,12 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2020/03/23/voitteko-muuttaa-tehtaanne-yleishyodylliseen-tuotantoon/
 license: Copyright
 tags:
-- Historiaa
-- Yhteiskunnallisia asioita
-- Demokratia
-- Kriisi
-- Lucas Plan
-- Talous
+- history
+- economics/work
+- politics/democracy
 redirect_from:
 - /posts/2020/2020-03-23-voitteko-muuttaa-tehtaanne-yleishyodylliseen-tuotantoon
 - /id202003231119

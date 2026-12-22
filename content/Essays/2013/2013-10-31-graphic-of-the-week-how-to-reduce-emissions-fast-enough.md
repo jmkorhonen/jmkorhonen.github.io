@@ -6,19 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2013/10/31/graphic-of-the-week-how-to-reduce-emissions-fast-enough/
 license: Copyright
 tags:
-- Ecomodernism
-- Infographics
-- Nuclear energy & weapons
-- Belgium
-- Climate policy
-- CO2 emissions
-- Emission reductions
-- Energy
-- France
-- Germany
-- Graphic of the week
-- Nuclear
-- Sweden
+- series/graphic-of-the-week
+- energy/transition
+- energy/nuclear
+- climate/policy
 redirect_from:
 - /posts/2013/2013-10-31-graphic-of-the-week-how-to-reduce-emissions-fast-enough
 - /id201310311238

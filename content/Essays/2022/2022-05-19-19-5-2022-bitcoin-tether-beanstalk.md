@@ -6,11 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2022/05/19/19-5-2022-bitcoin-tether-beanstalk/
 license: Copyright
 tags:
-- Notebooks
-- Beanstalk
-- Bitcoin
-- Blockchain
-- Tether
+- technology/blockchain
+- energy
 redirect_from:
 - /posts/2022/2022-05-19-19-5-2022-bitcoin-tether-beanstalk
 - /id202205190739

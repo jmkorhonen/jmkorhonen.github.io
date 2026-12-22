@@ -6,13 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2017/02/21/stall-warning-for-renewable-energy/
 license: Copyright
 tags:
-- Energy
-- History of technology
-- Climate change
-- Climate policy
-- Energy transitions
-- Renewables
-- S-curve
+- energy/renewables
+- energy/transition
+- technology/history
+- modelling/methods
 redirect_from:
 - /posts/2017/2017-02-21-stall-warning-for-renewable-energy
 - /id201702211051

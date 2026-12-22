@@ -5,6 +5,9 @@ description: A short press note inviting people at the COP21 climate talks in Pa
 lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2015/11/25/press-release-thousands-of-climate-gamble-books-to-be-handed-out-in-paris/
 license: Copyright
+tags:
+- series/climate-gamble
+- climate/policy
 redirect_from:
 - /posts/2015/2015-11-25-press-release-thousands-of-climate-gamble-books-to-be-handed-out-in-paris
 - /id201511251434

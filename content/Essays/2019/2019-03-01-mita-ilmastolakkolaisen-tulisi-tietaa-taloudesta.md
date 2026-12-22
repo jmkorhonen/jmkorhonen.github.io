@@ -6,16 +6,10 @@ lang: fi
 original_url: https://jmkorhonen.fi/2019/03/01/mita-ilmastolakkolaisen-tulisi-tietaa-taloudesta/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Donitsitaloustiede
-- Epäreiluus
-- Ilmastolakko
-- Ilmastonmuutos
-- Kapitalismi
-- Köyhyys
-- Yhteiskunta
-- Ympäristö
+- climate/activism
+- economics/critique
+- economics/capitalism
+- society/inequality
 redirect_from:
 - /posts/2019/2019-03-01-mita-ilmastolakkolaisen-tulisi-tietaa-taloudesta
 - /id201903010600

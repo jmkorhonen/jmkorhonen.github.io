@@ -6,17 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2012/10/11/simulating-technological-development-sneak-peek/
 license: Copyright
 tags:
-- Innovation
-- Notebooks
-- Simulations
-- ADDER
-- Agent-Based Models
-- Evolution
-- Modelling
-- Research
-- Technology
-- Technology evolution
-- Theory of Invention
+- technology/evolution
+- modelling/agent-based
+- technology/innovation
 redirect_from:
 - /posts/2012/2012-10-11-simulating-technological-development-sneak-peek
 - /id201210111424

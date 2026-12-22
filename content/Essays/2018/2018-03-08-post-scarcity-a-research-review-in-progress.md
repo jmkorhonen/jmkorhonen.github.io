@@ -6,11 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2018/03/08/post-scarcity-a-research-review-in-progress/
 license: Copyright
 tags:
-- Economy and the Environment
-- Notebooks
-- Scarcities and constraints
-- Post-scarcity
-- Research
+- economics/post-scarcity
+- technology/scarcity
+- academia
 redirect_from:
 - /posts/2018/2018-03-08-post-scarcity-a-research-review-in-progress
 - /id201803081409

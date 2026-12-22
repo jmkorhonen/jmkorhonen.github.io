@@ -6,11 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2017/07/26/im-no-longer-advocating-for-clean-energy-heres-why/
 license: Copyright
 tags:
-- Ecomodernism
-- Energy
-- Environment
-- Nuclear
-- Renewables
+- energy/transition
+- climate/policy
+- energy/nuclear
+- energy/renewables
 redirect_from:
 - /posts/2017/2017-07-26-im-no-longer-advocating-for-clean-energy-heres-why
 - /id201707261118

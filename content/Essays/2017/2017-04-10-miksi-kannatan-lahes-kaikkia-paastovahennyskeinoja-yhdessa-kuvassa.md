@@ -6,11 +6,10 @@ lang: fi
 original_url: https://jmkorhonen.fi/2017/04/10/miksi-kannatan-lahes-kaikkia-paastovahennyskeinoja-yhdessa-kuvassa/
 license: Copyright
 tags:
-- Kuvia
-- Energia
-- Ilmastonmuutos
-- Ydinvoima
-- Ympäristö
+- series/graphic-of-the-week
+- energy/nuclear
+- energy/transition
+- climate/policy
 redirect_from:
 - /posts/2017/2017-04-10-miksi-kannatan-lahes-kaikkia-paastovahennyskeinoja-yhdessa-kuvassa
 - /id201704100957

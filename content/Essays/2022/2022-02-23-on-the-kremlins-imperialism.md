@@ -5,15 +5,11 @@ description: A Finnish leftist argues that the war in Ukraine stems from the Kre
 lang: en
 license: Copyright
 tags:
-- Politics
-- Imperialism
-- Russia
-- Ukraine
-- War
-- Defence
-- Philosophy
-- Nordics
-- Finland
+- place/russia
+- security/war
+- place/ukraine
+- politics/left
+- security/defence
 redirect_from:
 - /posts/2022/2022-02-23-on-the-kremlins-imperialism
 - /id202202231100

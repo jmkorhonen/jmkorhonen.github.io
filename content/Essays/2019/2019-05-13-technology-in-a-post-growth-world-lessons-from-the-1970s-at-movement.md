@@ -5,17 +5,9 @@ description: Lessons from the 1970s appropriate technology movement for designin
 lang: en
 license: Copyright
 tags:
-- Politics
-- Economy
-- Scarcities
-- Limits
-- Degrowth
-- Polycrisis
-- Sustainability
-- Technology
-- Decoupling
-- History
-- History of Technology
+- technology/history
+- technology/scarcity
+- economics/growth
 redirect_from:
 - /posts/2019/2019-05-13-technology-in-a-post-growth-world-lessons-from-the-1970s-at-movement
 - /id201905131626

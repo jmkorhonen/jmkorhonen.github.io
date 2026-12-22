@@ -5,12 +5,10 @@ description: 'Climate crisis requires electrifying nearly everything, restrictin
 lang: en
 license: Copyright
 tags:
-- Climate change
-- Environment
-- Polycrisis
-- Industrial Mobilization
-- World War II
-- Existential risks
+- series/plan-b
+- climate
+- future/collapse
+- security/defence
 redirect_from:
 - /posts/2020/2020-01-09-What-if-we-really-tried-to-save-our-civilization
 - /id202001091613

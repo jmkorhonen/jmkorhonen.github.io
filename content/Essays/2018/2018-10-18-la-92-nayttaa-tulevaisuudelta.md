@@ -6,19 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/10/18/la-92-nayttaa-tulevaisuudelta/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Dokumentit
-- Eriarvoisuus
-- EU
-- Historia
-- Levottomuudet
-- Pakolaiset
-- Propaganda
-- Rasismi
-- Talous
-- Tasa-arvo
-- Yhdysvallat
-- Yhteiskunta
+- society/inequality
+- politics/far-right
+- place/usa
 redirect_from:
 - /posts/2018/2018-10-18-la-92-nayttaa-tulevaisuudelta
 - /id201810181043

@@ -5,16 +5,9 @@ description: 'McAfee''s claim that technology and capitalism will decouple growt
 lang: en
 license: Copyright
 tags:
-- Politics
-- Economy
-- Scarcities
-- Limits
-- Degrowth
-- Polycrisis
-- Sustainability
-- Technology
-- Decoupling
-- Reviews
+- format/book-review
+- economics/growth
+- environment
 redirect_from:
 - /posts/2019/2019-11-15-book-review-mcafee-more-from-less
 - /id201911151144

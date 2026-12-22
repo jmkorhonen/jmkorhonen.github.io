@@ -6,9 +6,8 @@ lang: en
 kind: note
 license: Copyright
 tags:
-- Design
-- Theory
-- Projects/PhD
+- technology/design
+- academia/phd
 redirect_from:
 - /notes/theory-design-as-problem-solving
 - /id202512231324

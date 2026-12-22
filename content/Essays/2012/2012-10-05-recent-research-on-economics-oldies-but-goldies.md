@@ -6,7 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2012/10/05/recent-research-on-economics-oldies-but-goldies/
 license: Copyright
 tags:
-- Ecomodernism
+- economics
+- technology/innovation
 redirect_from:
 - /posts/2012/2012-10-05-recent-research-on-economics-oldies-but-goldies
 - /id201210051131

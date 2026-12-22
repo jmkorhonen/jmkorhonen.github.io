@@ -6,10 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2017/12/22/bitcoinin-ja-lohkoketjubisneksen-tilanne-22-12-17/
 license: Copyright
 tags:
-- Tutkimusta
-- Bitcoin
-- Lohkoketju
-- Teknologia
+- technology/blockchain
+- economics
 redirect_from:
 - /posts/2017/2017-12-22-bitcoinin-ja-lohkoketjubisneksen-tilanne-22-12-17
 - /id201712221159

@@ -5,6 +5,9 @@ description: 'The 2017 edition of Climate Gamble: foreword by Sir David MacKay, 
 lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2017/03/24/2017-edition-of-climate-gamble/
 license: Copyright
+tags:
+- series/climate-gamble
+- academia/publications
 redirect_from:
 - /posts/2017/2017-03-24-2017-edition-of-climate-gamble
 - /id201703241053

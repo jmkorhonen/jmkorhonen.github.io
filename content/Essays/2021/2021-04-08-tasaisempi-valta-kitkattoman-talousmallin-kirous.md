@@ -6,14 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2021/04/08/tasaisempi-valta-kitkattoman-talousmallin-kirous/
 license: Copyright
 tags:
-- Kirjoja
-- Tutkimusta
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Ekonomismi
-- Historia
-- Talousajattelu
-- Tasaisempi valta
+- society/power
+- economics/critique
+- history
 redirect_from:
 - /posts/2021/2021-04-08-tasaisempi-valta-kitkattoman-talousmallin-kirous
 - /id202104081207

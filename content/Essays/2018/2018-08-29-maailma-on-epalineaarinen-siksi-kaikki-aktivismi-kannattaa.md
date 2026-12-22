@@ -6,14 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/08/29/maailma-on-epalineaarinen-siksi-kaikki-aktivismi-kannattaa/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Aktivismi
-- fasismi
-- Keskustelu
-- Kompleksisuus
-- Rasismi
-- Yhteiskunta
-- Ympäristö
+- climate/activism
+- technology/evolution
+- society
 redirect_from:
 - /posts/2018/2018-08-29-maailma-on-epalineaarinen-siksi-kaikki-aktivismi-kannattaa
 - /id201808291919

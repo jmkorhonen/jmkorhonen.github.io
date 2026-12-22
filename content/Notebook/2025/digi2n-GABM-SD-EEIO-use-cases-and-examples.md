@@ -5,12 +5,11 @@ lang: en
 kind: note
 license: Copyright
 tags:
-- Markets
-- Modelling/ABMs
-- Projects/DYNAMO/Digi2n
-- Modelling/SDs
-- Modelling/EEIOs
-- Economy
+- academia/dynamo
+- modelling/agent-based
+- modelling/system-dynamics
+- modelling/input-output
+- environment/resources
 redirect_from:
 - /notes/digi2n-GABM-SD-EEIO-use-cases-and-examples
 - /id202512121308

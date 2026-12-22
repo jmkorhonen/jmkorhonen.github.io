@@ -6,13 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2017/03/11/fukushiman-vuosipaiva-mita-japanissa-tapahtui-11-3-2011-kirjasta-musta-hevonen/
 license: Copyright
 tags:
-- Historiaa
-- Energia
-- Esseitä
-- Otteita kirjoituksistani
-- Tekniikan historiaa
-- Ydinvoima
-- Ympäristö
+- energy/nuclear
+- history
+- academia/publications
 redirect_from:
 - /posts/2017/2017-03-11-fukushiman-vuosipaiva-mita-japanissa-tapahtui-11-3-2011-kirjasta-musta-hevonen
 - /id201703111038

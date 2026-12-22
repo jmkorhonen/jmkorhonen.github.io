@@ -6,7 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2012/04/17/anarkistisen-kauppatieteilijan-manifesti-the-manifesto-of-an-anarchic-management-scholar/
 license: Copyright
 tags:
-- Wisdom of the Elders
+- series/wisdom-of-the-elders
+- academia
+- economics/capitalism
 redirect_from:
 - /posts/2012/2012-04-17-anarkistisen-kauppatieteilijan-manifesti-the-manifesto-of-an-anarchic-management
 - /id201204171208

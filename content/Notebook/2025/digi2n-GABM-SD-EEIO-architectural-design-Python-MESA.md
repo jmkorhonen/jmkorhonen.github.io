@@ -5,15 +5,10 @@ lang: en
 kind: note
 license: Copyright
 tags:
-- Tools
-- Projects/DYNAMO/Digi2n
-- Python
-- Modelling/ABMs
-- Markets
-- Economy
-- Environment
-- LLMs
-- AI
+- academia/dynamo
+- modelling/agent-based
+- technology/tools
+- modelling/input-output
 redirect_from:
 - /notes/digi2n-GABM-SD-EEIO-architectural-design-Python-MESA
 - /id202512121324

@@ -6,10 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2020/07/07/lisaa-ilmastotaloustieteen-vaikeuksista/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Ilmastonmuutos
-- Talousajattelu
-- Taloustiede
+- climate
+- economics/critique
 redirect_from:
 - /posts/2020/2020-07-07-lisaa-ilmastotaloustieteen-vaikeuksista
 - /id202007071242

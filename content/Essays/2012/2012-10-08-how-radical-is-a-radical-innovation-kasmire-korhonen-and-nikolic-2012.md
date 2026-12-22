@@ -6,19 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2012/10/08/how-radical-is-a-radical-innovation-kasmire-korhonen-and-nikolic-2012/
 license: Copyright
 tags:
-- Innovation
-- My publications
-- Simulations
-- ADDER
-- Agent-Based Models
-- Modelling
-- NetLogo
-- Radical innovation
-- Research
-- Self-organizing criticality
-- Technology
-- Technology evolution
-- Theory of Invention
+- academia/publications
+- technology/innovation
+- technology/evolution
+- modelling/agent-based
 redirect_from:
 - /posts/2012/2012-10-08-how-radical-is-a-radical-innovation-kasmire-korhonen-and-nikolic-2012
 - /id201210081443

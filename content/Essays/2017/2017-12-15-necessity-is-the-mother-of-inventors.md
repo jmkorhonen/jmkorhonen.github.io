@@ -5,10 +5,10 @@ description: Doctoral lecture questioning whether scarcity reliably produces inv
 lang: en
 license: Copyright
 tags:
-- Scarcities
-- Innovations
-- History of Technology
-- Creativity
+- technology/scarcity
+- technology/innovation
+- technology/history
+- format/talk
 redirect_from:
 - /posts/2017/2017-12-15-necessity-is-the-mother-of-inventors
 - /id201712151239

@@ -6,13 +6,10 @@ lang: fi
 original_url: https://jmkorhonen.fi/2013/04/16/kirja-arvostelu-x-3-ihmiskunnan-energiakriisi-valomerkki-suomi-oljyn-jalkeen/
 license: Copyright
 tags:
-- Kirja-arvosteluja
-- Öljy
-- Öljyhuippu
-- Energia
-- Ilmastonmuutos
-- Suomi
-- Ympäristö
+- format/book-review
+- energy/security
+- climate
+- place/finland
 redirect_from:
 - /posts/2013/2013-04-16-kirja-arvostelu-x-3-ihmiskunnan-energiakriisi-valomerkki-suomi-oljyn-jalkeen
 - /id201304162055

@@ -6,14 +6,10 @@ lang: fi
 original_url: https://jmkorhonen.fi/2022/09/01/suora-tuki-kuluttajille-on-paras-tapa-helpottaa-energiakriisia/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Energia
-- Kriisi
-- Politiikka
-- Sähkön hinta
-- Suomi
-- Ukrainan sota
-- Yhteiskunta
+- energy/power-systems
+- energy/security
+- society/welfare-state
+- place/finland
 redirect_from:
 - /posts/2022/2022-09-01-suora-tuki-kuluttajille-on-paras-tapa-helpottaa-energiakriisia
 - /id202209011032

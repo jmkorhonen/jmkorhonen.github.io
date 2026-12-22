@@ -6,14 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2017/07/05/mielipide-malmiesiintymia-ei-ole-pakko-luovuttaa-sijoittajille/
 license: Copyright
 tags:
-- Tutkimusta
-- Yhteiskunnallisia asioita
-- Kaivokset
-- Luonnonvarat
-- Outokumpu
-- Politiikka
-- Suomi
-- Valtionyhtiöt
+- environment/resources
+- place/finland
+- economics/capitalism
 redirect_from:
 - /posts/2017/2017-07-05-mielipide-malmiesiintymia-ei-ole-pakko-luovuttaa-sijoittajille
 - /id201707050901

@@ -5,6 +5,10 @@ description: Bitcoin mining needs cheap, steady power around the clock, so it se
 lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2018/05/25/bitcoin-is-not-a-good-fit-for-renewable-energy-heres-why/
 license: Copyright
+tags:
+- technology/blockchain
+- energy/renewables
+- energy/power-systems
 redirect_from:
 - /posts/2018/2018-05-25-bitcoin-is-not-a-good-fit-for-renewable-energy-heres-why
 - /id201805251128

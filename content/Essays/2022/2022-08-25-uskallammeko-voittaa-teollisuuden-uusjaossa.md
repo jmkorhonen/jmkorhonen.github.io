@@ -6,16 +6,10 @@ lang: fi
 original_url: https://jmkorhonen.fi/2022/08/25/uskallammeko-voittaa-teollisuuden-uusjaossa/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Aktivismi
-- Eero Mäkinen
-- Energia
-- Kestävyyssiirtymä
-- Kriisi
-- Outokumpu
-- Politiikka
-- Suomi
-- Yhteiskunta
+- energy
+- environment/resources
+- technology/innovation
+- place/finland
 redirect_from:
 - /posts/2022/2022-08-25-uskallammeko-voittaa-teollisuuden-uusjaossa
 - /id202208251141

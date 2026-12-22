@@ -6,14 +6,10 @@ lang: fi
 original_url: https://jmkorhonen.fi/2021/09/22/mita-yhteista-on-ihmisuhreilla-flunssarohdoilla-ja-tyollisyyspolitiikalla/
 license: Copyright
 tags:
-- Historiaa
-- Yhteiskunnallisia asioita
-- Ihmisuhrit
-- Korrelaatio
-- Suomi
-- Talousajattelu
-- Työllisyys
-- Uskonto
+- modelling/methods
+- economics/work
+- economics/critique
+- history
 redirect_from:
 - /posts/2021/2021-09-22-mita-yhteista-on-ihmisuhreilla-flunssarohdoilla-ja-tyollisyyspolitiikalla
 - /id202109221257

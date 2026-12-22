@@ -6,15 +6,11 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2017/02/22/hey-greenpeace-could-you-find-us-finns-a-warm-place-to-live-in/
 license: Copyright
 tags:
-- Finland Explainer
-- Nuclear energy & weapons
-- What they aren't telling you about nuclear power
-- Environment
-- Finland
-- Fukushima
-- Greenpeace
-- Propaganda
-- Radiation
+- series/finland-explainer
+- series/nuclear-myths
+- energy/nuclear
+- environment/movement
+- politics/propaganda
 redirect_from:
 - /posts/2017/2017-02-22-hey-greenpeace-could-you-find-us-finns-a-warm-place-to-live-in
 - /id201702221156

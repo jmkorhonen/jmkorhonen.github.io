@@ -6,11 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2019/10/03/jos-vaikka-haluaisimme-pelastaa-maailman/
 license: Copyright
 tags:
-- Tutkimusta
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Ilmastonmuutos
-- Plan B
+- series/plan-b
+- climate/policy
+- energy/transition
 redirect_from:
 - /posts/2019/2019-10-03-jos-vaikka-haluaisimme-pelastaa-maailman
 - /id201910032018

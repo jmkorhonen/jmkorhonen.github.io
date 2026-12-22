@@ -6,12 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2021/09/24/puheeni-ilmastolakossa-turussa-24-9-2021/
 license: Copyright
 tags:
-- Historiaa
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Aktivismi
-- Ilmastolakko
-- Orjuus
+- climate/activism
+- history
 redirect_from:
 - /posts/2021/2021-09-24-puheeni-ilmastolakossa-turussa-24-9-2021
 - /id202109241333

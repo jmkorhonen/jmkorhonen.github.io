@@ -4,6 +4,10 @@ date: '2025-12-15'
 lang: en
 kind: note
 license: Copyright
+tags:
+- academia/dynamo
+- modelling/agent-based
+- modelling/system-dynamics
 redirect_from:
 - /notes/digi2n-GABM-MVP-demo-structure-2025-12-15
 - /id202512151506

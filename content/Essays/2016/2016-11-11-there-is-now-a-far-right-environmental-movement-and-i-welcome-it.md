@@ -6,12 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2016/11/11/there-is-now-a-far-right-environmental-movement-and-i-welcome-it/
 license: Copyright
 tags:
-- Ecomodernism
-- Economy and the Environment
-- Environment
-- France
-- Nuclear
-- Politics
+- politics/far-right
+- environment/movement
+- energy/nuclear
+- place/france
 redirect_from:
 - /posts/2016/2016-11-11-there-is-now-a-far-right-environmental-movement-and-i-welcome-it
 - /id201611111158

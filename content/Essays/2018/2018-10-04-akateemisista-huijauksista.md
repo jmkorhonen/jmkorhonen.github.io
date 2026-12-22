@@ -6,14 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/10/04/akateemisista-huijauksista/
 license: Copyright
 tags:
-- Tutkimusta
-- Yhteiskunnallisia asioita
-- Akateeminen julkaiseminen
-- Ihmistieteet
-- Taloustiede
-- Tiede
-- Tutkimusmenetelmät
-- Vertaisarviointi
+- academia
+- modelling/methods
 redirect_from:
 - /posts/2018/2018-10-04-akateemisista-huijauksista
 - /id201810041041

@@ -3,6 +3,10 @@ title: My Ph.D. project (2010-2017)
 date: '2025-11-17'
 description: 'My 2017 Ph.D. at Aalto University School of Economics: necessity, energy shortage and the development of copper smelting furnaces, 1900-1980.'
 license: Copyright
+tags:
+- academia/phd
+- technology/history
+- technology/scarcity
 redirect_from:
 - /projects/phd
 - /id202511171152

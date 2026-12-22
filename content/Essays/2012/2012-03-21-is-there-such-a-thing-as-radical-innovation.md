@@ -6,17 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2012/03/21/is-there-such-a-thing-as-radical-innovation/
 license: Copyright
 tags:
-- Innovation
-- Design
-- Emergence
-- Experiments
-- Ideas
-- Incremental innovation
-- inventions
-- Radical innovation
-- Self-organizing criticality
-- Technology, evolution of
-- Theory of Invention
+- technology/innovation
+- technology/evolution
 redirect_from:
 - /posts/2012/2012-03-21-is-there-such-a-thing-as-radical-innovation
 - /id201203211949

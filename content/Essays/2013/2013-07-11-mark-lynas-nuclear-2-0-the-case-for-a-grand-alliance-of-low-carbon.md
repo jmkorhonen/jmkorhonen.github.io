@@ -6,13 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2013/07/11/mark-lynas-nuclear-2-0-the-case-for-a-grand-alliance-of-low-carbon/
 license: Copyright
 tags:
-- Ecomodernism
-- Nuclear energy & weapons
-- Book review
-- Economy and the Environment
-- Energy
-- Environment
-- Nuclear
+- format/book-review
+- energy/nuclear
+- environment/ecomodernism
+- energy/transition
 redirect_from:
 - /posts/2013/2013-07-11-mark-lynas-nuclear-2-0-the-case-for-a-grand-alliance-of-low-carbon
 - /id201307111709

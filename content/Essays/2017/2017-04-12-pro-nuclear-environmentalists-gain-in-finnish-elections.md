@@ -6,11 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2017/04/12/pro-nuclear-environmentalists-gain-in-finnish-elections/
 license: Copyright
 tags:
-- Ecomodernism
-- Finland Explainer
-- Nuclear energy & weapons
-- Finland
-- Politics
+- series/finland-explainer
+- energy/nuclear
+- environment/movement
+- place/finland
 redirect_from:
 - /posts/2017/2017-04-12-pro-nuclear-environmentalists-gain-in-finnish-elections
 - /id201704121453

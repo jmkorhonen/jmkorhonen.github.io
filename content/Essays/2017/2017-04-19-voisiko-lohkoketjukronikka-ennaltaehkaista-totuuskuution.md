@@ -6,12 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2017/04/19/voisiko-lohkoketjukronikka-ennaltaehkaista-totuuskuution/
 license: Copyright
 tags:
-- Tutkimusta
-- Arkistointi
-- Kronikka
-- Lohkoketju
-- Suomi
-- Valeuutiset
+- technology/blockchain
+- politics/propaganda
 redirect_from:
 - /posts/2017/2017-04-19-voisiko-lohkoketjukronikka-ennaltaehkaista-totuuskuution
 - /id201704191639

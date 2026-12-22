@@ -6,10 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2011/04/27/descriptive-theories-of-change/
 license: Copyright
 tags:
-- Notebooks
-- Change
-- Complex systems
-- Notes
+- technology/evolution
+- philosophy
 redirect_from:
 - /posts/2011/2011-04-27-descriptive-theories-of-change
 - /id201104271816

@@ -6,15 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/08/28/edistys-etenee-puhuvista-paista-huolimatta/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Aino Pennanen
-- Etiikka
-- Historia
-- Pakkopalautukset
-- Pakolaiset
-- Politiikka
-- Suomi
-- Yhteiskunta
+- philosophy
+- history
+- society/migration
 redirect_from:
 - /posts/2018/2018-08-28-edistys-etenee-puhuvista-paista-huolimatta
 - /id201808280954

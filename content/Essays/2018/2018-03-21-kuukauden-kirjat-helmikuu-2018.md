@@ -6,8 +6,7 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/03/21/kuukauden-kirjat-helmikuu-2018/
 license: Copyright
 tags:
-- Kirja-arvosteluja
-- Kuukauden kirjat
+- format/book-review
 redirect_from:
 - /posts/2018/2018-03-21-kuukauden-kirjat-helmikuu-2018
 - /id201803211410

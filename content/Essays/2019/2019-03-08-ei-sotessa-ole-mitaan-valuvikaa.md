@@ -6,10 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2019/03/08/ei-sotessa-ole-mitaan-valuvikaa/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Fiktio
-- Sote
-- Suomi
+- society/welfare-state
+- place/finland
+- format/humour
 redirect_from:
 - /posts/2019/2019-03-08-ei-sotessa-ole-mitaan-valuvikaa
 - /id201903081603

@@ -6,13 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2020/11/02/onko-vastaamo-vielakaan-turvallinen/
 license: Copyright
 tags:
-- Sekalaista
-- Yhteiskunnallisia asioita
-- Suomi
-- Teknologia
-- Teknologian kesyttäminen
-- Tietoturva
-- Vastaamo
+- security
+- technology
+- place/finland
 redirect_from:
 - /posts/2020/2020-11-02-onko-vastaamo-vielakaan-turvallinen
 - /id202011021451

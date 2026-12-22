@@ -6,17 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2015/12/04/the-gamble-gamblers-wont-take/
 license: Copyright
 tags:
-- Ecomodernism
-- Nuclear energy & weapons
-- What they aren't telling you about nuclear power
-- Climate change
-- COP21
-- Nuclear
-- Pandora's Promise
-- Paris
-- Renewables
-- Robert Stone
-- WISE
+- series/climate-gamble
+- energy/nuclear
+- energy/renewables
+- climate/policy
 redirect_from:
 - /posts/2015/2015-12-04-the-gamble-gamblers-wont-take
 - /id201512041039

@@ -6,13 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2020/02/03/vastine-petteri-taalakselle-ilman-aktivismia-ei-ole-muutosta-ja-kestavyyskriisi-on-ilmastokriisia-laajempi-ilmio/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Aktivismi
-- Biodiversiteetti
-- Ilmastolakko
-- Ilmastonmuutos
-- Takaisinkytkennät
+- climate/activism
+- environment/nature
 redirect_from:
 - /posts/2020/2020-02-03-vastine-petteri-taalakselle-ilman-aktivismia-ei-ole-muutosta-ja-kestavyyskriisi-
 - /id202002031345

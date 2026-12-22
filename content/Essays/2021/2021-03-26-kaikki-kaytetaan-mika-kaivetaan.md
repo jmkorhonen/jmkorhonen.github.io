@@ -6,12 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2021/03/26/kaikki-kaytetaan-mika-kaivetaan/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Jevonsin paradoksi
-- Kaivokset
-- Kestävä sivilisaatio
-- Suomi
+- environment/resources
+- economics/growth
+- future/collapse
 redirect_from:
 - /posts/2021/2021-03-26-kaikki-kaytetaan-mika-kaivetaan
 - /id202103261358

@@ -6,12 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/02/23/mita-bitcoineihin-sijoittavan-kannattaa-tietaa/
 license: Copyright
 tags:
-- Tutkimusta
-- Yhteiskunnallisia asioita
-- Bitcoin
-- Keskustelu
-- Lohkoketju
-- Talous
+- technology/blockchain
+- economics
 redirect_from:
 - /posts/2018/2018-02-23-mita-bitcoineihin-sijoittavan-kannattaa-tietaa
 - /id201802231420

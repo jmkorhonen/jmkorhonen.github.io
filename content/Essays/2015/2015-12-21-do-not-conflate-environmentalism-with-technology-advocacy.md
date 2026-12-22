@@ -6,9 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2015/12/21/do-not-conflate-environmentalism-with-technology-advocacy/
 license: Copyright
 tags:
-- Ecomodernism
-- Environmentalism
-- Nuclear
+- environment/ecomodernism
+- environment/movement
+- series/climate-gamble
+- energy/nuclear
 redirect_from:
 - /posts/2015/2015-12-21-do-not-conflate-environmentalism-with-technology-advocacy
 - /id201512211236

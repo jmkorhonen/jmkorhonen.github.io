@@ -6,12 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2012/10/26/electricity-generation-statistics-this-time-with-five-countries/
 license: Copyright
 tags:
-- Ecomodernism
-- Infographics
-- Nuclear energy & weapons
-- Economy and the Environment
-- Energy
-- Statistics
+- series/graphic-of-the-week
+- energy/nuclear
+- energy/renewables
+- modelling/methods
 redirect_from:
 - /posts/2012/2012-10-26-electricity-generation-statistics-this-time-with-five-countries
 - /id201210261416

@@ -6,17 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/04/14/tekoaly-tietaa-pian-tarkasti-miten-sinuun-vaikutetaan/
 license: Copyright
 tags:
-- Muualla julkaistuja
-- Yhteiskunnallisia asioita
-- Epäreiluus
-- Eriarvoisuus
-- Facebook
-- Helsingin Sanomat
-- Keskustelu
-- Mielipide
-- Politiikka
-- Propaganda
-- Tekoäly
+- technology/ai
+- politics/propaganda
+- academia/publications
 redirect_from:
 - /posts/2018/2018-04-14-tekoaly-tietaa-pian-tarkasti-miten-sinuun-vaikutetaan
 - /id201804141246

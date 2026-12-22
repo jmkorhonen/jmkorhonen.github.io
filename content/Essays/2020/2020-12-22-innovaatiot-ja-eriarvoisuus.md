@@ -6,9 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2020/12/22/innovaatiot-ja-eriarvoisuus/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Eriarvoisuus
-- Innovaatiot
+- society/inequality
+- technology/innovation
 redirect_from:
 - /posts/2020/2020-12-22-innovaatiot-ja-eriarvoisuus
 - /id202012221959

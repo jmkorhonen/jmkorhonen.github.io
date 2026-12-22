@@ -6,13 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/03/16/miten-niukkuudet-tekivat-minusta-talousteoriaskeptikon/
 license: Copyright
 tags:
-- Tutkimusta
-- Yhteiskunnallisia asioita
-- Kupari
-- Politiikka
-- Talous
-- Talousajattelu
-- Yhteiskunta
+- economics/critique
+- technology/scarcity
+- academia
 redirect_from:
 - /posts/2018/2018-03-16-miten-niukkuudet-tekivat-minusta-talousteoriaskeptikon
 - /id201803161214

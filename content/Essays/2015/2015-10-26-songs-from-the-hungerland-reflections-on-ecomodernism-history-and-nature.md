@@ -6,14 +6,11 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2015/10/26/songs-from-the-hungerland-reflections-on-ecomodernism-history-and-nature/
 license: Copyright
 tags:
-- Ecomodernism
-- Economy and the Environment
-- Energy
-- Finland Explainer
-- History of technology
-- Environment
-- Essays
-- Finland
+- series/finland-explainer
+- environment/ecomodernism
+- environment/nature
+- technology/history
+- place/finland
 redirect_from:
 - /posts/2015/2015-10-26-songs-from-the-hungerland-reflections-on-ecomodernism-history-and-nature
 - /id201510261644

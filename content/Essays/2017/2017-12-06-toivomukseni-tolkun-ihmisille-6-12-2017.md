@@ -6,11 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2017/12/06/toivomukseni-tolkun-ihmisille-6-12-2017/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Natsit
-- Politiikka
-- Suomi
-- Yhteiskunta
+- politics/far-right
+- place/finland
 redirect_from:
 - /posts/2017/2017-12-06-toivomukseni-tolkun-ihmisille-6-12-2017
 - /id201712061351

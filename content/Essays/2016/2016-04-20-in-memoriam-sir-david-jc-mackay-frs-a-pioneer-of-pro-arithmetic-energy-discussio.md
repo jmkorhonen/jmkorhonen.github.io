@@ -6,7 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2016/04/20/in-memoriam-sir-david-jc-mackay-frs-a-pioneer-of-pro-arithmetic-energy-discussion/
 license: Copyright
 tags:
-- Ecomodernism
+- series/climate-gamble
+- energy
 redirect_from:
 - /posts/2016/2016-04-20-in-memoriam-sir-david-jc-mackay-frs-a-pioneer-of-pro-arithmetic-energy-discussio
 - /id201604201207

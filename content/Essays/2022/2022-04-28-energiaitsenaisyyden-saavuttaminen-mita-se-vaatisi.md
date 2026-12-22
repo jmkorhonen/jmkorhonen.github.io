@@ -6,13 +6,10 @@ lang: fi
 original_url: https://jmkorhonen.fi/2022/04/28/energiaitsenaisyyden-saavuttaminen-mita-se-vaatisi/
 license: Copyright
 tags:
-- Energia
-- Energiaitsenäisyys
-- Energiaomavaraisuuslaina
-- Ilmastonmuutos
-- Plan B
-- Suomi
-- Ympäristö
+- energy/security
+- energy/transition
+- place/finland
+- series/plan-b
 redirect_from:
 - /posts/2022/2022-04-28-energiaitsenaisyyden-saavuttaminen-mita-se-vaatisi
 - /id202204281649

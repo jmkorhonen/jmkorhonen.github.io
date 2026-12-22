@@ -6,14 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2016/10/12/the-problem-is-islands-is-what-we-have-now-some-thoughts-on-steward-brands-essay-rethinking-extinction/
 license: Copyright
 tags:
-- Ecomodernism
-- Conservationism
-- Ecosystems
-- Environment
-- Extinctions
-- Habitat fragmentation
-- Ilkka Hanski
-- Steward Brand
+- environment/ecomodernism
+- environment/nature
 redirect_from:
 - /posts/2016/2016-10-12-the-problem-is-islands-is-what-we-have-now-some-thoughts-on-steward-brands-essay
 - /id201610121505

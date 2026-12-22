@@ -6,8 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2015/05/25/first-blog-post/
 license: Copyright
 tags:
-- Kirjoituksia kirjoittamisesta
-- UKK
+- academia
+- technology/history
+- environment
 redirect_from:
 - /posts/2015/2015-05-25-first-blog-post
 - /id201505251139

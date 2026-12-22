@@ -6,14 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2018/02/26/pragmatic-inclusive-energy-discussion-works/
 license: Copyright
 tags:
-- Ecomodernism
-- Energy
-- Nuclear energy & weapons
-- Climate change
-- Finland
-- Nuclear
-- Renewables
-- Rhetoric
+- energy/nuclear
+- place/finland
+- politics/propaganda
 redirect_from:
 - /posts/2018/2018-02-26-pragmatic-inclusive-energy-discussion-works
 - /id201802261415

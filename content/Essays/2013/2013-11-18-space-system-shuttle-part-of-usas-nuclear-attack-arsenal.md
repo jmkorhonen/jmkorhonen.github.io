@@ -5,11 +5,10 @@ description: The Shuttle's unrealistic launch schedule puzzled Soviet analysts, 
 lang: en
 license: Copyright
 tags:
-- History of Technology
-- Space
-- Technology
-- War - Cold War
-- Nuclear Weapons
+- technology/history
+- future/space
+- security/war
+- security/nuclear-weapons
 redirect_from:
 - /posts/2013/2013-11-18-space-system-shuttle-part-of-usas-nuclear-attack-arsenal
 - /id201311181749

@@ -6,13 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2020/03/05/sivistys-ei-ole-saavutuksia-vaan-parempaan-pyrkimista/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- EU
-- Ihmisoikeudet
-- Oikeudenmukaisuus
-- Oikeus
-- Sivilisaatio
-- Sivistys
+- philosophy
+- society/migration
+- place/europe
 redirect_from:
 - /posts/2020/2020-03-05-sivistys-ei-ole-saavutuksia-vaan-parempaan-pyrkimista
 - /id202003051654

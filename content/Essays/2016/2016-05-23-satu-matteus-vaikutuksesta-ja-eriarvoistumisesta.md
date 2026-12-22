@@ -6,12 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2016/05/23/satu-matteus-vaikutuksesta-ja-eriarvoistumisesta/
 license: Copyright
 tags:
-- Muualla julkaistuja
-- Yhteiskunnallisia asioita
-- Eriarvoisuus
-- Politiikka
-- Suomi
-- Yhteiskunta
+- society/inequality
+- place/finland
+- academia/publications
 redirect_from:
 - /posts/2016/2016-05-23-satu-matteus-vaikutuksesta-ja-eriarvoistumisesta
 - /id201605231524

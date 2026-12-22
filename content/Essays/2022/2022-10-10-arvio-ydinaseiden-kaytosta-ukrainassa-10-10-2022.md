@@ -6,15 +6,11 @@ lang: fi
 original_url: https://jmkorhonen.fi/2022/10/10/arvio-ydinaseiden-kaytosta-ukrainassa-10-10-2022/
 license: Copyright
 tags:
-- Tilannekatsauksia
-- Yhteiskunnallisia asioita
-- Kylmä sota
-- NATO
-- Strategia
-- Ukrainan sota
-- Venäjä
-- Ydinaseet
-- Yhdysvallat
+- security/nuclear-weapons
+- security/war
+- place/russia
+- place/ukraine
+- format/situation-report
 redirect_from:
 - /posts/2022/2022-10-10-arvio-ydinaseiden-kaytosta-ukrainassa-10-10-2022
 - /id202210101059

@@ -6,11 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/05/02/omien-merkkien-ja-tunnuksien-kaytosta/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Keskustelu
-- Saamelaiset
-- Solidaarisuus
-- Yhteiskunta
+- society
+- philosophy
 redirect_from:
 - /posts/2018/2018-05-02-omien-merkkien-ja-tunnuksien-kaytosta
 - /id201805021126

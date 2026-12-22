@@ -6,9 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2017/05/05/a-strong-ai-might-be-impossible-otherwise-wed-seen-one-by-now/
 license: Copyright
 tags:
-- SETI, Aliens & Space
-- Artificial Intelligence
-- Fermi Paradox
+- future/space
+- technology/ai
 redirect_from:
 - /posts/2017/2017-05-05-a-strong-ai-might-be-impossible-otherwise-wed-seen-one-by-now
 - /id201705051338

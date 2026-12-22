@@ -4,11 +4,10 @@ date: '2025-11-03'
 description: Work-in-progress LLM summaries of agent-based and circular economy modelling papers for the DYNAMO literature review, in a standardised ODD 2020 format.
 license: CC-BY-SA
 tags:
-- LLMs
-- AI
-- Projects/DYNAMO
-- Modelling/ABMs
-- Reviews
+- academia/dynamo
+- modelling/agent-based
+- technology/ai
+- environment/resources
 redirect_from:
 - /projects/DYNAMO/DYNAMO-literature-review-LLM-summaries-2025-11-03
 source: _pages/projects/DYNAMO/DYNAMO-literature-review-LLM-summaries-2025-11-03.md

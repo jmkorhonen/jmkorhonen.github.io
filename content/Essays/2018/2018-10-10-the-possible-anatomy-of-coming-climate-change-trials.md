@@ -6,11 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2018/10/10/the-possible-anatomy-of-coming-climate-change-trials/
 license: Copyright
 tags:
-- Economy and the Environment
-- Politics
-- Climate change
-- Climate policy
-- Ecocide
+- climate/policy
+- environment/nature
+- politics
 redirect_from:
 - /posts/2018/2018-10-10-the-possible-anatomy-of-coming-climate-change-trials
 - /id201810101238

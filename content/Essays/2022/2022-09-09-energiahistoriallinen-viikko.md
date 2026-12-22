@@ -6,16 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2022/09/09/energiahistoriallinen-viikko/
 license: Copyright
 tags:
-- Plan B
-- Yhteiskunnallisia asioita
-- Aurinkoenergia
-- Energia
-- Ilmastonmuutos
-- Suomi
-- Talous
-- Tuulivoima
-- Ukrainan sota
-- Yhteiskunta
+- energy/renewables
+- energy/transition
+- series/plan-b
 redirect_from:
 - /posts/2022/2022-09-09-energiahistoriallinen-viikko
 - /id202209091551

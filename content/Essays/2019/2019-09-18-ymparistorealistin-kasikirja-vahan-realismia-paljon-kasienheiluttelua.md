@@ -6,12 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2019/09/18/ymparistorealistin-kasikirja-vahan-realismia-paljon-kasienheiluttelua/
 license: Copyright
 tags:
-- Kirja-arvosteluja
-- Tutkimusta
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Perussuomalaiset
-- Ympäristö
+- format/book-review
+- environment
+- politics/far-right
 redirect_from:
 - /posts/2019/2019-09-18-ymparistorealistin-kasikirja-vahan-realismia-paljon-kasienheiluttelua
 - /id201909181530

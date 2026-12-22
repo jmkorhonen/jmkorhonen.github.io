@@ -6,14 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2013/02/05/mad-with-aliens-interstellar-deterrence-and-its-implications/
 license: Copyright
 tags:
-- My publications
-- SETI, Aliens & Space
-- Aliens
-- Deterrence
-- ETIs
-- Interstellar War
-- METI
-- SETI
+- future/space
+- security/defence
+- academia/publications
 redirect_from:
 - /posts/2013/2013-02-05-mad-with-aliens-interstellar-deterrence-and-its-implications
 - /id201302051251

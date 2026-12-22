@@ -6,27 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2015/01/19/graphic-of-the-week-how-fast-has-low-carbon-energy-been-built/
 license: Copyright
 tags:
-- Economy and the Environment
-- Energy
-- Infographics
-- Nuclear energy & weapons
-- What they aren't telling you about nuclear power
-- Belgium
-- Denmark
-- Finland
-- France
-- Germany
-- Graphic of the week
-- Italy
-- Nuclear
-- Olkiluoto 3
-- Renewables
-- Solar
-- Spain
-- Sweden
-- Switzerland
-- UAE
-- Wind
+- series/graphic-of-the-week
+- energy/transition
+- energy/nuclear
+- series/nuclear-myths
 redirect_from:
 - /posts/2015/2015-01-19-graphic-of-the-week-how-fast-has-low-carbon-energy-been-built
 - /id201501191540

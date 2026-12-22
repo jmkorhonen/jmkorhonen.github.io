@@ -6,14 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/01/26/kohti-luksusavaruuskommunismia-ja-sananen-utopioiden-tarpeellisuudesta/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Aktivismi
-- Ilmastonmuutos
-- Luksusavaruuskommunismi
-- Politiikka
-- Talous
-- Työttömyys
-- Yhteiskunta
+- economics/post-scarcity
+- politics
 redirect_from:
 - /posts/2018/2018-01-26-kohti-luksusavaruuskommunismia-ja-sananen-utopioiden-tarpeellisuudesta
 - /id201801261256

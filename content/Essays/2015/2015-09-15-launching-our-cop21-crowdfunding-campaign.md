@@ -5,6 +5,9 @@ description: A short note announcing the crowdfunding campaign for distributing 
 lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2015/09/15/launching-our-cop21-crowdfunding-campaign/
 license: Copyright
+tags:
+- series/climate-gamble
+- climate/policy
 redirect_from:
 - /posts/2015/2015-09-15-launching-our-cop21-crowdfunding-campaign
 - /id201509151537

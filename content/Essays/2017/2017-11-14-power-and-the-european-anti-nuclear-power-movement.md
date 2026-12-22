@@ -6,16 +6,11 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2017/11/14/power-and-the-european-anti-nuclear-power-movement/
 license: Copyright
 tags:
-- Ecomodernism
-- Energy
-- History of technology
-- Nuclear energy & weapons
-- Politics
-- Europe
-- Germany
-- Nuclear
-- Power
-- Sociology
+- energy/nuclear
+- environment/movement
+- society/power
+- place/europe
+- place/germany
 redirect_from:
 - /posts/2017/2017-11-14-power-and-the-european-anti-nuclear-power-movement
 - /id201711140923

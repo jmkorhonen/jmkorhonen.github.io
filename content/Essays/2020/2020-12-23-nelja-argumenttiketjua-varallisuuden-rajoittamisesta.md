@@ -6,13 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2020/12/23/nelja-argumenttiketjua-varallisuuden-rajoittamisesta/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Eriarvoisuus
-- Kapitalismi
-- Luonnonvarat
-- Politiikka
-- Ympäristö
+- society/inequality
+- environment/resources
+- economics/capitalism
 redirect_from:
 - /posts/2020/2020-12-23-nelja-argumenttiketjua-varallisuuden-rajoittamisesta
 - /id202012231049

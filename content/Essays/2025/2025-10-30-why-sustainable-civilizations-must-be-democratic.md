@@ -5,17 +5,11 @@ description: Argues that finite biosphere and growing technological power requir
 lang: en
 license: Copyright
 tags:
-- Democracy
-- Sustainability
-- Future
-- Politics
-- Power
-- Inequality
-- Economics
-- Environment
-- Polycrisis
-- Philosophy
-- Articles
+- politics/democracy
+- society/power
+- future/collapse
+- society/inequality
+- philosophy
 redirect_from:
 - /posts/2025/2025-10-30-why-sustainable-civilizations-must-be-democratic
 - /id202510301446

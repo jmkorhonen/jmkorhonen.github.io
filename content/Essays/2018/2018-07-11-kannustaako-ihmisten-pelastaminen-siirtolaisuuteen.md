@@ -6,16 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/07/11/kannustaako-ihmisten-pelastaminen-siirtolaisuuteen/
 license: Copyright
 tags:
-- Tutkimusta
-- Yhteiskunnallisia asioita
-- Etiikka
-- EU
-- Politiikka
-- Propaganda
-- Siirtolaisuus
-- Tutkimusmenetelmät
-- Välimeri
-- Yhteiskunta
+- society/migration
+- modelling/methods
+- politics/propaganda
 redirect_from:
 - /posts/2018/2018-07-11-kannustaako-ihmisten-pelastaminen-siirtolaisuuteen
 - /id201807111324

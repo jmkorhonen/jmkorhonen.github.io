@@ -5,8 +5,8 @@ description: Prompted by the Nature modelling manifesto, the author wants a cour
 lang: en
 license: Copyright
 tags:
-- Modelling
-- Philosophy
+- modelling
+- philosophy
 redirect_from:
 - /posts/2020/2020-06-29-a-very-short-and-fairly-understandable-introduction-to-models
 - /id202006291427

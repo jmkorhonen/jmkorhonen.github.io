@@ -6,12 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2019/01/07/unohda-uusiutuvat-puhu-paastoista/
 license: Copyright
 tags:
-- Historiaa
-- Tutkimusta
-- Ympäristöajatuksia
-- Energia
-- Tekniikan historiaa
-- Ympäristö
+- energy/renewables
+- energy/transition
+- climate/policy
 redirect_from:
 - /posts/2019/2019-01-07-unohda-uusiutuvat-puhu-paastoista
 - /id201901070030

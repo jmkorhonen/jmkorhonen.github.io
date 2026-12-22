@@ -6,10 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2020/04/01/lehdistotiedote-ventilator-crowd-finland-joukkoistaa-hatavarahengityskoneen-rakentamisen/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Koronavirus
-- Terveydenhoito
-- Yhteiskunta
+- technology/design
+- place/finland
+- technology/innovation
 redirect_from:
 - /posts/2020/2020-04-01-lehdistotiedote-ventilator-crowd-finland-joukkoistaa-hatavarahengityskoneen-rake
 - /id202004011107

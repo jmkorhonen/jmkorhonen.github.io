@@ -6,13 +6,8 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2012/08/09/would-ets-want-to-kill-us/
 license: Copyright
 tags:
-- Notebooks
-- SETI, Aliens & Space
-- Deterrence
-- Research
-- SciFi
-- SETI
-- Space travel
+- future/space
+- security/defence
 redirect_from:
 - /posts/2012/2012-08-09-would-ets-want-to-kill-us
 - /id201208091318

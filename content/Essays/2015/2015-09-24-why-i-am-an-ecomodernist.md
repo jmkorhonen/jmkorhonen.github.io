@@ -6,9 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2015/09/24/why-i-am-an-ecomodernist/
 license: Copyright
 tags:
-- Ecomodernism
-- Energy
-- Opinion
+- environment/ecomodernism
+- environment/movement
+- energy/nuclear
 redirect_from:
 - /posts/2015/2015-09-24-why-i-am-an-ecomodernist
 - /id201509241645

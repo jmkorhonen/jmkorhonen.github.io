@@ -5,10 +5,10 @@ description: Review of Siep Stuurman's The Invention of Humanity, which traces h
 lang: en
 license: Copyright
 tags:
-- Reviews
-- Inequality
-- History
-- Philosophy
+- format/book-review
+- society/inequality
+- history
+- philosophy
 redirect_from:
 - /posts/2022/2022-06-15-book-review-the-invention-of-humanity-stuurman-2017
 - /id202206151308

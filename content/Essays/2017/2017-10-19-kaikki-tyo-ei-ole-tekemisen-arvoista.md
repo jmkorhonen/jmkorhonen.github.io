@@ -6,12 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2017/10/19/kaikki-tyo-ei-ole-tekemisen-arvoista/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Kirjanpito
-- Politiikka
-- Työttömyys
-- Ympäristö
+- economics/work
+- environment
+- place/finland
 redirect_from:
 - /posts/2017/2017-10-19-kaikki-tyo-ei-ole-tekemisen-arvoista
 - /id201710191046

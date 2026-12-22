@@ -6,12 +6,10 @@ lang: fi
 original_url: https://jmkorhonen.fi/2022/05/05/suomettuminen-2-0-tuli-taloon/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Äärioikeisto
-- Politiikka
-- Suomettuminen 2.0
-- Suomi
-- Yhteiskunta
+- politics/propaganda
+- security/defence
+- place/finland
+- place/russia
 redirect_from:
 - /posts/2022/2022-05-05-suomettuminen-2-0-tuli-taloon
 - /id202205050954

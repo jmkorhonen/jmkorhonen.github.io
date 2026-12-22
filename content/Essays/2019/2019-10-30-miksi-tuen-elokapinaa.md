@@ -6,13 +6,8 @@ lang: fi
 original_url: https://jmkorhonen.fi/2019/10/30/miksi-tuen-elokapinaa/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Aktivismi
-- Elokapina
-- Ilmastolakko
-- Ilmastonmuutos
-- Ympäristö
+- climate/activism
+- climate/policy
 redirect_from:
 - /posts/2019/2019-10-30-miksi-tuen-elokapinaa
 - /id201910301146

@@ -6,14 +6,9 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2016/11/10/the-bubble-of-traditional-environmentalism-has-burst-long-live-pragmatic-environmentalism/
 license: Copyright
 tags:
-- Ecomodernism
-- Economy and the Environment
-- Energy
-- Environment
-- Nuclear
-- Politics
-- Pragmatism
-- Renewables
+- environment/ecomodernism
+- environment/movement
+- energy/nuclear
 redirect_from:
 - /posts/2016/2016-11-10-the-bubble-of-traditional-environmentalism-has-burst-long-live-pragmatic-environ
 - /id201611101642

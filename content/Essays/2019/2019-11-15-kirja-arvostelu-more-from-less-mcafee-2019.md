@@ -6,11 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2019/11/15/kirja-arvostelu-more-from-less-mcafee-2019/
 license: Copyright
 tags:
-- Kirja-arvosteluja
-- Arvostelu
-- Irtikytkentä
-- talouskasvu
-- Ympäristö
+- format/book-review
+- economics/growth
+- environment
 redirect_from:
 - /posts/2019/2019-11-15-kirja-arvostelu-more-from-less-mcafee-2019
 - /id201911151118

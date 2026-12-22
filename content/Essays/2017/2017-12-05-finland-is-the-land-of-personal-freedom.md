@@ -5,14 +5,9 @@ description: On Finland's centennial the author argues that universal free educa
 lang: en
 license: Copyright
 tags:
-- Finland
-- Politics
-- Welfare State
-- Inequality
-- Freedom
-- Philosophy
-- History
-- Politics - Social Democracy
+- place/finland
+- society/welfare-state
+- politics/democracy
 redirect_from:
 - /posts/2017/2017-12-05-finland-is-the-land-of-personal-freedom
 - /id201712051457

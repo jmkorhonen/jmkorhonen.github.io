@@ -6,8 +6,7 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/02/06/kuukauden-kirjat-tammikuu-2018/
 license: Copyright
 tags:
-- Kirja-arvosteluja
-- Kuukauden kirjat
+- format/book-review
 redirect_from:
 - /posts/2018/2018-02-06-kuukauden-kirjat-tammikuu-2018
 - /id201802061046

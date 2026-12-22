@@ -6,11 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2017/03/29/kirja-arvostelu-energian-aika/
 license: Copyright
 tags:
-- Kirja-arvosteluja
-- Energia
-- Ilmastonmuutos
-- Talous
-- Ympäristö
+- format/book-review
+- energy
+- economics
 redirect_from:
 - /posts/2017/2017-03-29-kirja-arvostelu-energian-aika
 - /id201703290900

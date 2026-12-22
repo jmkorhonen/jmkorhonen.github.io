@@ -6,17 +6,10 @@ lang: en
 original_url: https://jmkorhonen.wpcomstaging.com/2025/11/28/learning-to-live-with-weakly-godlike-tools/
 license: Copyright
 tags:
-- Economy and the Environment
-- Politics
-- Scarcities and constraints
-- Climate change
-- Democracy
-- Environment
-- Freedom
-- Oligarchies
-- Power
-- Social Democracy
-- Technology
+- society/power
+- technology/scarcity
+- politics/democracy
+- environment
 redirect_from:
 - /posts/2025/2025-11-28-learning-to-live-with-weakly-godlike-tools
 - /id202511280921

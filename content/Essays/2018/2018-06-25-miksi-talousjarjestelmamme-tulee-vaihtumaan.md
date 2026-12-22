@@ -6,20 +6,9 @@ lang: fi
 original_url: https://jmkorhonen.fi/2018/06/25/miksi-talousjarjestelmamme-tulee-vaihtumaan/
 license: Copyright
 tags:
-- Yhteiskunnallisia asioita
-- Ympäristöajatuksia
-- Energia
-- Ilmastonmuutos
-- Luonnonsuojelu
-- Oikeudenmukaisuus
-- Politiikka
-- Propaganda
-- Sosialismi
-- Suomi
-- Talous
-- Työttömyys
-- Yhteiskunta
-- Ympäristö
+- economics/capitalism
+- environment
+- economics/work
 redirect_from:
 - /posts/2018/2018-06-25-miksi-talousjarjestelmamme-tulee-vaihtumaan
 - /id201806251231

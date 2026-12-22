@@ -6,13 +6,10 @@ lang: fi
 original_url: https://jmkorhonen.fi/2020/06/22/20-06-21-paatoksenteon-heuristiikoista-talouskasvun-rajoista-miten-taloustiede-vaikeuttaa-ongelmanratkaisua/
 license: Copyright
 tags:
-- Tilannekatsauksia
-- Biodiversiteetti
-- diskonttokorko
-- Heuristiikat
-- Kapitalismi
-- Talousajattelu
-- talouskasvu
+- format/situation-report
+- economics/growth
+- economics/critique
+- environment/nature
 redirect_from:
 - /posts/2020/2020-06-22-20-06-21-paatoksenteon-heuristiikoista-talouskasvun-rajoista-miten-taloustiede-v
 - /id202006221406
