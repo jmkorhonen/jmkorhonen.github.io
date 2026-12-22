@@ -4,7 +4,8 @@
 2. Writes redirect pages for every old address listed in a page's `redirect_from`, and for the
    extra addresses in legacy/redirects.yml. Each old address gets both forms, x.html and x/index.html,
    because GitHub Pages does not add or drop trailing slashes.
-3. Copies the RSS feed to the old feed addresses (feed.xml, notebook.xml).
+3. Writes static/jmk-lang.json (page slug -> en/fi) for the language switch in jmk-explorer.js.
+4. Copies the RSS feed to the old feed addresses (feed.xml, notebook.xml).
 
 Usage: python scripts/postbuild.py
 """
@@ -74,9 +75,10 @@ def redirect(old, target):
         written += 1
 
 
-# 2. redirect_from in front matter
+# 2. redirect_from in front matter (and each page's language, for the All/EN/FI switch)
+langs = {}
 for md in CONTENT.rglob('*.md'):
-    text = md.read_text(encoding='utf-8')
+    text = md.read_text(encoding='utf-8').replace('\r\n', '\n')
     m = re.match(r'^---\n(.*?)\n---', text, re.S)
     if not m:
         continue
@@ -85,6 +87,8 @@ for md in CONTENT.rglob('*.md'):
     slug = by_path.get(rel)
     if not slug or fm.get('draft'):
         continue
+    if str(fm.get('lang', '')).lower() in ('en', 'fi'):
+        langs[slug.lower()] = str(fm['lang']).lower()
     for old in fm.get('redirect_from') or []:
         redirect(str(old), url_of(slug))
 
@@ -97,6 +101,8 @@ if extra.exists():
 #    between /x and /x/. New addresses are slash-less; old addresses have their own redirects.)
 twins = 0
 
+(PUB / 'static' / 'jmk-lang.json').write_text(json.dumps(langs, separators=(',', ':')), encoding='utf-8')
+
 # 4. feeds
 feeds = []
 rss = PUB / 'index.xml'
@@ -107,6 +113,7 @@ if rss.exists():
             feeds.append(name)
 
 print(f'legacy files copied: {copied}')
+print(f'page languages: {sum(v == "en" for v in langs.values())} en, {sum(v == "fi" for v in langs.values())} fi')
 print(f'redirect pages written: {written}; trailing-slash twins: {twins}; feeds: {", ".join(feeds) or "none"}')
 if clashes:
     print(f'old addresses that now hold a real page ({len(clashes)}):')

@@ -210,3 +210,48 @@ a.internal.tag-link { text-decoration: none; }
   & .tags li { margin: 0; }
 }
 .section-li { margin-bottom: 0.9rem; }
+
+/* jmk: All / EN / FI language switch (quartz/static/jmk-explorer.js) */
+.jmk-lang-switch {
+  display: inline-flex;
+  gap: 0;
+  margin: 0.4rem 0 0.7rem 0;
+  flex-shrink: 0;
+  border: 1px solid var(--lightgray);
+  border-radius: 4px;
+  overflow: hidden;
+  width: fit-content;
+}
+.jmk-lang-switch button {
+  font-family: var(--codeFont);
+  font-size: 0.72rem;
+  line-height: 1.5;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.15rem 0.65rem;
+  border: 0;
+  background: transparent;
+  color: var(--gray);
+  cursor: pointer;
+}
+.jmk-lang-switch button + button {
+  border-left: 1px solid var(--lightgray);
+}
+.jmk-lang-switch button:hover {
+  color: var(--dark);
+}
+.jmk-lang-switch button[aria-pressed="true"] {
+  background: var(--lightgray);
+  color: var(--dark);
+}
+.explorer-content > .jmk-ls-mobile { display: none; }
+@media (max-width: 800px) {
+  .explorer > .jmk-ls-desktop { display: none; }
+  .explorer-content > .jmk-ls-mobile { display: inline-flex; margin: 0.6rem 0 0.8rem 0; }
+}
+html[data-jmk-lang="en"] .jmk-l-fi,
+html[data-jmk-lang="fi"] .jmk-l-en,
+html[data-jmk-lang="en"] .explorer li.nav-folder.jmk-no-en,
+html[data-jmk-lang="fi"] .explorer li.nav-folder.jmk-no-fi {
+  display: none !important;
+}
