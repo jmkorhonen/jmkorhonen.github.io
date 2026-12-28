@@ -120,9 +120,9 @@ This can be tested. I instructed Claude to query military and other potentially 
 
 You can try it yourself:
 
-<iframe src="https://jmkorhonen.github.io/models/random_tracks/?region=F&from=C&km=5&k=1&types=1" title="Random track simulation" style="width:100%;height:1150px;border:0" loading="lazy"></iframe>
+<iframe src="https://jmkorhonen.github.io/models/random_tracks/?region=F&from=C&km=5&k=1&reported=1" title="Random track simulation" style="width:100%;height:1150px;border:0" loading="lazy"></iframe>
 
-The tempting number is the 1% chance of passing close to this particular depot. It is also the wrong one. Had the missile been heading for another depot, or for an air base, we would be asking exactly the same question about that place instead. What matters is the chance of pointing at *something* of the kind that would have made headlines.
+It's tempting to fixate on the 1 percent chance of passing close to this particular depot. It is also incorrect. Had the missile been heading for another depot, or for an air base, we would be asking exactly the same question about that place instead. What matters is the chance of pointing at *something* of the kind that would have made headlines. In other words, we shouldn't be painting bullseyes around observed hits.
 
 For depots, that chance is about one in seven. For any named military site, it is about one in three. In other words, a coincidence of this kind is not the most likely outcome of a random track, but neither is it remarkable. If we assume that a missile aimed at a depot would always point straight at it, the heading favours "aimed" over "random" by at most six or seven to one. If any military site counts, the figure drops to about three to one. That is some evidence of intent, but it has to be weighed against everything else we know. (Cruise missiles also normally fly via waypoints, so an aimed missile need not point at its target at any given moment. This weakens the evidence further.)
 
