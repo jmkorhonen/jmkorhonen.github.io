@@ -1,6 +1,7 @@
 """Run after `npx quartz build`. Works on public/.
 
-1. Copies legacy/ (old images, files, models) into public/ unchanged, so old file links keep working.
+1. Copies legacy/ (old images and files) and models/ (interactive models, served at /models/) into
+   public/ unchanged, so old file links keep working.
 2. Writes redirect pages for every old address listed in a page's `redirect_from`, and for the
    extra addresses in legacy/redirects.yml and legacy/tag-redirects.yml (old tag pages). Each old address gets both forms, x.html and x/index.html,
    because GitHub Pages does not add or drop trailing slashes.
@@ -18,15 +19,17 @@ PUB, CONTENT, LEGACY = REPO / 'public', REPO / 'content', REPO / 'legacy'
 if not PUB.exists():
     sys.exit('public/ missing: run npx quartz build first')
 
-# 1. legacy files
+# 1. legacy files, and the interactive models (models/ -> /models/)
 copied = 0
-for p in LEGACY.rglob('*'):
-    if p.is_file() and not (p.parent == LEGACY and p.suffix == '.yml'):
-        t = PUB / p.relative_to(LEGACY)
-        if not t.exists():
-            t.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(p, t)
-            copied += 1
+MODELS = REPO / 'models'
+sources = [(p, PUB / p.relative_to(LEGACY)) for p in LEGACY.rglob('*')
+           if p.is_file() and not (p.parent == LEGACY and p.suffix == '.yml')]
+sources += [(p, PUB / 'models' / p.relative_to(MODELS)) for p in MODELS.rglob('*') if p.is_file()]
+for p, t in sources:
+    if not t.exists():
+        t.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(p, t)
+        copied += 1
 
 # page slugs, from Quartz's own index (filePath -> slug)
 index = json.loads((PUB / 'static' / 'contentIndex.json').read_text(encoding='utf-8'))

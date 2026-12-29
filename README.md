@@ -17,7 +17,8 @@ GitHub Actions (`.github/workflows/deploy.yml`) builds, runs `scripts/postbuild.
 ## Folders
 
 - `content/` – copy of vault `WWW/` (do not edit here; edit in the vault)
-- `legacy/` – old images, files and models served unchanged; `legacy/redirects.yml` sends retired addresses somewhere useful
+- `models/` – interactive models (self-contained HTML), served unchanged at `/models/<name>/`; put every model the site uses that isn't published elsewhere here
+- `legacy/` – old images and files served unchanged; `legacy/redirects.yml` sends retired addresses somewhere useful
 - `legacy-urls.txt` – every address the old Jekyll site served; the build fails if any stops answering
 - `plugins/jmk-folder-page` – folder listings with descriptions and one-line tags
 - `quartz/static/jmk-explorer.js`, `quartz/styles/custom.scss`, `quartz.ts` – site styling and explorer order
