@@ -57,7 +57,7 @@ For example, in 2015, [an AirAsia Airbus A330 left Sydney with its inertial posi
 
 Of course, GNSS updates would diverge increasingly from the inertially derived position. However, since those signals can be spoofed, the missile would likely be programmed to ignore all GNSS readings that differ too much from what the unjammable self-contained INS is saying: otherwise GNSS jamming or spoofing would be an easy way to render very expensive cruise missiles impotent.
 
-Likewise, terrain comparison would be useless: it would have been programmed to look for a match along the missile's programmed flight path, but as the missile veers off course, the terrain below would obviously not match. 
+Likewise, terrain matching would be useless: it would have been programmed to look for a match along the missile's programmed flight path, but as the missile veers off course, the terrain below would obviously not match. 
 
 A simplified analogy might be a person who tries to navigate using a list of instructions, like "head to northwest, walk straight for three kilometers, turn to north and go straight for one kilometer" but who has been dropped off at the wrong starting point. The person could follow the instructions perfectly, and would still end up in the wrong place.
 
@@ -71,7 +71,7 @@ Therefore, one plausible sequence of events runs as follows:
 
 1. A single upstream fault - bad alignment data from the bomber, a corrupted mission load, a navigation computer failure - invalidates the navigation solution.
 2. The missile computer rejects GNSS fixes, or they are jammed to begin with.
-3. Terrain comparison finds no match.
+3. Terrain matching finds no match.
 4. The missile never finds the terrain-referenced waypoint where it should begin its low level, high speed attack run. 
 5. At some point, the computer gives up on the programmed course and falls back to holding heading, altitude and speed stable until something stops it. This could explain why the observed track was straight, without the turns a programmed route would normally include.
 
