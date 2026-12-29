@@ -171,3 +171,87 @@
     .catch(function () {})
   addSwitch()
 })();
+
+/* jmk: drag the edge of the Contents column (left) or the outline column (right) to resize it.
+   Widths are CSS variables (--jmk-left-w, --jmk-right-w) used by the page grid, kept in
+   localStorage. Double-click a handle to reset it; arrow keys work when it has focus. The handles
+   only show where the column is a real column (left: wider than 800px, right: wider than 1100px). */
+(function () {
+  if (window.__jmkResize) return
+  window.__jmkResize = true
+  var root = document.documentElement
+  var SIDES = {
+    left: { key: "jmkLeftW", prop: "--jmk-left-w", min: 200, max: 520, label: "Resize the contents column" },
+    right: { key: "jmkRightW", prop: "--jmk-right-w", min: 180, max: 480, label: "Resize the outline column" },
+  }
+
+  function apply(side, px) {
+    var s = SIDES[side]
+    if (px == null) {
+      root.style.removeProperty(s.prop)
+      localStorage.removeItem(s.key)
+      return
+    }
+    px = Math.round(Math.max(s.min, Math.min(s.max, px)))
+    root.style.setProperty(s.prop, px + "px")
+    localStorage.setItem(s.key, String(px))
+  }
+
+  function width(side) {
+    var bar = document.querySelector(".sidebar." + side)
+    return bar ? bar.getBoundingClientRect().width : 0
+  }
+
+  function addHandle(side) {
+    var bar = document.querySelector("#quartz-body > .sidebar." + side)
+    if (!bar || bar.querySelector(":scope > .jmk-resizer")) return
+    var h = document.createElement("div")
+    h.className = "jmk-resizer jmk-resizer-" + side
+    h.setAttribute("role", "separator")
+    h.setAttribute("aria-orientation", "vertical")
+    h.setAttribute("aria-label", SIDES[side].label)
+    h.setAttribute("title", SIDES[side].label + " (double-click to reset)")
+    h.tabIndex = 0
+    h.addEventListener("pointerdown", function (e) {
+      if (e.button !== 0) return
+      e.preventDefault()
+      h.setPointerCapture(e.pointerId)
+      root.classList.add("jmk-resizing")
+      var rect = bar.getBoundingClientRect()
+      function move(ev) {
+        apply(side, side === "left" ? ev.clientX - rect.left : rect.right - ev.clientX)
+      }
+      function up() {
+        h.removeEventListener("pointermove", move)
+        h.removeEventListener("pointerup", up)
+        h.removeEventListener("pointercancel", up)
+        root.classList.remove("jmk-resizing")
+      }
+      h.addEventListener("pointermove", move)
+      h.addEventListener("pointerup", up)
+      h.addEventListener("pointercancel", up)
+    })
+    h.addEventListener("dblclick", function () {
+      apply(side, null)
+    })
+    h.addEventListener("keydown", function (e) {
+      var step = e.shiftKey ? 48 : 16
+      var grow = side === "left" ? "ArrowRight" : "ArrowLeft"
+      var shrink = side === "left" ? "ArrowLeft" : "ArrowRight"
+      if (e.key === grow) apply(side, width(side) + step)
+      else if (e.key === shrink) apply(side, width(side) - step)
+      else if (e.key === "Home" || e.key === "Escape") apply(side, null)
+      else return
+      e.preventDefault()
+    })
+    bar.appendChild(h)
+  }
+
+  function init() {
+    addHandle("left")
+    addHandle("right")
+  }
+  document.addEventListener("nav", init)
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init)
+  else init()
+})();

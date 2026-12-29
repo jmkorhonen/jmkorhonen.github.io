@@ -13,7 +13,7 @@
  */
 $breakpoints: (
   mobile: 800px,
-  desktop: 1200px,
+  desktop: 1100px, // jmk: three columns (contents, page, outline) from here up; was 1200px
 );
 
 $mobile: "(width <= #{map.get($breakpoints, mobile)})";
@@ -44,7 +44,7 @@ $mobileGrid: (
 );
 $tabletGrid: (
   templateRows: "auto auto auto auto",
-  templateColumns: "#{$sidePanelWidth} minmax(0, 1fr)",
+  templateColumns: "var(--jmk-left-w, 280px) minmax(0, 1fr)",
   rowGap: "5px",
   columnGap: "5px",
   templateAreas:
@@ -55,7 +55,7 @@ $tabletGrid: (
 );
 $desktopGrid: (
   templateRows: "auto auto auto",
-  templateColumns: "#{$sidePanelWidth} auto #{$sidePanelWidth}",
+  templateColumns: "var(--jmk-left-w, 280px) minmax(0, 1fr) var(--jmk-right-w, 250px)",
   rowGap: "5px",
   columnGap: "5px",
   templateAreas:

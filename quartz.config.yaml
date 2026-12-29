@@ -2,7 +2,7 @@
 configuration:
   pageTitle: J. M. Korhonen
   pageTitleSuffix: ""
-  enableSPA: true
+  enableSPA: false # jmk: in-place navigation broke the explorer tree (folders vanished); plain page loads
   enablePopovers: true
   analytics: null
   locale: en-US
@@ -226,7 +226,7 @@ plugins:
       links:
         GitHub: https://github.com/jmkorhonen
         Bluesky: https://bsky.app/profile/jmkorhonen.fi
-      message: '<script src="/static/jmk-explorer.js" defer></script>'
+      message: '<script>try{var w=localStorage.getItem("jmkLeftW"),r=localStorage.getItem("jmkRightW");if(w)document.documentElement.style.setProperty("--jmk-left-w",w+"px");if(r)document.documentElement.style.setProperty("--jmk-right-w",r+"px")}catch(e){}</script><script src="/static/jmk-explorer.js" defer></script>'
     layout:
       position: footer
       priority: 50

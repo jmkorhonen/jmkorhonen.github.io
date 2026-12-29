@@ -255,3 +255,33 @@ html[data-jmk-lang="en"] .explorer li.nav-folder.jmk-no-en,
 html[data-jmk-lang="fi"] .explorer li.nav-folder.jmk-no-fi {
   display: none !important;
 }
+
+/* --- Resizable side columns (handles added by static/jmk-explorer.js) ----- */
+.page { max-width: 1500px; }
+.jmk-resizer {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 9px;
+  z-index: 5;
+  cursor: col-resize;
+  touch-action: none;
+  display: none;
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 4px;
+    width: 1px;
+    background: transparent;
+    transition: background 0.15s;
+  }
+  &:hover::after, &:focus-visible::after { background: var(--jmk-blue); width: 2px; }
+  &:focus-visible { outline: none; }
+}
+.jmk-resizer-left { right: -5px; }
+.jmk-resizer-right { left: -5px; }
+@media (min-width: 801px) { .jmk-resizer-left { display: block; } }
+@media (min-width: 1101px) { .jmk-resizer-right { display: block; } }
+html.jmk-resizing, html.jmk-resizing * { cursor: col-resize !important; user-select: none !important; }
