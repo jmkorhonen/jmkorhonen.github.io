@@ -6,6 +6,8 @@ redirect_from:
 - /about
 - /topics/
 - /topic-index
+- /index
+- /id202511171056
 source: _pages/about.md
 ---
 
