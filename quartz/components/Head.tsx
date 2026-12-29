@@ -126,7 +126,14 @@ export default (() => {
           </>
         )}
 
-        <link rel="icon" href={iconPath} />
+        {/* jmk: rataspuu icons; new file names so browsers drop the cached Quartz icon */}
+        <link
+          rel="icon"
+          type="image/svg+xml"
+          href={joinSegments(baseDir, "static/rataspuu-favicon.svg")}
+        />
+        <link rel="icon" type="image/png" sizes="256x256" href={iconPath + "?v=rataspuu"} />
+        <link rel="apple-touch-icon" href={joinSegments(baseDir, "static/apple-touch-icon.png")} />
         {description && <meta name="description" content={description} />}
         <meta name="generator" content="Quartz" />
 
